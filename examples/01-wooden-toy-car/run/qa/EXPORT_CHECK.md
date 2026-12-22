@@ -21,16 +21,20 @@ PyMuPDF (page count, embedded large images, headline text).
 
 ## Presentation (same format gate)
 
-- `presentation/wooden-toy-car.pptx` + `.pdf`: 7 slides, PPTAgent
-  spec-driven deck (Modern Consulting theme), produced with the
-  `pptagent` skill from this run's Markdown deliverables only.
+- `presentation/wooden-toy-car.pptx` + `.pdf`: 9 slides, PPTAgent deck
+  (Modern Consulting theme, dark cover) produced with the `pptagent`
+  skill from this run's deliverables and JSON inputs only. Deck v2
+  (2026-12-22 rebuild) adds native PowerPoint charts (stage ranking,
+  top-flow Pareto with cumulative shares, scenario stepdown), a
+  one-at-a-time uncertainty tornado, and a paper cross-check slide.
+  Chart data lives in `presentation/workspace/assets/chart-specs.json`
+  and was fidelity-checked against the run JSON (`source-inventory.json`).
 - PowerPoint check: font families match, no SVG-picture fallbacks.
 - `presentation/workspace/final-report.json`: `complete: true`,
-  `delivery_ready: true`. Design lint passed with three disclosed
-  contrast warnings on accent-coloured hero text.
+  `delivery_ready: true`. Design lint passes with no failures.
 - Trimmed workspace in this repo excludes intermediate QA renders
-  (~2.4 MB) generated during that test; spec, slides, design manifest
-  and finalize evidence are included.
+  generated during authoring; the deck generator (`build_deck_v2.py`),
+  slides, design manifest, chart specs, and finalize evidence are included.
 
 ## Verdict
 

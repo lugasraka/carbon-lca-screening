@@ -13,26 +13,36 @@
     },
     {
       "slide": 3,
-      "archetype": "chain",
+      "archetype": "process-roadmap",
       "anchor": "diagram"
     },
     {
       "slide": 4,
-      "archetype": "table",
-      "anchor": "table"
+      "archetype": "bar-chart",
+      "anchor": "chart"
     },
     {
       "slide": 5,
-      "archetype": "bullets",
-      "anchor": "typography"
+      "archetype": "column-chart",
+      "anchor": "chart"
     },
     {
       "slide": 6,
-      "archetype": "bullets",
-      "anchor": "typography"
+      "archetype": "tornado",
+      "anchor": "chart"
     },
     {
       "slide": 7,
+      "archetype": "column-chart",
+      "anchor": "chart"
+    },
+    {
+      "slide": 8,
+      "archetype": "comparison",
+      "anchor": "comparison"
+    },
+    {
+      "slide": 9,
       "archetype": "references",
       "anchor": "typography"
     }

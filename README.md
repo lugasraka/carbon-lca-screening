@@ -101,8 +101,8 @@ electricity accounts for 65.1% of that. Full run:
 <table>
 <tr><td width="50%"><img src="docs/assets/showcase/report-pdf.jpg" alt="Report PDF first page: headline result 3.0216 kg CO2e per toy car and the A to D system boundary diagram"><br><sub>Report. <a href="examples/01-wooden-toy-car/run/exports/pdf/01_LCA_REPORT.pdf">PDF</a> · <a href="examples/01-wooden-toy-car/run/01_LCA_REPORT.md">Markdown</a></sub></td>
 <td width="50%"><img src="docs/assets/showcase/excel-summary.jpg" alt="Excel Summary sheet: screening and full results 3.0216 kg CO2e per toy car with check rows reading zero"><br><sub>Excel model (live formulas, checks against the JSON read zero). <a href="examples/01-wooden-toy-car/run/model/wooden-toy-car_carbon_model.xlsx">Workbook</a></sub></td></tr>
-<tr><td width="50%"><img src="docs/assets/showcase/presentation-stats.jpg" alt="Presentation slide: 3.0216 kg CO2e per toy car, 65.1% manufacturing electricity, 2.2097 kg stage B"><br><sub>Presentation, headline numbers. <a href="examples/01-wooden-toy-car/run/presentation/wooden-toy-car.pptx">PPTX</a> · <a href="examples/01-wooden-toy-car/run/presentation/wooden-toy-car.pdf">PDF</a></sub></td>
-<td width="50%"><img src="docs/assets/showcase/presentation-table.jpg" alt="Presentation slide: footprint by stage table, manufacturing 2.2097 kg and 73.1 percent"><br><sub>Presentation, footprint by stage.</sub></td></tr>
+<tr><td width="50%"><img src="docs/assets/showcase/presentation-stats.jpg" alt="Presentation slide: 3.0216 kg CO2e per toy car, 65.1% manufacturing electricity, top three flows 83.5 percent"><br><sub>Presentation, headline numbers. <a href="examples/01-wooden-toy-car/run/presentation/wooden-toy-car.pptx">PPTX</a> · <a href="examples/01-wooden-toy-car/run/presentation/wooden-toy-car.pdf">PDF</a></sub></td>
+<td width="50%"><img src="docs/assets/showcase/presentation-table.jpg" alt="Presentation slide: native chart of top seven flows with cumulative share table, top three flows 83.5 percent"><br><sub>Presentation, hotspot Pareto chart (native PowerPoint chart and table).</sub></td></tr>
 </table>
 
 ## Repository layout

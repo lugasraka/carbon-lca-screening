@@ -1,0 +1,90 @@
+{
+  "charts": [
+    {
+      "slide": 4,
+      "placeholder_id": "chart-stage-ranking",
+      "chart_type": "BAR_CLUSTERED",
+      "categories": [
+        "D Distribution",
+        "A Timber+lumber",
+        "C Packaging",
+        "B Manufacturing"
+      ],
+      "series": [
+        {
+          "name": "kg CO2e/toy car",
+          "values": [
+            0.0505,
+            0.4204,
+            0.341,
+            2.2097
+          ]
+        }
+      ],
+      "value_axis_title": "kg CO2e/toy car",
+      "style": "axis",
+      "highlight": "max",
+      "value_format": "0.00"
+    },
+    {
+      "slide": 5,
+      "placeholder_id": "chart-pareto",
+      "chart_type": "COLUMN_CLUSTERED",
+      "categories": [
+        "Mfg electricity",
+        "Cardboard",
+        "Steel bolts",
+        "Small-diam. wood",
+        "Lumber",
+        "Diesel",
+        "Product transport"
+      ],
+      "series": [
+        {
+          "name": "kg CO2e/toy car",
+          "values": [
+            1.967,
+            0.3119,
+            0.2427,
+            0.1603,
+            0.1042,
+            0.069,
+            0.0505
+          ]
+        }
+      ],
+      "value_axis_title": "kg CO2e/toy car",
+      "style": "axis",
+      "highlight": "max",
+      "value_format": "0.00"
+    },
+    {
+      "slide": 7,
+      "placeholder_id": "chart-scenarios",
+      "chart_type": "COLUMN_CLUSTERED",
+      "categories": [
+        "Baseline",
+        "Long transport",
+        "Efficient mfg L1",
+        "Lightweight pkg L2",
+        "Combined L1+L2"
+      ],
+      "series": [
+        {
+          "name": "kg CO2e/toy car",
+          "values": [
+            3.0216,
+            4.1352,
+            1.9006,
+            2.8596,
+            1.7386
+          ]
+        }
+      ],
+      "value_axis_title": "kg CO2e/toy car",
+      "style": "axis",
+      "highlight": "max",
+      "value_format": "0.00"
+    }
+  ]
+}

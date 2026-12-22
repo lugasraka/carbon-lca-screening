@@ -1,8 +1,8 @@
 {
-  "slides": 7,
+  "slides": 9,
   "aspect_ratio": "16:9",
   "language": "en",
-  "charts": "hybrid",
+  "charts": "recreate",
   "theme": "modern-consulting",
   "title": "Wooden toy car screening footprint"
 }
