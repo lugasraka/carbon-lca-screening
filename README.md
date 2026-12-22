@@ -17,9 +17,20 @@ formats are made only after QA passes and you choose them.
 
 ## Quickstart
 
-Clone or download this repo, open it in your harness, and run the same entry
-point. Project-level definitions load from the working directory, so there is
-nothing to copy first:
+**Ask your agent to install it.** Copy this into OpenCode, Claude Code, or
+Copilot:
+
+```text
+Install the carbon-lca-screening workflow globally for my agent:
+1. Clone https://github.com/lugasraka/carbon-lca-screening.git to a folder you choose.
+2. Run `python3 tools/install_skill.py --target all --dry-run` in the clone, show me the plan, then run it without --dry-run. Use --force only if I confirm.
+3. Copy the agent and command definitions for my harness into its global config folder (OpenCode: ~/.config/opencode/agents and ~/.config/opencode/commands. Claude Code: ~/.claude/agents and ~/.claude/commands. Copilot: copy .github/ into my workspace instead).
+4. Run `python3 tools/smoke_test.py` in the clone and report the installed paths and the result.
+```
+
+To run it from a clone instead, open the repo in your harness and use the same
+entry point. Project-level definitions load from the working directory, so
+there is nothing to copy first:
 
 | Harness | Entry point |
 |---|---|
@@ -27,9 +38,6 @@ nothing to copy first:
 | Claude Code | `/lca-screen <your-lci-pdf-or-spreadsheet> [optional project name]` (`.claude/commands/`) |
 | GitHub Copilot (VS Code) | Select the `lca-orchestrator` agent, or run the `/lca-screen` prompt (`.github/prompts/`) |
 | Any other agent harness | Read `AGENTS.md`, then follow the canonical skill in `.opencode/skills/carbon-lca-screening/` |
-
-For a global skill install, run `python3 tools/install_skill.py --target all
---dry-run` to preview, then without `--dry-run`.
 
 Answer the Phase 0 questions and confirm the brief. Outputs land in
 `lca_runs/<project-slug>-<YYYY-MM-DD>/` (git-ignored): five Markdown deliverables,
