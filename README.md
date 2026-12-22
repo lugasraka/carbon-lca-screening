@@ -40,17 +40,52 @@ an Excel model, figures, scripts, and a QA review. Runs need `openpyxl` and
 
 ```mermaid
 flowchart TD
-    A["/lca-screen<br/>+ your LCI files"] --> B["Phase 0 · Intake<br/>you confirm the brief"]
-    B --> C["Phase 1 · Discovery<br/>boundary/inventory + factor library"]
-    C --> D["Phase 2 · Calculation<br/>model_inputs.json"]
-    D --> E["Phase 3 · Scenarios + data docs"]
-    E --> F["Phase 4 · Excel model + figures + report"]
-    F --> G{"Phase 5 · Independent QA"}
-    G -->|"FAIL: fix loop"| E
-    G -->|"PASS"| H{"Format gate<br/>your choice"}
-    H --> I["Word / PDF exporter"]
-    H --> J["Presentation deck"]
-    H --> K["Markdown only"]
+    START["/lca-screen + your LCI files"]
+    subgraph P0["Phase 0 · Intake"]
+        O0["lca-orchestrator<br/>run folder + project brief"]
+        I["lca-document-intake<br/>manifest + input register"]
+        U{{"You confirm the brief"}}
+        O0 --> I --> O0 --> U
+    end
+    subgraph P1["Phase 1 · Discovery, in parallel"]
+        B["lca-boundary-inventory<br/>01 boundary + inventory"]
+        E["lca-emission-factors<br/>02 factor library"]
+    end
+    subgraph P2["Phase 2 · Calculation"]
+        C["lca-calculator<br/>03 calculations + model_inputs.json"]
+    end
+    subgraph P3["Phase 3 · Scenarios + data, in parallel"]
+        S["lca-scenario-analyst<br/>04 scenarios + scenario_inputs.json"]
+        W["lca-data-writer<br/>data and parameters docs"]
+    end
+    subgraph P4["Phase 4 · Delivery, in parallel"]
+        M["lca-model-builder<br/>Excel model + scripts"]
+        F["lca-figure-builder<br/>figures + boundary diagram"]
+        R["lca-report-writer<br/>report, recap, run README"]
+    end
+    subgraph P5["Phase 5 · Independent QA"]
+        Q["lca-qa-reviewer<br/>qa/QA_REVIEW.md"]
+        D{"PASS?"}
+        Q --> D
+    end
+    subgraph GATE["Format gate · your choice"]
+        H{"Choose formats"}
+        X["lca-document-exporter<br/>Word / PDF"]
+        P["lca-presentation-producer<br/>presentation deck"]
+        K["Markdown only"]
+        H --> X & P & K
+    end
+    START --> O0
+    U --> B & E
+    B & E --> C
+    C --> S & W
+    J3["Phase 3 outputs frozen<br/>01 to 04 input set"]
+    S --> J3
+    W --> J3
+    J3 --> M & F & R
+    M & F & R --> Q
+    D -->|"PASS"| H
+    D -.->|"FAIL: orchestrator routes fixes to the responsible writer"| C
 ```
 
 Phase details, roles, and handoff contracts:
