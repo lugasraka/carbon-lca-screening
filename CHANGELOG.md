@@ -1,5 +1,22 @@
 # Changelog
 
+## v0.2.0 — 2026-12-22
+
+Breaking schema change. A run now covers all life cycle stages by default
+and reports one total. Anything excluded is named in the brief with its reason.
+
+- `model_inputs.json` v2: `totals.total_*`, single low/high range,
+  `boundary.included_stages`, stage `share_pct`. The `screening_*` and
+  `full_*` fields are removed. Update scripts, schemas, verifier, and
+  fixture accordingly (all shipped in this release).
+- Excel Summary, range chart, and verifier follow the single-total model.
+- Toy car example gains Stage E (end-of-life and residue treatment)
+  modelled gross from the paper's disposal inventory, with biogenic CO2
+  as memo item M1 (2.9326 kg per toy car) outside the total. New headline:
+  3.1753 kg CO2e per toy car.
+- Presentation rebuilt (v3) on the new totals with five stages.
+- "Screening" now names only the assessment level, not a stage subset.
+
 ## v0.1.1 — 2026-12-22
 
 - README workflow diagram now names the responsible agent in each phase,

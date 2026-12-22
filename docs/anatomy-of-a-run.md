@@ -57,11 +57,11 @@ Then run the kit verifier for the mechanical pass:
 scenario percentages, Excel formulas, figure links and placeholder
 tokens without any LLM involved.
 
-## Screening vs full totals
+## One total, all included stages
 
-A run reports a *screening* total (confirmed stages) and a *full* total
-(all modelled stages including placeholders) separately; they are never
-mixed. In the toy-car example they coincide because the confirmed
-boundary is a single production scope — disposal and biogenic carbon
-are excluded and documented, which the report states plainly instead of
-quietly widening the boundary.
+A run reports one total over its included stages. By default that means
+every life cycle stage, from raw materials to end of life. Anything left
+out is named in the brief's excluded list with its reason, and the
+boundary diagram shows it in the footer rather than dropping it silently.
+The toy-car example now models end of life as Stage E, with biogenic CO2
+reported as a separate memo line instead of being folded into the total.

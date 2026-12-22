@@ -12,7 +12,7 @@ Placeholder. The workflow does not invent values, citations, or units to fill
 gaps. Analysis starts only after you confirm the project brief. Optional
 formats are made only after QA passes and you choose them.
 
-> v0.1.1. CI verifies the deterministic core on every push, and a complete
+> v0.2.0. CI verifies the deterministic core on every push, and a complete
 > example run is checked in at `examples/01-wooden-toy-car/`.
 
 ## Quickstart
@@ -94,16 +94,17 @@ Phase details, roles, and handoff contracts:
 
 ## Outputs from the example run
 
-The wooden toy car example totals 3.0216 kg CO2e per toy car. Manufacturing
-electricity accounts for 65.1% of that. The run includes Markdown, Word and PDF
-documents, the Excel model, figures, and a presentation deck. Full run:
+The wooden toy car example totals 3.1753 kg CO2e per toy car across all five
+stages. Manufacturing electricity accounts for 61.9% of that. The run includes
+Markdown, Word and PDF documents, the Excel model, figures, and a presentation
+deck. Full run:
 [`examples/01-wooden-toy-car/run/`](examples/01-wooden-toy-car/run/).
 
 <table>
 <tr><td width="50%"><img src="docs/assets/showcase/report-pdf.jpg" alt="Report PDF page: Figure 1 system boundary diagram for stages A to D with caption"><br><sub>Report. <a href="examples/01-wooden-toy-car/run/exports/pdf/01_LCA_REPORT.pdf">PDF</a> · <a href="examples/01-wooden-toy-car/run/01_LCA_REPORT.md">Markdown</a></sub></td>
-<td width="50%"><img src="docs/assets/showcase/excel-summary.jpg" alt="Excel Summary sheet: screening and full results 3.0216 kg CO2e per toy car with check rows reading zero"><br><sub>Excel model (live formulas, checks against the JSON read zero). <a href="examples/01-wooden-toy-car/run/model/wooden-toy-car_carbon_model.xlsx">Workbook</a></sub></td></tr>
-<tr><td width="50%"><img src="docs/assets/showcase/presentation-stats.jpg" alt="Presentation slide: 3.0216 kg CO2e per toy car, 65.1% manufacturing electricity, top three flows 83.5 percent"><br><sub>Presentation, headline numbers. <a href="examples/01-wooden-toy-car/run/presentation/wooden-toy-car.pptx">PPTX</a> · <a href="examples/01-wooden-toy-car/run/presentation/wooden-toy-car.pdf">PDF</a></sub></td>
-<td width="50%"><img src="docs/assets/showcase/presentation-table.jpg" alt="Presentation slide: native chart of top seven flows with cumulative share table, top three flows 83.5 percent"><br><sub>Presentation, hotspot Pareto chart (native PowerPoint chart and table).</sub></td></tr>
+<td width="50%"><img src="docs/assets/showcase/excel-summary.jpg" alt="Excel Summary sheet: total result 3.1753 kg CO2e per toy car with check rows reading zero"><br><sub>Excel model (live formulas, checks against the JSON read zero). <a href="examples/01-wooden-toy-car/run/model/wooden-toy-car_carbon_model.xlsx">Workbook</a></sub></td></tr>
+<tr><td width="50%"><img src="docs/assets/showcase/presentation-stats.jpg" alt="Presentation slide: 3.1753 kg CO2e per toy car, 61.9% manufacturing electricity, top three flows 79.4 percent"><br><sub>Presentation, headline numbers. <a href="examples/01-wooden-toy-car/run/presentation/wooden-toy-car.pptx">PPTX</a> · <a href="examples/01-wooden-toy-car/run/presentation/wooden-toy-car.pdf">PDF</a></sub></td>
+<td width="50%"><img src="docs/assets/showcase/presentation-table.jpg" alt="Presentation slide: native chart of top seven flows with cumulative share table, top three flows 79.4 percent"><br><sub>Presentation, hotspot Pareto chart (native PowerPoint chart and table).</sub></td></tr>
 </table>
 
 ## Repository layout
@@ -130,8 +131,8 @@ Numbers trace to a source with an exact location, or they are marked unknown.
 Analysis starts only after you confirm the brief, and optional formats are made
 only after QA passes and you choose them. Numbers flow through
 `model_inputs.json`, so the Excel model, figures, and exports rebuild without an
-LLM. Source-reported and reconstructed ranges stay separate, and screening and
-full totals are never mixed.
+LLM. Source-reported and reconstructed ranges stay separate. Excluded stages are
+named with their reasons, never dropped silently.
 
 ## License
 
