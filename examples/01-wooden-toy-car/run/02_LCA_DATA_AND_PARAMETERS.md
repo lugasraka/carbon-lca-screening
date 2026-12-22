@@ -1,8 +1,9 @@
 # Data and parameters: wooden toy car
 
-Detailed provenance for every quantity in the screening model. Headline:
-**3.0216 kg CO2e/toy car** (screening = full; production scope), range
-2.9259 to 3.5749.
+Detailed provenance for every quantity in the model. Headline:
+**3.1753 kg CO2e/toy car** (all included stages A to E, cradle-to-grave gross),
+range 3.0781 to 3.7291. Biogenic CO2 of 2.9326 kg per toy car is reported as
+memo item M1 in `model_inputs.json` and is not part of the total.
 
 ## Foreground inventory (per toy car)
 
@@ -41,6 +42,10 @@ Key modelling conversions (Assumptions):
 | EF10 | Container ship average, direct + WTT (scenario only) | 0.01977 | kg CO2e/t.km | DESNZ 2025, Freighting goods 0.01612 + WTT 0.00365 | Verified |
 | EF11 | Steel cans primary (range-high proxy only) | 2.86390131 | kg CO2e/kg | DESNZ 2025, Material use steel cans (2863.90131 kg/tonne) | Verified |
 | EF12 | Japan electricity lifecycle 2024 (range-high only) | 0.48343 | kg CO2e/kWh | OWID grapher electricity-mix carbon_intensity, Japan 2024 = 483.43 g/kWh. https://ourworldindata.org/grapher/electricity-mix?metric=carbon_intensity&country=JPN | Verified |
+| EF13 | Biomass combustion, non-CO2 (wood logs/chips, Scope 1) | 0.0115 | kg CO2e/kWh | DESNZ 2025, Bioenergy sheet: Wood logs kWh 0.0115 and Wood chips kWh 0.0115 | Verified |
+| EF14 | Biogenic CO2 from wood combustion, memo only | 1.43623 | kg CO2/kg | DESNZ 2025, Outside of scopes sheet: Wood logs 1436.23 kg CO2 per tonne | Verified |
+| EF15 | Paper/board incineration, transport to facility component | 0.00468568 | kg CO2e/kg | DESNZ 2025, Waste disposal sheet, Paper and board incineration column 4.68568 kg/tonne (transport only per sheet guidance) | Verified |
+| EF16 | Metals landfill, gate to grave | 0.00126435 | kg CO2e/kg | DESNZ 2025, Waste disposal sheet, Construction Metals landfill column 1.26435 kg/tonne | Verified |
 
 ## Calculation table (kg CO2e/toy car)
 
@@ -59,24 +64,34 @@ Key modelling conversions (Assumptions):
 | C2 | Wrapping paper | 0.0195 kg × EF8 | 0.0262 | Verified |
 | C3 | Plastic film | 0.001 kg × EF9 | 0.0029 | Verified |
 | D1 | Product transport 62 km | 0.089200 t.km × EF4 | 0.0505 | Assumption |
+| E1 | Biomass burning, non-CO2 | 9.502778 kWh (34.21 MJ / 3.6) × EF13 | 0.1093 | Assumption |
+| E2 | Residue transport | 0.004620 t.km × EF4 | 0.0026 | Assumption |
+| E3 | Gasoline, residue handling | 0.013 L × EF3 | 0.0383 | Verified |
+| E4 | Diesel, chip production | 0.0006 L × EF2 | 0.0020 | Verified |
+| E5 | Packaging incineration transport | 0.2805 kg × EF15 | 0.0013 | Assumption |
+| E6 | Steel to landfill | 0.1566 kg × EF16 | 0.0002 | Verified |
 
-Stage subtotals: A 0.4204, B 2.2097, C 0.3410, D 0.0505; total
-**3.0216 kg CO2e/toy car**. Full arithmetic in
+Stage subtotals: A 0.4204, B 2.2097, C 0.3410, D 0.0505, E 0.1537; total
+**3.1753 kg CO2e/toy car**. Memo M1 (not in total): biogenic CO2 2.9326 kg
+per toy car from 1.7624 kg of burned wood plus 0.2795 kg of packaging paper,
+using EF14. Full arithmetic in
 `work/03_calculations_and_results.md` and the Excel model.
 
 ## Ranges and scenarios
 
-- Range (reconstructed): low 2.9259 (density 0.30, truck 100% laden
-  0.30551), high 3.5749 (density 0.45, lifecycle electricity EF12,
-  steel EF11). Drivers listed in `model_inputs.json`.
-- Downside (long transport): 4.1352 (+36.9%). Levers (hypothetical
-  Assumptions): efficient manufacturing 1.9006 (−37.1%); lightweight
-  packaging 2.8596 (−5.4%); combined 1.7386 (−42.5%).
+- Range (reconstructed): low 3.0781 (density 0.30, truck 100% laden
+  0.30551), high 3.7291 (density 0.45, lifecycle electricity EF12,
+  steel EF11). Stage E flows stay central except its density-scaled
+  transport term. Drivers listed in `model_inputs.json`.
+- Downside (long transport): 4.2889 (+35.1%). Levers (hypothetical
+  Assumptions): efficient manufacturing 2.0543 (−35.3%); lightweight
+  packaging 3.0127 (−5.1%, includes incineration transport saving);
+  combined 1.8917 (−40.4%).
 
 ## Open items
 
 1. Japan-specific freight/wood factors (UK proxies used). Status: Assumption.
 2. Density conversion, with published range. Status: Assumption.
 3. Steel fastener proxy (secondary ICE citation). Status: Assumption.
-4. Disposal, residues, and biogenic carbon (outside screening scope). Status: Open.
-5. Paint 1.68 g and engine oil (documented exclusions). Status: Open.
+4. Substitution credits for kerosene replaced by firewood/chips (excluded from this gross total). Status: Open.
+5. Paint 1.68 g, engine oil, and direct plastic-film incineration (documented exclusions). Status: Open.

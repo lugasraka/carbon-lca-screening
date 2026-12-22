@@ -8,13 +8,14 @@ assessment. It is not a certified LCA or a manufacturer footprint.
 
 ## Headline result
 
-- **3.0216 kg CO2e per toy car** (0.0030 t CO2e per functional unit)
-- Reconstructed range: 2.9259 to 3.5749 kg CO2e per toy car
-- Manufacturing electricity dominates: 1.9670 kg (65.1%)
+- **3.1753 kg CO2e per toy car** (0.0032 t CO2e per functional unit)
+- Reconstructed range: 3.0781 to 3.7291 kg CO2e per toy car
+- Manufacturing electricity dominates: 1.9670 kg (61.9%)
 
-Screening and full totals coincide here because the confirmed boundary is a
-single production scope. Disposal and biogenic carbon are excluded and
-documented in `01_LCA_REPORT.md`.
+The total covers all included stages, A to E, including end-of-life and
+residue treatment. Substitution credits are excluded and documented in
+`01_LCA_REPORT.md`. Biogenic CO2 (2.9326 kg) is a memo line in the JSON
+inputs, not part of the total.
 
 ## Contents
 

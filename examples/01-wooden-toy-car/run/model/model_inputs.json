@@ -14,32 +14,18 @@
     }
   },
   "boundary": {
-    "description": "Cradle-to-delivery screening: timber sourcing and lumber, manufacturing, packaging production, distribution. Disposal, residue management and biogenic carbon excluded (documented; paper scope).",
+    "description": "Cradle-to-grave: timber sourcing and lumber, manufacturing, packaging production, distribution, and end-of-life/residue treatment. Substitution credits excluded (documented). Biogenic CO2 reported as memo M1, not in the total.",
     "included_stages": [
       "A",
       "B",
       "C",
-      "D"
-    ],
-    "screening_stages": [
-      "A",
-      "B",
-      "C",
-      "D"
-    ],
-    "full_stages": [
-      "A",
-      "B",
-      "C",
-      "D"
+      "D",
+      "E"
     ],
     "excluded": [
-      "Residue management (firewood/chips/incineration)",
-      "Product disposal and recycling",
-      "Biogenic carbon storage/release",
-      "Use phase (no power required)",
-      "Oil-based paint 1.68 g (documented exclusion, no traceable factor chosen)",
-      "Engine oil 0.0001 L (de minimis, documented)"
+      "Substitution credits for kerosene replaced by firewood/chips (excluded, documented)",
+      "Plastic film direct incineration emissions (1 g; documented exclusion, no factor chosen)",
+      "Use phase (no power required; no flows)"
     ]
   },
   "emission_factors": [
@@ -162,13 +148,53 @@
       "url": "https://ourworldindata.org/grapher/electricity-mix?metric=carbon_intensity&country=JPN",
       "evidence": "Verified",
       "notes": "Range-high alternative to EF1 official CO2-only substitute coefficient. Not used centrally."
+    },
+    {
+      "id": "EF13",
+      "parameter": "Biomass combustion, non-CO2 (wood logs/chips, Scope 1)",
+      "value": 0.0115,
+      "unit": "kg CO2e/kWh",
+      "source": "DESNZ 2025 full set, Bioenergy sheet: Wood logs kWh 0.0115 and Wood chips kWh 0.0115 kg CO2e (non-CO2; biogenic CO2 reported outside scopes)",
+      "url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
+      "evidence": "Verified",
+      "notes": "Applied per kWh of fuel energy burned (paper MJ quantities / 3.6)."
+    },
+    {
+      "id": "EF14",
+      "parameter": "Biogenic CO2 from wood combustion, memo only (outside scopes)",
+      "value": 1.43623,
+      "unit": "kg CO2/kg",
+      "source": "DESNZ 2025 full set, Outside of scopes sheet: Wood logs 1436.23 kg CO2 per tonne",
+      "url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
+      "evidence": "Verified",
+      "notes": "MEMO ONLY: reported separately, not added to the GWP total. Applied to burned wood mass and, as a labelled proxy, to packaging paper/cardboard mass."
+    },
+    {
+      "id": "EF15",
+      "parameter": "Paper and board incineration with energy recovery, transport to facility component (UK proxy)",
+      "value": 0.00468568,
+      "unit": "kg CO2e/kg",
+      "source": "DESNZ 2025 full set, Waste disposal sheet, Paper and board: board, incineration with energy recovery column 4.68568 kg CO2e/tonne (transport to facility only per sheet guidance row 12)",
+      "url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
+      "evidence": "Verified",
+      "notes": "Direct biogenic CO2 is memo item M1, not in this factor. UK proxy for Japan."
+    },
+    {
+      "id": "EF16",
+      "parameter": "Metals landfill, gate-to-grave (UK proxy)",
+      "value": 0.00126435,
+      "unit": "kg CO2e/kg",
+      "source": "DESNZ 2025 full set, Waste disposal sheet, Construction Metals landfill column 1.26435 kg CO2e/tonne",
+      "url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
+      "evidence": "Verified",
+      "notes": "Applied to steel bolts/nuts mass at end of life. UK proxy for Japan."
     }
   ],
   "stages": [
     {
       "id": "A",
       "name": "Timber sourcing and lumber production",
-      "description": "Finished wood inputs (paper Table 1 volumes at 0.38 kg/L), forestry/lumber fuels and electricity, and inbound tonne-km legs. Upstream log/lumber volumes are context for transport masses only and are not double-counted as material flows.",
+      "description": "Finished wood inputs (paper Table 1 volumes at 0.38 kg/L), forestry/lumber fuels and electricity, and inbound tonne-km legs. Upstream log/lumber volumes are context for transport masses only.",
       "flows": [
         {
           "ref": "A1",
@@ -290,7 +316,7 @@
       ],
       "subtotal_kg_per_module": 0.4204,
       "subtotal_t_per_fu": 0.0004,
-      "share_full_pct": 13.9
+      "share_pct": 13.2
     },
     {
       "id": "B",
@@ -326,7 +352,7 @@
       ],
       "subtotal_kg_per_module": 2.2097,
       "subtotal_t_per_fu": 0.0022,
-      "share_full_pct": 73.1
+      "share_pct": 69.6
     },
     {
       "id": "C",
@@ -375,7 +401,7 @@
       ],
       "subtotal_kg_per_module": 0.341,
       "subtotal_t_per_fu": 0.0003,
-      "share_full_pct": 11.3
+      "share_pct": 10.7
     },
     {
       "id": "D",
@@ -398,20 +424,104 @@
       ],
       "subtotal_kg_per_module": 0.0505,
       "subtotal_t_per_fu": 0.0001,
-      "share_full_pct": 1.7
+      "share_pct": 1.6
+    },
+    {
+      "id": "E",
+      "name": "End-of-life and residue treatment",
+      "description": "Residue transport and biomass burning, packaging incineration transport, and steel landfill (paper Table 2). Substitution credits excluded; biogenic CO2 as memo M1.",
+      "flows": [
+        {
+          "ref": "E1",
+          "flow": "Biomass burning, non-CO2 (residues + product firewood)",
+          "activity": "34.21 MJ burned (3.53 lumber firewood + 1.39 chips + 8.95 product residue firewood + 20.34 product disposal firewood, paper Table 2) / 3.6",
+          "activity_value": 9.502778,
+          "activity_unit": "kWh/toy car",
+          "factor_id": "EF13",
+          "factor_value": 0.0115,
+          "factor_unit": "kg CO2e/kWh",
+          "kg_per_module": 0.1093,
+          "status": "Assumption",
+          "notes": "Biogenic CO2 excluded from total, memo M1. Kerosene substitution credits excluded (documented)."
+        },
+        {
+          "ref": "E2",
+          "flow": "Residue transport (firewood and chip legs)",
+          "activity": "Residue masses at 0.38 kg/L x legs 3.3 + 10 km (firewood) and 14.3 + 10.8 km (chips), paper Table 2",
+          "activity_value": 0.00462,
+          "activity_unit": "t.km/toy car",
+          "factor_id": "EF4",
+          "factor_value": 0.5661,
+          "factor_unit": "kg CO2e/t.km",
+          "kg_per_module": 0.0026,
+          "status": "Assumption",
+          "notes": "Vehicle-km converted to tonne.km with residue mass"
+        },
+        {
+          "ref": "E3",
+          "flow": "Gasoline, residue and disposal handling",
+          "activity": "0.001 + 0.002 + 0.01 L (paper Table 2 residue/disposal sections)",
+          "activity_value": 0.013,
+          "activity_unit": "L/toy car",
+          "factor_id": "EF3",
+          "factor_value": 2.94648,
+          "factor_unit": "kg CO2e/L",
+          "kg_per_module": 0.0383,
+          "status": "Verified",
+          "notes": ""
+        },
+        {
+          "ref": "E4",
+          "flow": "Diesel, chip production",
+          "activity": "0.0006 L (paper Table 2, chip production)",
+          "activity_value": 0.0006,
+          "activity_unit": "L/toy car",
+          "factor_id": "EF2",
+          "factor_value": 3.28564,
+          "factor_unit": "kg CO2e/L",
+          "kg_per_module": 0.002,
+          "status": "Verified",
+          "notes": ""
+        },
+        {
+          "ref": "E5",
+          "flow": "Packaging incineration, transport to facility",
+          "activity": "260 g cardboard + 19.5 g wrapping paper (paper Table 2 packaging disposal 279.50 g); plastic film 1 g excluded, see open items",
+          "activity_value": 0.2805,
+          "activity_unit": "kg/toy car",
+          "factor_id": "EF15",
+          "factor_value": 0.00468568,
+          "factor_unit": "kg CO2e/kg",
+          "kg_per_module": 0.0013,
+          "status": "Assumption",
+          "notes": "DESNZ factor is transport-to-facility only per sheet guidance; biogenic CO2 in memo M1"
+        },
+        {
+          "ref": "E6",
+          "flow": "Steel fasteners to landfill",
+          "activity": "156.60 g bolts/nuts landfilled (paper Table 2, product disposal)",
+          "activity_value": 0.1566,
+          "activity_unit": "kg/toy car",
+          "factor_id": "EF16",
+          "factor_value": 0.00126435,
+          "factor_unit": "kg CO2e/kg",
+          "kg_per_module": 0.0002,
+          "status": "Verified",
+          "notes": ""
+        }
+      ],
+      "subtotal_kg_per_module": 0.1537,
+      "subtotal_t_per_fu": 0.0002,
+      "share_pct": 4.8
     }
   ],
   "totals": {
-    "screening_kg_per_module": 3.0216,
-    "screening_t_per_fu": 0.003,
-    "full_kg_per_module": 3.0216,
-    "full_t_per_fu": 0.003
+    "total_kg_per_module": 3.1753,
+    "total_t_per_fu": 0.0032
   },
   "ranges": {
-    "screening_low_kg_per_module": 2.9259,
-    "screening_high_kg_per_module": 3.5749,
-    "full_low_kg_per_module": 2.9259,
-    "full_high_kg_per_module": 3.5749,
+    "low_kg_per_module": 3.0781,
+    "high_kg_per_module": 3.7291,
     "drivers": [
       "Wood density 0.30-0.45 kg/L (j-wood.org sugi range; central 0.38)",
       "Electricity: official CO2-only 0.423 (central/low) vs OWID lifecycle 0.48343 kg/kWh 2024 (high)",
@@ -419,19 +529,28 @@
       "Steel: ICE-section 1.55 (central/low) vs DESNZ steel-cans primary 2.8639 kg/kg (high proxy)"
     ]
   },
+  "memo_items": [
+    {
+      "id": "M1",
+      "item": "Biogenic CO2 from biomass burning and packaging incineration (memo only, excluded from total)",
+      "kg_per_module": 2.9326,
+      "unit": "kg CO2 (biogenic)/toy car",
+      "notes": "EF14 wood-logs factor applied to burned wood mass 1.7624 kg plus packaging mass 0.2795 kg as labelled proxy. Reported separately per scope-1 biogenic convention; not added to total."
+    }
+  ],
   "open_items": [
     {
       "id": 1,
-      "item": "Japan-specific freight and wood factors",
-      "why": "UK DESNZ proxies used for truck, wood, cardboard; Japanese IDEA-based factors (as in the paper) are not freely published with values",
-      "where": "Stages A, C, D",
+      "item": "Japan-specific freight, wood and waste factors",
+      "why": "UK DESNZ proxies used for truck, wood, cardboard, biomass burning and landfill/incineration transport",
+      "where": "Stages A, C, D, E",
       "status": "Assumption"
     },
     {
       "id": 2,
       "item": "Wood density for volume-to-mass conversion",
       "why": "Paper volumes are finished-car cm3; central 0.38 kg/L (sugi average), range 0.30-0.45",
-      "where": "Stage A, transport masses",
+      "where": "Stage A, transport and residue masses",
       "status": "Assumption"
     },
     {
@@ -443,16 +562,16 @@
     },
     {
       "id": 4,
-      "item": "Disposal, residues and biogenic carbon",
-      "why": "Outside confirmed screening boundary; paper treats separately",
-      "where": "End of life",
+      "item": "Substitution credits for kerosene replaced by firewood/chips",
+      "why": "Excluded from this gross total (paper models credits in its net figure); including them would lower Stage E",
+      "where": "Stage E",
       "status": "Open"
     },
     {
       "id": 5,
-      "item": "Oil paint (1.68 g/car) and engine oil (0.0001 L/car)",
+      "item": "Plastic film direct incineration emissions (1 g) and oil paint (1.68 g)",
       "why": "Documented exclusions; quantities tiny and no factor chosen rather than inventing one",
-      "where": "Stages A, B",
+      "where": "Stages B, E",
       "status": "Open"
     }
   ]

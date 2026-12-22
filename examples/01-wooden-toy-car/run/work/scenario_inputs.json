@@ -1,10 +1,10 @@
 {
   "baseline": {
     "id": "S0b",
-    "name": "Current paper-based screening baseline",
-    "kg_per_module": 3.0216,
-    "t_per_fu": 0.003,
-    "scope": "Screening = full here: production, packaging and distribution only; disposal/biogenic excluded"
+    "name": "Current paper-based baseline",
+    "kg_per_module": 3.1753,
+    "t_per_fu": 0.0032,
+    "scope": "All included stages A to E, cradle-to-grave gross (no substitution credits; biogenic CO2 memo only)"
   },
   "scenarios": [
     {
@@ -22,10 +22,10 @@
           "scenario": "1135 km truck Tokyo to Hokkaido use site (paper long-transport distance)"
         }
       ],
-      "kg_per_module": 4.1352,
-      "t_per_fu": 0.0041,
-      "pct_change": 36.9,
-      "notes": "Reconstructed from paper long-transport distances and DESNZ tonne.km factors; other local legs unchanged (documented simplification)."
+      "kg_per_module": 4.2889,
+      "t_per_fu": 0.0043,
+      "pct_change": 35.1,
+      "notes": "Reconstructed from paper long-transport distances and DESNZ tonne.km factors; other local legs unchanged (documented simplification). Stage E unchanged."
     }
   ],
   "levers": [
@@ -33,23 +33,23 @@
       "id": "L1",
       "name": "Efficient manufacturing electricity",
       "change": "Manufacturing electricity 4.65 to 2.0 kWh/car (hypothetical lever, Assumption)",
-      "kg_per_module": 1.9006,
-      "t_per_fu": 0.0019,
-      "pct_change": -37.1
+      "kg_per_module": 2.0543,
+      "t_per_fu": 0.0021,
+      "pct_change": -35.3
     },
     {
       "id": "L2",
       "name": "Lightweight packaging",
-      "change": "Cardboard box 260 to 125 g/car (hypothetical lever, Assumption)",
-      "kg_per_module": 2.8596,
-      "t_per_fu": 0.0029,
-      "pct_change": -5.4
+      "change": "Cardboard box 260 to 125 g/car incl. its incineration transport (hypothetical lever, Assumption)",
+      "kg_per_module": 3.0127,
+      "t_per_fu": 0.003,
+      "pct_change": -5.1
     }
   ],
   "combined_target": {
     "name": "Combined improvement target (L1+L2)",
-    "kg_per_module": 1.7386,
-    "t_per_fu": 0.0017,
-    "pct_change": -42.5
+    "kg_per_module": 1.8917,
+    "t_per_fu": 0.0019,
+    "pct_change": -40.4
   }
 }

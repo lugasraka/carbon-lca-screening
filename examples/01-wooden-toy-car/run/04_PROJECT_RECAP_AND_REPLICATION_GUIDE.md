@@ -2,18 +2,19 @@
 
 ## Recap
 
-The question was the screening carbon footprint of one real wooden toy car,
-worked end to end as a public example for this kit. The answer is 3.0216 kg
-CO2e per toy car, with a reconstructed range from 2.9259 to 3.5749 kg. The
-scope runs from production to delivery in Tokyo.
+The question was the carbon footprint of one real wooden toy car, worked end
+to end as a public example for this kit. The answer is 3.1753 kg CO2e per toy
+car, with a reconstructed range from 3.0781 to 3.7291 kg. The scope runs
+from timber sourcing to end-of-life treatment. Biogenic CO2 (2.9326 kg) is
+a memo line, not part of the total.
 
-Manufacturing electricity dominates at 65.1%. Cardboard packaging and steel
+Manufacturing electricity dominates at 61.9%. Cardboard packaging and steel
 fasteners come next. Transport stays small once it is allocated per tonne.km.
 
 The source paper's derived gross total is about 3.28 kg per car under a full
-cradle-to-grave scope with IDEA factors. Our narrower screening scope sits
-7.9% below that figure. I read that as an order-of-magnitude check, and no
-input was tuned to get closer.
+cradle-to-grave scope with IDEA factors and substitution credits. Our gross
+total without credits sits 3.2% below that figure. I read that as an
+order-of-magnitude check, and no input was tuned to get closer.
 
 ## Decisions made along the way
 
@@ -32,9 +33,10 @@ input was tuned to get closer.
 5. UK DESNZ proxies, labelled as such. Japan-specific freight and wood
    IDEA values are not freely published. Proxies carry Assumption status
    and the gap stays on the open-items list.
-6. Disposal and biogenic carbon excluded from screening and documented
-   throughout. The paper treats biogenic carbon separately, and this run
-   does not credit it.
+6. End-of-life modelled gross (Stage E), with substitution credits
+   excluded and biogenic CO2 as memo M1. The paper models credits in its
+   net figure and treats biogenic carbon separately. This run does
+   neither, and says so wherever the total is quoted.
 
 ## Replication guide
 

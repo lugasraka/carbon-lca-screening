@@ -10,10 +10,8 @@ generated_at: 2026-12-22
 # Calculations and results — wooden toy car
 
 All results are per reference unit = 1 toy car (JSON field
-`kg_per_module`; display label "toy car"). Screening and full totals are
-identical in this example because the confirmed boundary has a single
-production scope (disposal/biogenic excluded); they are still reported
-separately and never mixed.
+`kg_per_module`; display label "toy car"). One total covers all included
+stages A to E. Biogenic CO2 is memo M1, not part of the total.
 
 ## Fixed conversions
 
@@ -70,30 +68,45 @@ rounded to 4dp; stage subtotal = sum of rounded flows.
 | D1 | Product transport, Tokyo 62 km | 0.089200 t.km (1.4387 kg × 62 km) | 0.56610 kg/t.km (EF4) | 0.0505 | Assumption |
 | | **Stage D subtotal** | | | **0.0505** | |
 
+### Stage E — End-of-life and residue treatment
+
+| Ref | Flow | Activity | × Factor | = kg CO2e/toy car | Status |
+|---|---|---|---:|---:|---|
+| E1 | Biomass burning, non-CO2 | 9.502778 kWh (34.21 MJ / 3.6) | 0.0115 kg/kWh (EF13) | 0.1093 | Assumption |
+| E2 | Residue transport | 0.004620 t.km | 0.56610 kg/t.km (EF4) | 0.0026 | Assumption |
+| E3 | Gasoline, residue handling | 0.013 L | 2.94648 kg/L (EF3) | 0.0383 | Verified |
+| E4 | Diesel, chip production | 0.0006 L | 3.28564 kg/L (EF2) | 0.0020 | Verified |
+| E5 | Packaging incineration transport | 0.2805 kg | 0.00468568 kg/kg (EF15) | 0.0013 | Assumption |
+| E6 | Steel to landfill | 0.1566 kg | 0.00126435 kg/kg (EF16) | 0.0002 | Verified |
+| | **Stage E subtotal** | | | **0.1537** | |
+
+Memo M1 (not in total): biogenic CO2 2.9326 kg per toy car from 1.7624 kg
+of burned wood plus 0.2795 kg of packaging paper, using EF14.
+
 ## Totals and roll-up
 
 | Metric | kg CO2e/toy car | t CO2e/FU |
 |---|---:|---:|
-| Screening total (A+B+C+D) | 3.0216 | 0.0030 |
-| Full total (A+B+C+D; same scope, see above) | 3.0216 | 0.0030 |
+| Total (A+B+C+D+E, all included stages) | 3.1753 | 0.0032 |
 
-Stage shares of total: A 13.9%, B 73.1%, C 11.3%, D 1.7%.
-Manufacturing electricity alone (B1, 1.9670) is 65.1% of the total —
+Stage shares of total: A 13.2%, B 69.6%, C 10.7%, D 1.6%, E 4.8%.
+Manufacturing electricity alone (B1, 1.9670) is 61.9% of the total,
 the single dominant flow, as anticipated in the brief.
 
 ## Low and high ranges (reconstructed, not source-reported)
 
 Parameter substitutions applied to the central flows:
 
-- **Low = 2.9259:** wood density 0.30 kg/L (published range low);
+- **Low = 3.0781:** wood density 0.30 kg/L (published range low);
   truck factor at 100% laden 0.30551 kg CO2e/t.km (DESNZ direct+WTT);
   electricity and steel at central values.
-- **High = 3.5749:** wood density 0.45 kg/L (published range high);
+- **High = 3.7291:** wood density 0.45 kg/L (published range high);
   electricity at lifecycle 0.48343 kg/kWh (EF12); steel at DESNZ
   steel-cans primary 2.86390131 kg/kg (EF11, proxy); truck central.
 
 Drivers (also in `model_inputs.json`): density, electricity-factor
-definition, truck laden assumption, steel proxy choice. The range is
+definition, truck laden assumption, steel proxy choice. Stage E flows stay
+central except the density-scaled residue transport term. The range is
 asymmetric (+0.55 / −0.10 around central) because the official
 electricity coefficient is CO2-only and the density/truck low variants
 move small flows.
@@ -101,7 +114,7 @@ move small flows.
 ## Rounding and checks
 
 - Flow kg rounded to 4dp; stage subtotals are sums of rounded flows;
-  totals are sums of stage subtotals (3.0216 exactly).
+  totals are sums of stage subtotals (3.1753 exactly).
 - Every flow recomputes as activity × factor within 0.0002 (Excel
   validation, phase 4); `tools/verify_run.py` re-checks all arithmetic.
 - Stage t/FU values are subtotal/1000 (1 car per FU).
@@ -111,15 +124,16 @@ move small flows.
 Paper climate headline: 0.45 kg CO2e/product/year × 7.29-year lifespan
 = 3.2805 kg CO2e per car, gross of biogenic carbon, full cradle-to-grave
 scope with Japanese IDEA-database factors and disposal/residue energy
-credits. Our screening result 3.0216 kg/toy car (production scope,
-official/UK-proxy factors, no disposal/biogenic terms) is 7.9% below
-that derived figure — same order of magnitude, differences attributable
-to scope and factor sources as documented. This is a sanity check only;
-no input was tuned to match it.
+credits. Our cradle-to-grave gross total of 3.1753 kg per toy car (official
+and UK-proxy factors, substitution credits excluded, biogenic CO2 as memo
+M1) is 3.2% below that derived figure, same order of magnitude, with the
+remaining difference attributable to the excluded credits and factor
+sources as documented. This is a sanity check only; no input was tuned
+to match it.
 
 ## Handoff
 
 - `Read:` brief, 01, 02; computed into work/model_inputs.json.
-- `Key facts:` Total 3.0216 kg CO2e/toy car (screening = full); B dominates (73.1%); reconstructed range 2.9259–3.5749; JSON reconciles by construction and verifier.
-- `Open questions:` Japan-specific freight/wood factors; disposal/biogenic scope (open items 1, 4).
+- `Key facts:` Total 3.1753 kg CO2e/toy car (all included stages A to E); B dominates (69.6%); reconstructed range 3.0781 to 3.7291; memo biogenic CO2 2.9326 kg not in total; JSON reconciles by construction and verifier.
+- `Open questions:` Japan-specific freight/wood/waste factors; substitution credits (open items 1, 4).
 - `Conflicts:` None. Paper cross-check difference explained, not hidden.

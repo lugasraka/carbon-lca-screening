@@ -33,21 +33,23 @@ should be able to replicate the process on their own product.
 
 ## System boundary and exclusions
 
-**Included (screening = full in this example):**
+**Included (all life cycle stages by default):**
 
 - A — Timber sourcing and lumber production (finished wood inputs, forestry
   and lumber fuels/electricity, inbound transport legs)
 - B — Toy manufacturing (electricity, steel fasteners)
 - C — Packaging production (cardboard box, wrapping paper, film)
 - D — Distribution to user (62 km truck leg within Tokyo)
+- E — End-of-life and residue treatment (residue transport and biomass burning, packaging incineration transport, steel landfill; biogenic CO2 as memo M1; substitution credits excluded)
 
 **Excluded (documented, not silent):**
 
-- Residue management (firewood/chips/incineration) and product
-  disposal/recycling — in the source paper's full scope, outside this
-  screening boundary.
-- Biogenic carbon storage/release — treated separately in the source paper;
-  not credited or debited here.
+- Substitution credits for kerosene replaced by firewood/chips. Stage E is
+  modelled gross, without the avoided-fuel credit the paper models in its
+  net figure.
+- Biogenic CO2 is reported as memo M1 (2.9326 kg per toy car), not folded
+  into the total.
+- Direct incineration emissions from the 1 g plastic film (no factor chosen).
 - Use phase (toy requires no power).
 - Oil-based paint (1.68 g/car) and engine oil (0.0001 L/car): documented
   exclusions; no factor was chosen rather than inventing one.
@@ -117,5 +119,6 @@ Slug: `wooden-toy-car`.
 ## User confirmation
 
 Confirmed by the project owner in chat on 2026-12-22: real wooden toy car
-selected over a synthetic example; screening boundary, paper cross-check
-approach, and unit-label parameterisation approved. Proceed to Phase 1.
+selected over a synthetic example; cradle-to-grave boundary including
+end-of-life modelling, paper cross-check approach, and unit-label
+parameterisation approved. Proceed to Phase 1.

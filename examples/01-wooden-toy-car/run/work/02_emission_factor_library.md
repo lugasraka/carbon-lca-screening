@@ -31,6 +31,10 @@ the official Japanese coefficient list instead.
 | EF10 | Container ship (average), direct + WTT, UK proxy — scenario only | 0.01977 | kg CO2e/t.km | DESNZ 2025, Freighting goods "Container ship — Average" 0.01612 + WTT-delivery Average 0.00365 | Verified |
 | EF11 | Steel cans, primary — range-high proxy only | 2.86390131 | kg CO2e/kg | DESNZ 2025, Material use: "Metal: steel cans" 2863.90131 kg CO2e/tonne | Verified |
 | EF12 | Japan electricity lifecycle intensity 2024 — range-high only | 0.48343 | kg CO2e/kWh | Our World in Data grapher `electricity-mix`, carbon_intensity metric, Japan 2024 row: 483.43 g/kWh (lifecycle series) — https://ourworldindata.org/grapher/electricity-mix?metric=carbon_intensity&country=JPN | Verified |
+| EF13 | Biomass combustion, non-CO2 (wood logs/chips) | 0.0115 | kg CO2e/kWh | DESNZ 2025 full set, Bioenergy sheet: Wood logs kWh 0.0115, Wood chips kWh 0.0115 | Verified |
+| EF14 | Biogenic CO2 from wood combustion, memo only | 1.43623 | kg CO2/kg | DESNZ 2025 full set, Outside of scopes sheet: Wood logs 1436.23 kg CO2 per tonne | Verified |
+| EF15 | Paper/board incineration, transport to facility component | 0.00468568 | kg CO2e/kg | DESNZ 2025, Waste disposal sheet, Paper and board incineration column 4.68568 kg/tonne (transport only per guidance row 12) | Verified |
+| EF16 | Metals landfill, gate to grave | 0.00126435 | kg CO2e/kg | DESNZ 2025, Waste disposal sheet, Construction Metals landfill column 1.26435 kg/tonne | Verified |
 
 ## Fuel selectors and switches
 
@@ -61,10 +65,11 @@ the official Japanese coefficient list instead.
 ## Placeholders and ranges
 
 No central-result factor is a placeholder. Proxies are `Assumption` at
-flow level where geography/product-form substitution occurs (UK→Japan,
-section steel→fasteners, truck class mapping, density). Range variants
-EF11/EF12 and the laden/density variants are documented in the
-calculation artifact; they are not source-reported ranges from the paper.
+flow level where geography/product-form substitution occurs (UK to Japan,
+section steel to fasteners, truck class mapping, density, waste factors).
+Range variants EF11/EF12 and the laden/density variants are documented in
+the calculation artifact; they are not source-reported ranges from the paper.
+EF14 is memo-only and never enters the total.
 
 ## Verification notes
 

@@ -6,8 +6,9 @@
       "chart_type": "BAR_CLUSTERED",
       "categories": [
         "D Distribution",
-        "A Timber+lumber",
+        "E End-of-life",
         "C Packaging",
+        "A Timber+lumber",
         "B Manufacturing"
       ],
       "series": [
@@ -15,8 +16,9 @@
           "name": "kg CO2e/toy car",
           "values": [
             0.0505,
-            0.4204,
+            0.1537,
             0.341,
+            0.4204,
             2.2097
           ]
         }
@@ -34,10 +36,10 @@
         "Mfg electricity",
         "Cardboard",
         "Steel bolts",
-        "Small-diam. wood",
+        "Small wood",
+        "Biomass",
         "Lumber",
-        "Diesel",
-        "Product transport"
+        "Diesel"
       ],
       "series": [
         {
@@ -47,9 +49,9 @@
             0.3119,
             0.2427,
             0.1603,
+            0.1093,
             0.1042,
-            0.069,
-            0.0505
+            0.069
           ]
         }
       ],
@@ -73,11 +75,11 @@
         {
           "name": "kg CO2e/toy car",
           "values": [
-            3.0216,
-            4.1352,
-            1.9006,
-            2.8596,
-            1.7386
+            3.1753,
+            4.2889,
+            2.0543,
+            3.0127,
+            1.8917
           ]
         }
       ],

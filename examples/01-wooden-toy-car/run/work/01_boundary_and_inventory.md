@@ -12,11 +12,10 @@ generated_at: 2026-12-22
 ## Study frame
 
 Screening carbon footprint (GWP100) of one wooden toy car including
-packaging, delivered to the user in Tokyo. Production-scope screening:
-timber sourcing → lumber → manufacturing → packaging → distribution.
-Disposal, residue management and biogenic carbon are excluded and
-documented (contrary to the source paper's full cradle-to-grave scope —
-see cross-check in the report).
+packaging, delivered to the user in Tokyo, with end-of-life treatment
+modelled gross as Stage E. Flow: timber sourcing, lumber, manufacturing,
+packaging, distribution, end-of-life and residue treatment. Substitution
+credits are excluded and documented. Biogenic CO2 is memo M1.
 
 ## Functional unit and reference flow
 
@@ -81,6 +80,20 @@ flagged in the calculation artifact.
 |---|---:|---|---|---|
 | Product transport, 4 t truck, Tokyo | 62.00 | km | Paper Table 2 | Verified (published) |
 
+### Stage E — End-of-life and residue treatment
+
+| Flow | Quantity | Unit | Source location | Status |
+|---|---:|---|---|---|
+| Biomass burned, non-CO2 (all residue + product firewood/chips) | 34.21 | MJ | Paper Table 2 disposal sections (3.53 + 1.39 + 8.95 + 20.34 MJ) | Verified (published) |
+| Residue transport legs | 3.3 + 10 + 14.3 + 10.8 | km | Paper Table 2 | Verified (published) |
+| Gasoline, residue/disposal handling | 0.013 | L | Paper Table 2 | Verified (published) |
+| Diesel, chip production | 0.0006 | L | Paper Table 2 | Verified (published) |
+| Packaging to incineration (cardboard + paper) | 279.50 | g | Paper Table 2, packaging disposal | Verified (published) |
+| Steel bolts/nuts to landfill | 156.60 | g | Paper Table 2, product disposal | Verified (published) |
+
+Substitution credits (kerosene replaced: 2.83 + 1.31 + 7.16 + 16.27 MJ) are
+excluded from this gross total and documented as an open item.
+
 ## Open items and decisions
 
 - **Volume double-counting avoided:** material flows use finished-car
@@ -92,8 +105,7 @@ flagged in the calculation artifact.
   be indefensible.
 - **Density conversion:** 0.38 kg/L central (sugi average specific gravity
   0.38, j-wood.org; published range 0.30–0.45) — `Assumption`.
-- **Documented exclusions:** paint, engine oil, residues, disposal,
-  biogenic carbon (see brief).
+- **Documented exclusions:** paint, engine oil, plastic-film direct incineration, and substitution credits (see brief). Biogenic CO2 is memo M1.
 
 ## Assumptions
 
@@ -104,6 +116,6 @@ steel + packaging. All flagged for the factor library/calculator.
 ## Handoff
 
 - `Read:` work/00_project_brief.md, work/00_input_register.md, input pack.
-- `Key facts:` Production screening A–D; finished wood volume 2635.83 cm³/car; manufacturing electricity 4.65 kWh/car dominates activity data; transport distances are vehicle-km requiring tonne.km conversion.
+- `Key facts:` Cradle-to-grave gross A to E; finished wood volume 2635.83 cm³/car; manufacturing electricity 4.65 kWh/car dominates activity data; transport distances are vehicle-km requiring tonne.km conversion.
 - `Open questions:` Verified factors for Japan electricity, fuels, freight, wood, steel, board/paper/film; density evidence.
-- `Conflicts:` None within inputs. Paper's cradle-to-grave scope differs from this screening boundary by design (brief-confirmed).
+- `Conflicts:` None within inputs. Scope now aligns with the paper's cradle-to-grave scope, except substitution credits and biogenic CO2 treatment (brief-documented decisions).

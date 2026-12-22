@@ -9,9 +9,9 @@ generated_at: 2026-12-22
 
 # Scenarios and ranges — wooden toy car
 
-Baseline (`S0b`): paper-based screening result, 3.0216 kg CO2e/toy car
-(0.0030 t/FU), scope = production + packaging + distribution; disposal
-and biogenic carbon excluded. All scenario values reconcile to
+Baseline (`S0b`): paper-based result, 3.1753 kg CO2e/toy car
+(0.0032 t/FU), scope = all included stages A to E (cradle-to-grave gross;
+substitution credits excluded, biogenic CO2 memo only). All scenario values reconcile to
 `work/scenario_inputs.json`.
 
 ## Downside — long-transport variant (paper Table 2)
@@ -23,17 +23,17 @@ Parameter changes vs baseline:
 | Log supply | Domestic logs; local truck legs (10/11/16 km) | Imported logs by container ship, Los Angeles → Tokyo, 9724 km (added leg on log mass 1.2470 kg → 12.126 t.km × EF10) |
 | Product distribution | 62 km within Tokyo | 1135 km Tokyo → Hokkaidō use site (paper long-transport distance; replaces the 62 km leg on shipped mass 1.4387 kg) |
 
-Result: **4.1352 kg CO2e/toy car (+36.9%)**. Simplification documented:
+Result: **4.2889 kg CO2e/toy car (+35.1%)**. Simplification documented:
 other local legs are unchanged rather than re-modelled for an import
 supply chain; no disposal switch (paper's incineration variant) is
-modelled because disposal is outside this screening boundary.
+modelled, so Stage E stays at its central gross value (documented simplification).
 
 ## Improvement levers (hypothetical — Assumptions, not measured)
 
 | ID | Lever | Change | Result kg CO2e/toy car | Δ vs baseline |
 |---|---|---|---:|---:|
-| L1 | Efficient manufacturing electricity | 4.65 → 2.0 kWh/car | 1.9006 | −37.1% |
-| L2 | Lightweight packaging | Cardboard 260 → 125 g/car | 2.8596 | −5.4% |
+| L1 | Efficient manufacturing electricity | 4.65 to 2.0 kWh/car | 2.0543 | −35.3% |
+| L2 | Lightweight packaging | Cardboard 260 to 125 g/car, incl. incineration transport | 3.0127 | −5.1% |
 
 L1 targets the documented hotspot (manufacturing electricity, 65.1% of
 baseline). Both lever quantities are scenario assumptions chosen to
@@ -42,7 +42,7 @@ manufacturer without further evidence.
 
 ## Combined improvement target
 
-L1 + L2 combined: **1.7386 kg CO2e/toy car (−42.5%)**.
+L1 + L2 combined: **1.8917 kg CO2e/toy car (−40.4%)**.
 
 ## Parameter-change matrix
 
@@ -55,7 +55,7 @@ L1 + L2 combined: **1.7386 kg CO2e/toy car (−42.5%)**.
 
 ## Range drivers (from calculation artifact)
 
-Reconstructed range 2.9259–3.5749 kg CO2e/toy car: wood density
+Reconstructed range 3.0781 to 3.7291 kg CO2e per toy car: wood density
 0.30–0.45 kg/L, electricity official-CO2-only vs lifecycle definition,
 truck laden factor, steel proxy (ICE section vs DESNZ steel cans).
 Ranges and scenarios answer different questions: ranges bound the
@@ -74,6 +74,6 @@ the system itself.
 ## Handoff
 
 - `Read:` 01, 02, 03, model_inputs.json.
-- `Key facts:` Baseline 3.0216; downside 4.1352 (+36.9%); L1 1.9006 (−37.1%); L2 2.8596 (−5.4%); combined 1.7386 (−42.5%). Better distribution logistics matter more than packaging in the downside; manufacturing electricity dominates improvement potential.
+- `Key facts:` Baseline 3.1753; downside 4.2889 (+35.1%); L1 2.0543 (-35.3%); L2 3.0127 (-5.1%); combined 1.8917 (-40.4%). Better distribution logistics matter more than packaging in the downside; manufacturing electricity dominates improvement potential.
 - `Open questions:` Whether a Japan-specific shipping/truck factor would change the downside materially (open item 1 in model_inputs).
 - `Conflicts:` None.

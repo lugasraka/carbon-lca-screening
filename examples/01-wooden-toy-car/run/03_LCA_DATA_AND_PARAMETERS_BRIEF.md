@@ -1,23 +1,23 @@
 # Brief: wooden toy car footprint
 
-**3.0216 kg CO2e per toy car** (0.0030 t/FU), reconstructed range
-2.9259 to 3.5749. One wooden toy car (29 × 15 × 15.5 cm) including packaging,
-delivered in Tokyo. Screening scope: timber, lumber, manufacturing,
-packaging, distribution. Disposal and biogenic carbon are excluded and
-documented.
+**3.1753 kg CO2e per toy car** (0.0032 t/FU), reconstructed range
+3.0781 to 3.7291. One wooden toy car (29 × 15 × 15.5 cm) including packaging,
+delivered in Tokyo, with end-of-life treatment modelled gross. Biogenic CO2
+(2.9326 kg) is reported as a memo line, not in the total.
 
 ## Where it comes from
 
 | Stage | kg CO2e/toy car | Share |
 |---|---:|---:|
-| A Timber + lumber | 0.4204 | 13.9% |
-| B Manufacturing | 2.2097 | 73.1% |
-| C Packaging | 0.3410 | 11.3% |
-| D Distribution | 0.0505 | 1.7% |
+| A Timber + lumber | 0.4204 | 13.2% |
+| B Manufacturing | 2.2097 | 69.6% |
+| C Packaging | 0.3410 | 10.7% |
+| D Distribution | 0.0505 | 1.6% |
+| E End-of-life + residues | 0.1537 | 4.8% |
 
-Manufacturing electricity alone is 1.9670 kg (65.1%). Cardboard box
+Manufacturing electricity alone is 1.9670 kg (61.9%). Cardboard box
 0.3119 kg and steel bolts/nuts 0.2427 kg are next. Transport is small
-(0.0706 kg all legs) once allocated per tonne.km instead of per vehicle.
+(about 0.07 kg all legs) once allocated per tonne.km instead of per vehicle.
 
 ## Data in one line each
 
@@ -32,9 +32,9 @@ Manufacturing electricity alone is 1.9670 kg (65.1%). Cardboard box
 ## What could change it
 
 - Long-transport downside (imported logs + 1135 km delivery):
-  4.1352 kg (+36.9%).
-- Efficient manufacturing lever (hypothetical): 1.9006 kg (−37.1%).
-- Combined levers: 1.7386 kg (−42.5%).
+  4.2889 kg (+35.1%).
+- Efficient manufacturing lever (hypothetical): 2.0543 kg (−35.3%).
+- Combined levers: 1.8917 kg (−40.4%).
 
 ![Brief flow](figures/brief_flow.png)
 

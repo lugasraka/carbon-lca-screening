@@ -14,17 +14,17 @@
           },
           "files": {
             "assets/ASSET-CREDITS.md": "3f26d4dc1a572f6ef3d9bd7a8cddad2245f348f999ec2d6b16099c5fc43a6d69",
-            "assets/chart-specs.json": "a707273f880ac7ac6c0a3dfa64f9144a700e38c94ad28d22328884bbc846031e",
+            "assets/chart-specs.json": "196a45dc7de3d614f077010c417f3b9cb824e3c555e1e464d708b9cad10637a5",
             "assets/themes/bold-tech.css": "93ce7b1ec7e992797e46a126cf17a780a3d1ca7f2f52b0bf2b5db9ab0dad1721",
             "assets/themes/field-guide.css": "33dd5e154850f0dc70e7004386809bf73aa494d77a30c8c21a00dce1239891e2",
             "assets/themes/modern-consulting.css": "d1a9b30a3cc9a04d8314f2535d3494525a3d0f3e8be36cd48a1bf20c1d3c494b",
             "assets/themes/theme.json": "5f7131d2ab577f58c7b7a16a5700235c3b6120d092ca20be42cd8d50ca7ab5a5",
             "assets/themes/warm-minimal.css": "8b70a8226901fa4533eddcc85e4ccdedb53797ff41d6f316507019e99a8cd03b",
-            "slides/slide01.html": "817c784aec5826dcd824a6e63bdf05d160ce296e775574e9170ef38e34443801"
+            "slides/slide01.html": "94663ed8a627360c2520e7acb337311e099b69ff2012da023b67c38453b3bd72"
           }
         },
         "images": {
-          "qa/slides/slide01.jpg": "cb355374ad986e75f6c7e1a53560f064826d08c9f9d6503fe4ed55e48ce9bb20"
+          "qa/slides/slide01.jpg": "a9234c5ad2dba76968804e7d2034496c677456e7463fd54b7eb3ead7e8d62a09"
         }
       },
       "slides/slide02.html": {
@@ -39,17 +39,17 @@
           },
           "files": {
             "assets/ASSET-CREDITS.md": "3f26d4dc1a572f6ef3d9bd7a8cddad2245f348f999ec2d6b16099c5fc43a6d69",
-            "assets/chart-specs.json": "a707273f880ac7ac6c0a3dfa64f9144a700e38c94ad28d22328884bbc846031e",
+            "assets/chart-specs.json": "196a45dc7de3d614f077010c417f3b9cb824e3c555e1e464d708b9cad10637a5",
             "assets/themes/bold-tech.css": "93ce7b1ec7e992797e46a126cf17a780a3d1ca7f2f52b0bf2b5db9ab0dad1721",
             "assets/themes/field-guide.css": "33dd5e154850f0dc70e7004386809bf73aa494d77a30c8c21a00dce1239891e2",
             "assets/themes/modern-consulting.css": "d1a9b30a3cc9a04d8314f2535d3494525a3d0f3e8be36cd48a1bf20c1d3c494b",
             "assets/themes/theme.json": "5f7131d2ab577f58c7b7a16a5700235c3b6120d092ca20be42cd8d50ca7ab5a5",
             "assets/themes/warm-minimal.css": "8b70a8226901fa4533eddcc85e4ccdedb53797ff41d6f316507019e99a8cd03b",
-            "slides/slide02.html": "85cbd5e509816f890a0b2c3a468282031c2a6ef49fe897bc7d003a8a15fc7332"
+            "slides/slide02.html": "a90143aca92742902751d58b3abc28e144229b94fb284205dee0ceff439a47d0"
           }
         },
         "images": {
-          "qa/slides/slide02.jpg": "bda81c9baf12f475134b063e8e68e703c3d2efbfdaa4e31309206be04fbb4680"
+          "qa/slides/slide02.jpg": "d1b0d65e4a2a95cdbd56bb29dd2831fcf8f0cb2ebdaecc7a55da65e6d4ec1657"
         }
       },
       "slides/slide03.html": {
@@ -64,17 +64,17 @@
           },
           "files": {
             "assets/ASSET-CREDITS.md": "3f26d4dc1a572f6ef3d9bd7a8cddad2245f348f999ec2d6b16099c5fc43a6d69",
-            "assets/chart-specs.json": "a707273f880ac7ac6c0a3dfa64f9144a700e38c94ad28d22328884bbc846031e",
+            "assets/chart-specs.json": "196a45dc7de3d614f077010c417f3b9cb824e3c555e1e464d708b9cad10637a5",
             "assets/themes/bold-tech.css": "93ce7b1ec7e992797e46a126cf17a780a3d1ca7f2f52b0bf2b5db9ab0dad1721",
             "assets/themes/field-guide.css": "33dd5e154850f0dc70e7004386809bf73aa494d77a30c8c21a00dce1239891e2",
             "assets/themes/modern-consulting.css": "d1a9b30a3cc9a04d8314f2535d3494525a3d0f3e8be36cd48a1bf20c1d3c494b",
             "assets/themes/theme.json": "5f7131d2ab577f58c7b7a16a5700235c3b6120d092ca20be42cd8d50ca7ab5a5",
             "assets/themes/warm-minimal.css": "8b70a8226901fa4533eddcc85e4ccdedb53797ff41d6f316507019e99a8cd03b",
-            "slides/slide03.html": "e804fa7064c9260181d9ceb4c2e71880730ae758dd8083e0e343212d9f0bf8c7"
+            "slides/slide03.html": "8aca9f3c68a31b6d6d684b0fe34f9d26dcd799b412d2e329199a3c4ef68d4594"
           }
         },
         "images": {
-          "qa/slides/slide03.jpg": "e20e58acbd18c1193c62b10fe8bfad84a9ffe736896b26852030e8bc97c5e371"
+          "qa/slides/slide03.jpg": "936295f94c068a903089d2d4070e6df4bdf0c6007eb6a0a44a79d7ca6c456241"
         }
       },
       "slides/slide04.html": {
@@ -89,17 +89,17 @@
           },
           "files": {
             "assets/ASSET-CREDITS.md": "3f26d4dc1a572f6ef3d9bd7a8cddad2245f348f999ec2d6b16099c5fc43a6d69",
-            "assets/chart-specs.json": "a707273f880ac7ac6c0a3dfa64f9144a700e38c94ad28d22328884bbc846031e",
+            "assets/chart-specs.json": "196a45dc7de3d614f077010c417f3b9cb824e3c555e1e464d708b9cad10637a5",
             "assets/themes/bold-tech.css": "93ce7b1ec7e992797e46a126cf17a780a3d1ca7f2f52b0bf2b5db9ab0dad1721",
             "assets/themes/field-guide.css": "33dd5e154850f0dc70e7004386809bf73aa494d77a30c8c21a00dce1239891e2",
             "assets/themes/modern-consulting.css": "d1a9b30a3cc9a04d8314f2535d3494525a3d0f3e8be36cd48a1bf20c1d3c494b",
             "assets/themes/theme.json": "5f7131d2ab577f58c7b7a16a5700235c3b6120d092ca20be42cd8d50ca7ab5a5",
             "assets/themes/warm-minimal.css": "8b70a8226901fa4533eddcc85e4ccdedb53797ff41d6f316507019e99a8cd03b",
-            "slides/slide04.html": "7910d301923106c68c0cd056b502f6c4b9aa8949bee9f2f00f9733b28e2e3ac2"
+            "slides/slide04.html": "65e6ffed5d7d92720a628682989333c6a376f63e7504e25fc0884cf7dba1bd98"
           }
         },
         "images": {
-          "qa/slides/slide04.jpg": "39417f3b5175d7911ec95cc0cd766a067bb22a8f50928650029d791feb24daf7"
+          "qa/slides/slide04.jpg": "12bf1f6ae8bb7dbd4fcb290ca752e1d2a18dbf39ff8f63b76f008699fefe1d61"
         }
       },
       "slides/slide05.html": {
@@ -114,17 +114,17 @@
           },
           "files": {
             "assets/ASSET-CREDITS.md": "3f26d4dc1a572f6ef3d9bd7a8cddad2245f348f999ec2d6b16099c5fc43a6d69",
-            "assets/chart-specs.json": "a707273f880ac7ac6c0a3dfa64f9144a700e38c94ad28d22328884bbc846031e",
+            "assets/chart-specs.json": "196a45dc7de3d614f077010c417f3b9cb824e3c555e1e464d708b9cad10637a5",
             "assets/themes/bold-tech.css": "93ce7b1ec7e992797e46a126cf17a780a3d1ca7f2f52b0bf2b5db9ab0dad1721",
             "assets/themes/field-guide.css": "33dd5e154850f0dc70e7004386809bf73aa494d77a30c8c21a00dce1239891e2",
             "assets/themes/modern-consulting.css": "d1a9b30a3cc9a04d8314f2535d3494525a3d0f3e8be36cd48a1bf20c1d3c494b",
             "assets/themes/theme.json": "5f7131d2ab577f58c7b7a16a5700235c3b6120d092ca20be42cd8d50ca7ab5a5",
             "assets/themes/warm-minimal.css": "8b70a8226901fa4533eddcc85e4ccdedb53797ff41d6f316507019e99a8cd03b",
-            "slides/slide05.html": "57300657627f8ea80bfa19cf35a9484a928a54b1762caccbd51547ca443ea9b7"
+            "slides/slide05.html": "cb4dfa7ed9904d90a10ebe97ac85af87600b30b95f174ec76a6a0a3950892966"
           }
         },
         "images": {
-          "qa/slides/slide05.jpg": "407b15f0710fd800304f730a0a275507d2f5f84496312c93ea6638cde1783fdc"
+          "qa/slides/slide05.jpg": "ba6752905e39427344c8194824985ded5ddb79186758f01fed5b0bd5db279a56"
         }
       },
       "slides/slide06.html": {
@@ -139,17 +139,17 @@
           },
           "files": {
             "assets/ASSET-CREDITS.md": "3f26d4dc1a572f6ef3d9bd7a8cddad2245f348f999ec2d6b16099c5fc43a6d69",
-            "assets/chart-specs.json": "a707273f880ac7ac6c0a3dfa64f9144a700e38c94ad28d22328884bbc846031e",
+            "assets/chart-specs.json": "196a45dc7de3d614f077010c417f3b9cb824e3c555e1e464d708b9cad10637a5",
             "assets/themes/bold-tech.css": "93ce7b1ec7e992797e46a126cf17a780a3d1ca7f2f52b0bf2b5db9ab0dad1721",
             "assets/themes/field-guide.css": "33dd5e154850f0dc70e7004386809bf73aa494d77a30c8c21a00dce1239891e2",
             "assets/themes/modern-consulting.css": "d1a9b30a3cc9a04d8314f2535d3494525a3d0f3e8be36cd48a1bf20c1d3c494b",
             "assets/themes/theme.json": "5f7131d2ab577f58c7b7a16a5700235c3b6120d092ca20be42cd8d50ca7ab5a5",
             "assets/themes/warm-minimal.css": "8b70a8226901fa4533eddcc85e4ccdedb53797ff41d6f316507019e99a8cd03b",
-            "slides/slide06.html": "d2a460914229a86faa34abae275d696b676a5631af30b1548b19c0e7701e8830"
+            "slides/slide06.html": "0e5423cf5197c0ea28268c9bae638c88c1961368160049e5309ca05483c30885"
           }
         },
         "images": {
-          "qa/slides/slide06.jpg": "6811d583acd5be22f86258b39dff280c28f0f2a801d2b13c79f3e92d967c2bcd"
+          "qa/slides/slide06.jpg": "84b1a6c7551cdead18743922caf69f96c80d4e7ba28dce8f70d5d76f86b76089"
         }
       },
       "slides/slide07.html": {
@@ -164,17 +164,17 @@
           },
           "files": {
             "assets/ASSET-CREDITS.md": "3f26d4dc1a572f6ef3d9bd7a8cddad2245f348f999ec2d6b16099c5fc43a6d69",
-            "assets/chart-specs.json": "a707273f880ac7ac6c0a3dfa64f9144a700e38c94ad28d22328884bbc846031e",
+            "assets/chart-specs.json": "196a45dc7de3d614f077010c417f3b9cb824e3c555e1e464d708b9cad10637a5",
             "assets/themes/bold-tech.css": "93ce7b1ec7e992797e46a126cf17a780a3d1ca7f2f52b0bf2b5db9ab0dad1721",
             "assets/themes/field-guide.css": "33dd5e154850f0dc70e7004386809bf73aa494d77a30c8c21a00dce1239891e2",
             "assets/themes/modern-consulting.css": "d1a9b30a3cc9a04d8314f2535d3494525a3d0f3e8be36cd48a1bf20c1d3c494b",
             "assets/themes/theme.json": "5f7131d2ab577f58c7b7a16a5700235c3b6120d092ca20be42cd8d50ca7ab5a5",
             "assets/themes/warm-minimal.css": "8b70a8226901fa4533eddcc85e4ccdedb53797ff41d6f316507019e99a8cd03b",
-            "slides/slide07.html": "17ed80e7202a45728d50eab910df70feed2b67694a6d371bae99c90202f149fa"
+            "slides/slide07.html": "c6471877958143f697c372eed9bd8ed241a74c38e7b0cc95ecd53fe9c30872c3"
           }
         },
         "images": {
-          "qa/slides/slide07.jpg": "294691ff54fb662c147125be609e519bd0d4ad31d4a66576a2444bf1218d1c64"
+          "qa/slides/slide07.jpg": "1e96515764fd08b652c00017356df54711dcdb73e16158506f851faf8e96b230"
         }
       },
       "slides/slide08.html": {
@@ -189,17 +189,17 @@
           },
           "files": {
             "assets/ASSET-CREDITS.md": "3f26d4dc1a572f6ef3d9bd7a8cddad2245f348f999ec2d6b16099c5fc43a6d69",
-            "assets/chart-specs.json": "a707273f880ac7ac6c0a3dfa64f9144a700e38c94ad28d22328884bbc846031e",
+            "assets/chart-specs.json": "196a45dc7de3d614f077010c417f3b9cb824e3c555e1e464d708b9cad10637a5",
             "assets/themes/bold-tech.css": "93ce7b1ec7e992797e46a126cf17a780a3d1ca7f2f52b0bf2b5db9ab0dad1721",
             "assets/themes/field-guide.css": "33dd5e154850f0dc70e7004386809bf73aa494d77a30c8c21a00dce1239891e2",
             "assets/themes/modern-consulting.css": "d1a9b30a3cc9a04d8314f2535d3494525a3d0f3e8be36cd48a1bf20c1d3c494b",
             "assets/themes/theme.json": "5f7131d2ab577f58c7b7a16a5700235c3b6120d092ca20be42cd8d50ca7ab5a5",
             "assets/themes/warm-minimal.css": "8b70a8226901fa4533eddcc85e4ccdedb53797ff41d6f316507019e99a8cd03b",
-            "slides/slide08.html": "c826d971098df76005a450456e8d93ae304a3c0419635ed9b4d79ae8cfe98bcf"
+            "slides/slide08.html": "2e48bfb2f40a17fd7ed7b3c3351c1a4cf7a737b19bf48fbc02223042a08d3eda"
           }
         },
         "images": {
-          "qa/slides/slide08.jpg": "0d14cbf29d3969199a638c5a32e1cc5836f70ec4df2dd26aa6ea6c29b27ff7c4"
+          "qa/slides/slide08.jpg": "44820fd74724c76871c6a199dd3896f7709156ec86661e4e5acdd882e199c238"
         }
       },
       "slides/slide09.html": {
@@ -214,7 +214,7 @@
           },
           "files": {
             "assets/ASSET-CREDITS.md": "3f26d4dc1a572f6ef3d9bd7a8cddad2245f348f999ec2d6b16099c5fc43a6d69",
-            "assets/chart-specs.json": "a707273f880ac7ac6c0a3dfa64f9144a700e38c94ad28d22328884bbc846031e",
+            "assets/chart-specs.json": "196a45dc7de3d614f077010c417f3b9cb824e3c555e1e464d708b9cad10637a5",
             "assets/themes/bold-tech.css": "93ce7b1ec7e992797e46a126cf17a780a3d1ca7f2f52b0bf2b5db9ab0dad1721",
             "assets/themes/field-guide.css": "33dd5e154850f0dc70e7004386809bf73aa494d77a30c8c21a00dce1239891e2",
             "assets/themes/modern-consulting.css": "d1a9b30a3cc9a04d8314f2535d3494525a3d0f3e8be36cd48a1bf20c1d3c494b",
@@ -230,11 +230,11 @@
     },
     "deck": {
       "inputs": {
-        "artifact_sha256": "37f3ba8bdc7de79a3f771f4598e32593dfaa5deb56d0e5600728c47fff6afb09"
+        "artifact_sha256": "0245744d22fe309cc6c130c89e593d13cef1b22b9f1bd290c234f78fa12de369"
       },
       "images": {
-        "qa/deck/contact-01.jpg": "73504a871d00d289e247e361d8c65d27d8184c8b04992cb94056c8db897c8a98",
-        "qa/deck/contact-02.jpg": "0347af644184a7037dbb5dd92f129894b53a2514aa2d563a0561482eb426a067",
+        "qa/deck/contact-01.jpg": "bffa5d5e82e2fa15163dbe2f45929f3f16adbb4089c26ba31a4db6a7eb217630",
+        "qa/deck/contact-02.jpg": "b6094073422c7bb8929086294da4f12ec1c4bb8728ac057b00cf1dcb35565b0f",
         "qa/deck/contact-03.jpg": "76221e7c39c7d58b4fada89534e0579bfabaebc8d03379e55a747ff57a85fed3"
       }
     }
@@ -243,7 +243,7 @@
     "slides": {
       "slides/slide01.html": {
         "verdict": "pass",
-        "summary": "All 9 slides inspected visually after final fixes (dark cover source contrast, slide 5 table now top 5 flows plus Other). No clipping or overlap; chart data verified against run JSON.",
+        "summary": "All 9 slides inspected after v3 fixes: five-stage roadmap, stage ranking with Stage E, Pareto top seven incl. biomass burning, tornado, scenarios, cross-check. No clipping or overlap in final renders.",
         "issues": [],
         "ok": true,
         "review_mode": "host",
@@ -259,23 +259,23 @@
             },
             "files": {
               "assets/ASSET-CREDITS.md": "3f26d4dc1a572f6ef3d9bd7a8cddad2245f348f999ec2d6b16099c5fc43a6d69",
-              "assets/chart-specs.json": "a707273f880ac7ac6c0a3dfa64f9144a700e38c94ad28d22328884bbc846031e",
+              "assets/chart-specs.json": "196a45dc7de3d614f077010c417f3b9cb824e3c555e1e464d708b9cad10637a5",
               "assets/themes/bold-tech.css": "93ce7b1ec7e992797e46a126cf17a780a3d1ca7f2f52b0bf2b5db9ab0dad1721",
               "assets/themes/field-guide.css": "33dd5e154850f0dc70e7004386809bf73aa494d77a30c8c21a00dce1239891e2",
               "assets/themes/modern-consulting.css": "d1a9b30a3cc9a04d8314f2535d3494525a3d0f3e8be36cd48a1bf20c1d3c494b",
               "assets/themes/theme.json": "5f7131d2ab577f58c7b7a16a5700235c3b6120d092ca20be42cd8d50ca7ab5a5",
               "assets/themes/warm-minimal.css": "8b70a8226901fa4533eddcc85e4ccdedb53797ff41d6f316507019e99a8cd03b",
-              "slides/slide01.html": "817c784aec5826dcd824a6e63bdf05d160ce296e775574e9170ef38e34443801"
+              "slides/slide01.html": "94663ed8a627360c2520e7acb337311e099b69ff2012da023b67c38453b3bd72"
             }
           },
           "images": {
-            "qa/slides/slide01.jpg": "cb355374ad986e75f6c7e1a53560f064826d08c9f9d6503fe4ed55e48ce9bb20"
+            "qa/slides/slide01.jpg": "a9234c5ad2dba76968804e7d2034496c677456e7463fd54b7eb3ead7e8d62a09"
           }
         }
       },
       "slides/slide02.html": {
         "verdict": "pass",
-        "summary": "All 9 slides inspected visually after final fixes (dark cover source contrast, slide 5 table now top 5 flows plus Other). No clipping or overlap; chart data verified against run JSON.",
+        "summary": "All 9 slides inspected after v3 fixes: five-stage roadmap, stage ranking with Stage E, Pareto top seven incl. biomass burning, tornado, scenarios, cross-check. No clipping or overlap in final renders.",
         "issues": [],
         "ok": true,
         "review_mode": "host",
@@ -291,23 +291,23 @@
             },
             "files": {
               "assets/ASSET-CREDITS.md": "3f26d4dc1a572f6ef3d9bd7a8cddad2245f348f999ec2d6b16099c5fc43a6d69",
-              "assets/chart-specs.json": "a707273f880ac7ac6c0a3dfa64f9144a700e38c94ad28d22328884bbc846031e",
+              "assets/chart-specs.json": "196a45dc7de3d614f077010c417f3b9cb824e3c555e1e464d708b9cad10637a5",
               "assets/themes/bold-tech.css": "93ce7b1ec7e992797e46a126cf17a780a3d1ca7f2f52b0bf2b5db9ab0dad1721",
               "assets/themes/field-guide.css": "33dd5e154850f0dc70e7004386809bf73aa494d77a30c8c21a00dce1239891e2",
               "assets/themes/modern-consulting.css": "d1a9b30a3cc9a04d8314f2535d3494525a3d0f3e8be36cd48a1bf20c1d3c494b",
               "assets/themes/theme.json": "5f7131d2ab577f58c7b7a16a5700235c3b6120d092ca20be42cd8d50ca7ab5a5",
               "assets/themes/warm-minimal.css": "8b70a8226901fa4533eddcc85e4ccdedb53797ff41d6f316507019e99a8cd03b",
-              "slides/slide02.html": "85cbd5e509816f890a0b2c3a468282031c2a6ef49fe897bc7d003a8a15fc7332"
+              "slides/slide02.html": "a90143aca92742902751d58b3abc28e144229b94fb284205dee0ceff439a47d0"
             }
           },
           "images": {
-            "qa/slides/slide02.jpg": "bda81c9baf12f475134b063e8e68e703c3d2efbfdaa4e31309206be04fbb4680"
+            "qa/slides/slide02.jpg": "d1b0d65e4a2a95cdbd56bb29dd2831fcf8f0cb2ebdaecc7a55da65e6d4ec1657"
           }
         }
       },
       "slides/slide03.html": {
         "verdict": "pass",
-        "summary": "All 9 slides inspected visually after final fixes (dark cover source contrast, slide 5 table now top 5 flows plus Other). No clipping or overlap; chart data verified against run JSON.",
+        "summary": "All 9 slides inspected after v3 fixes: five-stage roadmap, stage ranking with Stage E, Pareto top seven incl. biomass burning, tornado, scenarios, cross-check. No clipping or overlap in final renders.",
         "issues": [],
         "ok": true,
         "review_mode": "host",
@@ -323,23 +323,23 @@
             },
             "files": {
               "assets/ASSET-CREDITS.md": "3f26d4dc1a572f6ef3d9bd7a8cddad2245f348f999ec2d6b16099c5fc43a6d69",
-              "assets/chart-specs.json": "a707273f880ac7ac6c0a3dfa64f9144a700e38c94ad28d22328884bbc846031e",
+              "assets/chart-specs.json": "196a45dc7de3d614f077010c417f3b9cb824e3c555e1e464d708b9cad10637a5",
               "assets/themes/bold-tech.css": "93ce7b1ec7e992797e46a126cf17a780a3d1ca7f2f52b0bf2b5db9ab0dad1721",
               "assets/themes/field-guide.css": "33dd5e154850f0dc70e7004386809bf73aa494d77a30c8c21a00dce1239891e2",
               "assets/themes/modern-consulting.css": "d1a9b30a3cc9a04d8314f2535d3494525a3d0f3e8be36cd48a1bf20c1d3c494b",
               "assets/themes/theme.json": "5f7131d2ab577f58c7b7a16a5700235c3b6120d092ca20be42cd8d50ca7ab5a5",
               "assets/themes/warm-minimal.css": "8b70a8226901fa4533eddcc85e4ccdedb53797ff41d6f316507019e99a8cd03b",
-              "slides/slide03.html": "e804fa7064c9260181d9ceb4c2e71880730ae758dd8083e0e343212d9f0bf8c7"
+              "slides/slide03.html": "8aca9f3c68a31b6d6d684b0fe34f9d26dcd799b412d2e329199a3c4ef68d4594"
             }
           },
           "images": {
-            "qa/slides/slide03.jpg": "e20e58acbd18c1193c62b10fe8bfad84a9ffe736896b26852030e8bc97c5e371"
+            "qa/slides/slide03.jpg": "936295f94c068a903089d2d4070e6df4bdf0c6007eb6a0a44a79d7ca6c456241"
           }
         }
       },
       "slides/slide04.html": {
         "verdict": "pass",
-        "summary": "All 9 slides inspected visually after final fixes (dark cover source contrast, slide 5 table now top 5 flows plus Other). No clipping or overlap; chart data verified against run JSON.",
+        "summary": "All 9 slides inspected after v3 fixes: five-stage roadmap, stage ranking with Stage E, Pareto top seven incl. biomass burning, tornado, scenarios, cross-check. No clipping or overlap in final renders.",
         "issues": [],
         "ok": true,
         "review_mode": "host",
@@ -355,23 +355,23 @@
             },
             "files": {
               "assets/ASSET-CREDITS.md": "3f26d4dc1a572f6ef3d9bd7a8cddad2245f348f999ec2d6b16099c5fc43a6d69",
-              "assets/chart-specs.json": "a707273f880ac7ac6c0a3dfa64f9144a700e38c94ad28d22328884bbc846031e",
+              "assets/chart-specs.json": "196a45dc7de3d614f077010c417f3b9cb824e3c555e1e464d708b9cad10637a5",
               "assets/themes/bold-tech.css": "93ce7b1ec7e992797e46a126cf17a780a3d1ca7f2f52b0bf2b5db9ab0dad1721",
               "assets/themes/field-guide.css": "33dd5e154850f0dc70e7004386809bf73aa494d77a30c8c21a00dce1239891e2",
               "assets/themes/modern-consulting.css": "d1a9b30a3cc9a04d8314f2535d3494525a3d0f3e8be36cd48a1bf20c1d3c494b",
               "assets/themes/theme.json": "5f7131d2ab577f58c7b7a16a5700235c3b6120d092ca20be42cd8d50ca7ab5a5",
               "assets/themes/warm-minimal.css": "8b70a8226901fa4533eddcc85e4ccdedb53797ff41d6f316507019e99a8cd03b",
-              "slides/slide04.html": "7910d301923106c68c0cd056b502f6c4b9aa8949bee9f2f00f9733b28e2e3ac2"
+              "slides/slide04.html": "65e6ffed5d7d92720a628682989333c6a376f63e7504e25fc0884cf7dba1bd98"
             }
           },
           "images": {
-            "qa/slides/slide04.jpg": "39417f3b5175d7911ec95cc0cd766a067bb22a8f50928650029d791feb24daf7"
+            "qa/slides/slide04.jpg": "12bf1f6ae8bb7dbd4fcb290ca752e1d2a18dbf39ff8f63b76f008699fefe1d61"
           }
         }
       },
       "slides/slide05.html": {
         "verdict": "pass",
-        "summary": "All 9 slides inspected visually after final fixes (dark cover source contrast, slide 5 table now top 5 flows plus Other). No clipping or overlap; chart data verified against run JSON.",
+        "summary": "All 9 slides inspected after v3 fixes: five-stage roadmap, stage ranking with Stage E, Pareto top seven incl. biomass burning, tornado, scenarios, cross-check. No clipping or overlap in final renders.",
         "issues": [],
         "ok": true,
         "review_mode": "host",
@@ -387,23 +387,23 @@
             },
             "files": {
               "assets/ASSET-CREDITS.md": "3f26d4dc1a572f6ef3d9bd7a8cddad2245f348f999ec2d6b16099c5fc43a6d69",
-              "assets/chart-specs.json": "a707273f880ac7ac6c0a3dfa64f9144a700e38c94ad28d22328884bbc846031e",
+              "assets/chart-specs.json": "196a45dc7de3d614f077010c417f3b9cb824e3c555e1e464d708b9cad10637a5",
               "assets/themes/bold-tech.css": "93ce7b1ec7e992797e46a126cf17a780a3d1ca7f2f52b0bf2b5db9ab0dad1721",
               "assets/themes/field-guide.css": "33dd5e154850f0dc70e7004386809bf73aa494d77a30c8c21a00dce1239891e2",
               "assets/themes/modern-consulting.css": "d1a9b30a3cc9a04d8314f2535d3494525a3d0f3e8be36cd48a1bf20c1d3c494b",
               "assets/themes/theme.json": "5f7131d2ab577f58c7b7a16a5700235c3b6120d092ca20be42cd8d50ca7ab5a5",
               "assets/themes/warm-minimal.css": "8b70a8226901fa4533eddcc85e4ccdedb53797ff41d6f316507019e99a8cd03b",
-              "slides/slide05.html": "57300657627f8ea80bfa19cf35a9484a928a54b1762caccbd51547ca443ea9b7"
+              "slides/slide05.html": "cb4dfa7ed9904d90a10ebe97ac85af87600b30b95f174ec76a6a0a3950892966"
             }
           },
           "images": {
-            "qa/slides/slide05.jpg": "407b15f0710fd800304f730a0a275507d2f5f84496312c93ea6638cde1783fdc"
+            "qa/slides/slide05.jpg": "ba6752905e39427344c8194824985ded5ddb79186758f01fed5b0bd5db279a56"
           }
         }
       },
       "slides/slide06.html": {
         "verdict": "pass",
-        "summary": "All 9 slides inspected visually after final fixes (dark cover source contrast, slide 5 table now top 5 flows plus Other). No clipping or overlap; chart data verified against run JSON.",
+        "summary": "All 9 slides inspected after v3 fixes: five-stage roadmap, stage ranking with Stage E, Pareto top seven incl. biomass burning, tornado, scenarios, cross-check. No clipping or overlap in final renders.",
         "issues": [],
         "ok": true,
         "review_mode": "host",
@@ -419,23 +419,23 @@
             },
             "files": {
               "assets/ASSET-CREDITS.md": "3f26d4dc1a572f6ef3d9bd7a8cddad2245f348f999ec2d6b16099c5fc43a6d69",
-              "assets/chart-specs.json": "a707273f880ac7ac6c0a3dfa64f9144a700e38c94ad28d22328884bbc846031e",
+              "assets/chart-specs.json": "196a45dc7de3d614f077010c417f3b9cb824e3c555e1e464d708b9cad10637a5",
               "assets/themes/bold-tech.css": "93ce7b1ec7e992797e46a126cf17a780a3d1ca7f2f52b0bf2b5db9ab0dad1721",
               "assets/themes/field-guide.css": "33dd5e154850f0dc70e7004386809bf73aa494d77a30c8c21a00dce1239891e2",
               "assets/themes/modern-consulting.css": "d1a9b30a3cc9a04d8314f2535d3494525a3d0f3e8be36cd48a1bf20c1d3c494b",
               "assets/themes/theme.json": "5f7131d2ab577f58c7b7a16a5700235c3b6120d092ca20be42cd8d50ca7ab5a5",
               "assets/themes/warm-minimal.css": "8b70a8226901fa4533eddcc85e4ccdedb53797ff41d6f316507019e99a8cd03b",
-              "slides/slide06.html": "d2a460914229a86faa34abae275d696b676a5631af30b1548b19c0e7701e8830"
+              "slides/slide06.html": "0e5423cf5197c0ea28268c9bae638c88c1961368160049e5309ca05483c30885"
             }
           },
           "images": {
-            "qa/slides/slide06.jpg": "6811d583acd5be22f86258b39dff280c28f0f2a801d2b13c79f3e92d967c2bcd"
+            "qa/slides/slide06.jpg": "84b1a6c7551cdead18743922caf69f96c80d4e7ba28dce8f70d5d76f86b76089"
           }
         }
       },
       "slides/slide07.html": {
         "verdict": "pass",
-        "summary": "All 9 slides inspected visually after final fixes (dark cover source contrast, slide 5 table now top 5 flows plus Other). No clipping or overlap; chart data verified against run JSON.",
+        "summary": "All 9 slides inspected after v3 fixes: five-stage roadmap, stage ranking with Stage E, Pareto top seven incl. biomass burning, tornado, scenarios, cross-check. No clipping or overlap in final renders.",
         "issues": [],
         "ok": true,
         "review_mode": "host",
@@ -451,23 +451,23 @@
             },
             "files": {
               "assets/ASSET-CREDITS.md": "3f26d4dc1a572f6ef3d9bd7a8cddad2245f348f999ec2d6b16099c5fc43a6d69",
-              "assets/chart-specs.json": "a707273f880ac7ac6c0a3dfa64f9144a700e38c94ad28d22328884bbc846031e",
+              "assets/chart-specs.json": "196a45dc7de3d614f077010c417f3b9cb824e3c555e1e464d708b9cad10637a5",
               "assets/themes/bold-tech.css": "93ce7b1ec7e992797e46a126cf17a780a3d1ca7f2f52b0bf2b5db9ab0dad1721",
               "assets/themes/field-guide.css": "33dd5e154850f0dc70e7004386809bf73aa494d77a30c8c21a00dce1239891e2",
               "assets/themes/modern-consulting.css": "d1a9b30a3cc9a04d8314f2535d3494525a3d0f3e8be36cd48a1bf20c1d3c494b",
               "assets/themes/theme.json": "5f7131d2ab577f58c7b7a16a5700235c3b6120d092ca20be42cd8d50ca7ab5a5",
               "assets/themes/warm-minimal.css": "8b70a8226901fa4533eddcc85e4ccdedb53797ff41d6f316507019e99a8cd03b",
-              "slides/slide07.html": "17ed80e7202a45728d50eab910df70feed2b67694a6d371bae99c90202f149fa"
+              "slides/slide07.html": "c6471877958143f697c372eed9bd8ed241a74c38e7b0cc95ecd53fe9c30872c3"
             }
           },
           "images": {
-            "qa/slides/slide07.jpg": "294691ff54fb662c147125be609e519bd0d4ad31d4a66576a2444bf1218d1c64"
+            "qa/slides/slide07.jpg": "1e96515764fd08b652c00017356df54711dcdb73e16158506f851faf8e96b230"
           }
         }
       },
       "slides/slide08.html": {
         "verdict": "pass",
-        "summary": "All 9 slides inspected visually after final fixes (dark cover source contrast, slide 5 table now top 5 flows plus Other). No clipping or overlap; chart data verified against run JSON.",
+        "summary": "All 9 slides inspected after v3 fixes: five-stage roadmap, stage ranking with Stage E, Pareto top seven incl. biomass burning, tornado, scenarios, cross-check. No clipping or overlap in final renders.",
         "issues": [],
         "ok": true,
         "review_mode": "host",
@@ -483,23 +483,23 @@
             },
             "files": {
               "assets/ASSET-CREDITS.md": "3f26d4dc1a572f6ef3d9bd7a8cddad2245f348f999ec2d6b16099c5fc43a6d69",
-              "assets/chart-specs.json": "a707273f880ac7ac6c0a3dfa64f9144a700e38c94ad28d22328884bbc846031e",
+              "assets/chart-specs.json": "196a45dc7de3d614f077010c417f3b9cb824e3c555e1e464d708b9cad10637a5",
               "assets/themes/bold-tech.css": "93ce7b1ec7e992797e46a126cf17a780a3d1ca7f2f52b0bf2b5db9ab0dad1721",
               "assets/themes/field-guide.css": "33dd5e154850f0dc70e7004386809bf73aa494d77a30c8c21a00dce1239891e2",
               "assets/themes/modern-consulting.css": "d1a9b30a3cc9a04d8314f2535d3494525a3d0f3e8be36cd48a1bf20c1d3c494b",
               "assets/themes/theme.json": "5f7131d2ab577f58c7b7a16a5700235c3b6120d092ca20be42cd8d50ca7ab5a5",
               "assets/themes/warm-minimal.css": "8b70a8226901fa4533eddcc85e4ccdedb53797ff41d6f316507019e99a8cd03b",
-              "slides/slide08.html": "c826d971098df76005a450456e8d93ae304a3c0419635ed9b4d79ae8cfe98bcf"
+              "slides/slide08.html": "2e48bfb2f40a17fd7ed7b3c3351c1a4cf7a737b19bf48fbc02223042a08d3eda"
             }
           },
           "images": {
-            "qa/slides/slide08.jpg": "0d14cbf29d3969199a638c5a32e1cc5836f70ec4df2dd26aa6ea6c29b27ff7c4"
+            "qa/slides/slide08.jpg": "44820fd74724c76871c6a199dd3896f7709156ec86661e4e5acdd882e199c238"
           }
         }
       },
       "slides/slide09.html": {
         "verdict": "pass",
-        "summary": "All 9 slides inspected visually after final fixes (dark cover source contrast, slide 5 table now top 5 flows plus Other). No clipping or overlap; chart data verified against run JSON.",
+        "summary": "All 9 slides inspected after v3 fixes: five-stage roadmap, stage ranking with Stage E, Pareto top seven incl. biomass burning, tornado, scenarios, cross-check. No clipping or overlap in final renders.",
         "issues": [],
         "ok": true,
         "review_mode": "host",
@@ -515,7 +515,7 @@
             },
             "files": {
               "assets/ASSET-CREDITS.md": "3f26d4dc1a572f6ef3d9bd7a8cddad2245f348f999ec2d6b16099c5fc43a6d69",
-              "assets/chart-specs.json": "a707273f880ac7ac6c0a3dfa64f9144a700e38c94ad28d22328884bbc846031e",
+              "assets/chart-specs.json": "196a45dc7de3d614f077010c417f3b9cb824e3c555e1e464d708b9cad10637a5",
               "assets/themes/bold-tech.css": "93ce7b1ec7e992797e46a126cf17a780a3d1ca7f2f52b0bf2b5db9ab0dad1721",
               "assets/themes/field-guide.css": "33dd5e154850f0dc70e7004386809bf73aa494d77a30c8c21a00dce1239891e2",
               "assets/themes/modern-consulting.css": "d1a9b30a3cc9a04d8314f2535d3494525a3d0f3e8be36cd48a1bf20c1d3c494b",
@@ -532,17 +532,17 @@
     },
     "deck": {
       "verdict": "pass",
-      "summary": "Story/evidence/design passes on PowerPoint renders (ppt-check, fonts match): 9 slides inspected. Three native PowerPoint charts (stage BAR_CLUSTERED, Pareto COLUMN_CLUSTERED, scenario COLUMN_CLUSTERED; specs verified vs JSON via chart_extract check), native table on Pareto slide, editable shape exhibits (metric cards, process roadmap, tornado, before/after). No photos. Pareto cumulative shares and tornado one-at-a-time sensitivities computed from run JSON in build_deck_v2.py. Design lint passes with no failures or warnings after table font/row fix.",
+      "summary": "Deck v3 inspected on PowerPoint renders: 9 slides, three native charts (stage ranking now five stages, Pareto top seven incl. biomass, scenarios), native table, editable pattern shapes, no photos. Numbers reconcile to updated run JSON (total 3.1753, Stage E 0.1537, scenarios 4.2889/2.0543/3.0127/1.8917). Fonts match in PowerPoint check; design lint clean.",
       "issues": [],
       "ok": true,
       "review_mode": "host",
       "render": {
         "inputs": {
-          "artifact_sha256": "37f3ba8bdc7de79a3f771f4598e32593dfaa5deb56d0e5600728c47fff6afb09"
+          "artifact_sha256": "0245744d22fe309cc6c130c89e593d13cef1b22b9f1bd290c234f78fa12de369"
         },
         "images": {
-          "qa/deck/contact-01.jpg": "73504a871d00d289e247e361d8c65d27d8184c8b04992cb94056c8db897c8a98",
-          "qa/deck/contact-02.jpg": "0347af644184a7037dbb5dd92f129894b53a2514aa2d563a0561482eb426a067",
+          "qa/deck/contact-01.jpg": "bffa5d5e82e2fa15163dbe2f45929f3f16adbb4089c26ba31a4db6a7eb217630",
+          "qa/deck/contact-02.jpg": "b6094073422c7bb8929086294da4f12ec1c4bb8728ac057b00cf1dcb35565b0f",
           "qa/deck/contact-03.jpg": "76221e7c39c7d58b4fada89534e0579bfabaebc8d03379e55a747ff57a85fed3"
         }
       }
@@ -551,7 +551,7 @@
   "build": {
     "ok": true,
     "artifact": "wooden-toy-car-screening-footprint.pptx",
-    "artifact_sha256": "37f3ba8bdc7de79a3f771f4598e32593dfaa5deb56d0e5600728c47fff6afb09",
+    "artifact_sha256": "0245744d22fe309cc6c130c89e593d13cef1b22b9f1bd290c234f78fa12de369",
     "inputs": {
       "task": {
         "slides": 9,
@@ -563,20 +563,20 @@
       },
       "files": {
         "assets/ASSET-CREDITS.md": "3f26d4dc1a572f6ef3d9bd7a8cddad2245f348f999ec2d6b16099c5fc43a6d69",
-        "assets/chart-specs.json": "a707273f880ac7ac6c0a3dfa64f9144a700e38c94ad28d22328884bbc846031e",
+        "assets/chart-specs.json": "196a45dc7de3d614f077010c417f3b9cb824e3c555e1e464d708b9cad10637a5",
         "assets/themes/bold-tech.css": "93ce7b1ec7e992797e46a126cf17a780a3d1ca7f2f52b0bf2b5db9ab0dad1721",
         "assets/themes/field-guide.css": "33dd5e154850f0dc70e7004386809bf73aa494d77a30c8c21a00dce1239891e2",
         "assets/themes/modern-consulting.css": "d1a9b30a3cc9a04d8314f2535d3494525a3d0f3e8be36cd48a1bf20c1d3c494b",
         "assets/themes/theme.json": "5f7131d2ab577f58c7b7a16a5700235c3b6120d092ca20be42cd8d50ca7ab5a5",
         "assets/themes/warm-minimal.css": "8b70a8226901fa4533eddcc85e4ccdedb53797ff41d6f316507019e99a8cd03b",
-        "slides/slide01.html": "817c784aec5826dcd824a6e63bdf05d160ce296e775574e9170ef38e34443801",
-        "slides/slide02.html": "85cbd5e509816f890a0b2c3a468282031c2a6ef49fe897bc7d003a8a15fc7332",
-        "slides/slide03.html": "e804fa7064c9260181d9ceb4c2e71880730ae758dd8083e0e343212d9f0bf8c7",
-        "slides/slide04.html": "7910d301923106c68c0cd056b502f6c4b9aa8949bee9f2f00f9733b28e2e3ac2",
-        "slides/slide05.html": "57300657627f8ea80bfa19cf35a9484a928a54b1762caccbd51547ca443ea9b7",
-        "slides/slide06.html": "d2a460914229a86faa34abae275d696b676a5631af30b1548b19c0e7701e8830",
-        "slides/slide07.html": "17ed80e7202a45728d50eab910df70feed2b67694a6d371bae99c90202f149fa",
-        "slides/slide08.html": "c826d971098df76005a450456e8d93ae304a3c0419635ed9b4d79ae8cfe98bcf",
+        "slides/slide01.html": "94663ed8a627360c2520e7acb337311e099b69ff2012da023b67c38453b3bd72",
+        "slides/slide02.html": "a90143aca92742902751d58b3abc28e144229b94fb284205dee0ceff439a47d0",
+        "slides/slide03.html": "8aca9f3c68a31b6d6d684b0fe34f9d26dcd799b412d2e329199a3c4ef68d4594",
+        "slides/slide04.html": "65e6ffed5d7d92720a628682989333c6a376f63e7504e25fc0884cf7dba1bd98",
+        "slides/slide05.html": "cb4dfa7ed9904d90a10ebe97ac85af87600b30b95f174ec76a6a0a3950892966",
+        "slides/slide06.html": "0e5423cf5197c0ea28268c9bae638c88c1961368160049e5309ca05483c30885",
+        "slides/slide07.html": "c6471877958143f697c372eed9bd8ed241a74c38e7b0cc95ecd53fe9c30872c3",
+        "slides/slide08.html": "2e48bfb2f40a17fd7ed7b3c3351c1a4cf7a737b19bf48fbc02223042a08d3eda",
         "slides/slide09.html": "095c9e17913b4b5c1da970b4212dfe0aebba8bbfd498ea2be00103b640153e29"
       }
     },
@@ -624,8 +624,8 @@
           "archetype": "stat-wall",
           "anchor": "hero-number",
           "title_pt": 23.2,
-          "chars": 741,
-          "small_text_share": 0.324,
+          "chars": 737,
+          "small_text_share": 0.336,
           "charts": 0,
           "tables": 0,
           "pictures": 0,
@@ -636,8 +636,8 @@
           "archetype": "process-roadmap",
           "anchor": "diagram",
           "title_pt": 23.2,
-          "chars": 611,
-          "small_text_share": 0.321,
+          "chars": 734,
+          "small_text_share": 0.308,
           "charts": 0,
           "tables": 0,
           "pictures": 0,
@@ -648,8 +648,8 @@
           "archetype": "bar-chart",
           "anchor": "chart",
           "title_pt": 23.2,
-          "chars": 383,
-          "small_text_share": 0.191,
+          "chars": 433,
+          "small_text_share": 0.169,
           "charts": 1,
           "tables": 0,
           "pictures": 0,
@@ -660,8 +660,8 @@
           "archetype": "column-chart",
           "anchor": "chart",
           "title_pt": 23.2,
-          "chars": 477,
-          "small_text_share": 0.136,
+          "chars": 472,
+          "small_text_share": 0.138,
           "charts": 1,
           "tables": 1,
           "pictures": 0,
@@ -696,8 +696,8 @@
           "archetype": "comparison",
           "anchor": "comparison",
           "title_pt": 23.2,
-          "chars": 816,
-          "small_text_share": 0.181,
+          "chars": 807,
+          "small_text_share": 0.183,
           "charts": 0,
           "tables": 0,
           "pictures": 0,
@@ -722,8 +722,8 @@
       "metrics": {
         "slide_count": 9,
         "min_title_pt": 23.2,
-        "max_small_text_share": 0.324,
-        "max_chars": 816,
+        "max_small_text_share": 0.336,
+        "max_chars": 807,
         "charts": 3,
         "tables": 1,
         "pictures": 0,
@@ -841,8 +841,8 @@
   },
   "exports": {
     "pdf": {
-      "artifact_sha256": "37f3ba8bdc7de79a3f771f4598e32593dfaa5deb56d0e5600728c47fff6afb09",
-      "pdf_sha256": "c8bb7f31e996dae819897a2d6d3177c3ba96ae35a924946752dea8ee5690fd2d",
+      "artifact_sha256": "0245744d22fe309cc6c130c89e593d13cef1b22b9f1bd290c234f78fa12de369",
+      "pdf_sha256": "09635320a4188ae4eac27aa2be2d605097de44acfd657c39c9efe5bd5d6eacab",
       "path": "wooden-toy-car-screening-footprint.pdf",
       "pages": 9,
       "engine": "powerpoint",
@@ -870,7 +870,7 @@
   },
   "ppt_checks": {
     "powerpoint": {
-      "artifact_sha256": "37f3ba8bdc7de79a3f771f4598e32593dfaa5deb56d0e5600728c47fff6afb09",
+      "artifact_sha256": "0245744d22fe309cc6c130c89e593d13cef1b22b9f1bd290c234f78fa12de369",
       "pdf": "qa/pptagent/presentation.pdf",
       "pages": [
         "qa/pptagent/page-01.jpg",
