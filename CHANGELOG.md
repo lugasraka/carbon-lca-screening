@@ -1,5 +1,20 @@
 # Changelog
 
+## v0.1.1 — 2026-12-22
+
+- README workflow diagram now names the responsible agent in each phase,
+  including parallel branches and the QA fix loop.
+- Presentation rebuilt (v2, 9 slides) with native PowerPoint charts,
+  a top-flow Pareto hotspot analysis, an uncertainty tornado with
+  quantified driver swings, and a cross-check slide against the source paper.
+- Chart scripts fixed: stacked inputs group to named categories plus Other
+  with unique colours and an external legend, stage ranking sorts by size
+  with shares, identical screening/full ranges draw once, scenario labels
+  carry percent changes, and boundary descriptions wrap in full.
+- Example report rebuilt with numbered, captioned figures, quantified
+  uncertainty drivers, and a scenario table.
+- Example Markdown deliverables humanized and Word/PDF exports regenerated.
+
 ## v0.1.0 — 2026-12-22
 
 First public release of the carbon-lca-screening kit.

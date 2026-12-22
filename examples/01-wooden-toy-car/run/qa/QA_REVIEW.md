@@ -97,3 +97,16 @@ them.
 - `Key facts:` Numerically reconciled end to end; one figure-render fix cycle completed and re-verified; proxies/open items explicit.
 - `Open questions:` Japan-specific freight/wood factors; disposal/biogenic scope for a future full run.
 - `Conflicts:` None outstanding.
+
+## Addendum, 2026-12-22 (post-QA rebuilds)
+
+After this review, the run's figures and report were rebuilt during the
+hardening and v0.1.1 passes: chart scripts fixed (stacked grouping and
+legend, sorted ranking, deduplicated ranges, scenario percent labels,
+boundary wrapping), the report rewritten with numbered figures and
+captions, and the Markdown deliverables humanized. The presentation deck
+was rebuilt (v2, native charts) and the Word/PDF exports regenerated;
+see `qa/EXPORT_CHECK.md`. JSON inputs, Excel model logic, and every
+headline number are unchanged, and `tools/verify_run.py` passes on the
+current files. The PASS verdict above stands for the numbers; figures
+and prose were re-inspected visually after regeneration.

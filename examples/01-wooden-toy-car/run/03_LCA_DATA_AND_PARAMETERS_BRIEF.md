@@ -1,10 +1,10 @@
-# Brief — wooden toy car footprint
+# Brief: wooden toy car footprint
 
 **3.0216 kg CO2e per toy car** (0.0030 t/FU), reconstructed range
-2.9259–3.5749. One wooden toy car (29 × 15 × 15.5 cm) including packaging,
-delivered in Tokyo. Screening scope: timber → lumber → manufacturing →
-packaging → distribution. Disposal and biogenic carbon excluded
-(documented).
+2.9259 to 3.5749. One wooden toy car (29 × 15 × 15.5 cm) including packaging,
+delivered in Tokyo. Screening scope: timber, lumber, manufacturing,
+packaging, distribution. Disposal and biogenic carbon are excluded and
+documented.
 
 ## Where it comes from
 
@@ -23,8 +23,8 @@ Manufacturing electricity alone is 1.9670 kg (65.1%). Cardboard box
 
 - Foreground (per car): finished wood 2635.83 cm³, manufacturing
   electricity 4.65 kWh, steel 156.6 g, cardboard 260 g, truck legs
-  10/11/16/62 km — Yamane & Kayo (2025), DOI
-  https://doi.org/10.3390/su17062351, Tables 1–2.
+  10/11/16/62 km. Source: Yamane & Kayo (2025), DOI
+  https://doi.org/10.3390/su17062351, Tables 1 to 2.
 - Factors: Japan electricity 0.423 kg CO2/kWh (official MOE/METI
   coefficient); fuels/freight/materials DESNZ 2025 (UK proxies, labelled);
   steel 1.55 kg/kg (ICE v3 via Cambridge SI).
@@ -38,5 +38,5 @@ Manufacturing electricity alone is 1.9670 kg (65.1%). Cardboard box
 
 ![Brief flow](figures/brief_flow.png)
 
-Screening assessment only — not a certified footprint. Full provenance,
-ranges and caveats: `02_LCA_DATA_AND_PARAMETERS.md`.
+Screening assessment only. It is not a certified footprint. Full provenance,
+ranges, and caveats are in `02_LCA_DATA_AND_PARAMETERS.md`.

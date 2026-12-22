@@ -12,7 +12,7 @@ Placeholder. The workflow does not invent values, citations, or units to fill
 gaps. Analysis starts only after you confirm the project brief. Optional
 formats are made only after QA passes and you choose them.
 
-> v0.1.0. CI verifies the deterministic core on every push, and a complete
+> v0.1.1. CI verifies the deterministic core on every push, and a complete
 > example run is checked in at `examples/01-wooden-toy-car/`.
 
 ## Quickstart
@@ -95,7 +95,8 @@ Phase details, roles, and handoff contracts:
 ## Outputs from the example run
 
 The wooden toy car example totals 3.0216 kg CO2e per toy car. Manufacturing
-electricity accounts for 65.1% of that. Full run:
+electricity accounts for 65.1% of that. The run includes Markdown, Word and PDF
+documents, the Excel model, figures, and a presentation deck. Full run:
 [`examples/01-wooden-toy-car/run/`](examples/01-wooden-toy-car/run/).
 
 <table>
