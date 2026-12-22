@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: carbon-lca-screening
+message: >-
+  Multi-agent screening carbon-footprint LCA workflow for OpenCode:
+  gated intake, provenance-first inventory, verified factors, live Excel
+  model, figures, independent QA and optional Word/PDF/presentation exports.
+type: software
+authors:
+  - name: Raka Adrianto
+date-released: 2026-12-22
+license: MIT
+repository-code: https://github.com/carbon-lca-screening/carbon-lca-screening

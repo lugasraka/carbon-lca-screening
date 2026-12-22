@@ -1,0 +1,459 @@
+{
+  "project": {
+    "slug": "wooden-toy-car",
+    "name": "Wooden toy car (screening example)",
+    "location": "Tokyo, Japan (foreground data); UK/US factors as labelled proxies",
+    "date": "2026-12-22",
+    "inventory_date": "2025 (paper); factors DESNZ 2025 / MOE list",
+    "confidentiality": "Public example - no confidential data",
+    "functional_unit": {
+      "description": "One wooden toy car, 29 x 15 x 15.5 cm, incl. packaging, delivered to user in Tokyo",
+      "modules": 1,
+      "reference_unit_label": "toy car",
+      "gwp_horizon": "GWP100"
+    }
+  },
+  "boundary": {
+    "description": "Cradle-to-delivery screening: timber sourcing and lumber, manufacturing, packaging production, distribution. Disposal, residue management and biogenic carbon excluded (documented; paper scope).",
+    "included_stages": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "screening_stages": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "full_stages": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "excluded": [
+      "Residue management (firewood/chips/incineration)",
+      "Product disposal and recycling",
+      "Biogenic carbon storage/release",
+      "Use phase (no power required)",
+      "Oil-based paint 1.68 g (documented exclusion, no traceable factor chosen)",
+      "Engine oil 0.0001 L (de minimis, documented)"
+    ]
+  },
+  "emission_factors": [
+    {
+      "id": "EF1",
+      "parameter": "Japan grid electricity (national average substitute coefficient, CO2 only)",
+      "value": 0.423,
+      "unit": "kg CO2/kWh",
+      "source": "Japan MOE/METI electricity coefficient list (r08_denki_coefficient_rev.pdf), p.16: national average coefficient 0.000423 t-CO2/kWh (general T&D operators excl. Okinawa substitute)",
+      "url": "https://policies.env.go.jp/earth/ghg-santeikohyo/files/calc/r08_denki_coefficient_rev.pdf",
+      "evidence": "Verified",
+      "notes": "CO2 only; excludes WTT, T&D losses, CH4/N2O. Official substitute coefficient, not metered workshop electricity."
+    },
+    {
+      "id": "EF2",
+      "parameter": "Diesel, 100% mineral, Scope 1 + WTT (UK proxy applied to Japan)",
+      "value": 3.28564,
+      "unit": "kg CO2e/L",
+      "source": "DESNZ GHG Conversion Factors 2025 full set: Fuels sheet diesel litres Scope1 total 2.66155 kgCO2e/L + WTT-fuels sheet diesel litres 0.62409 kgCO2e/L",
+      "url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
+      "evidence": "Verified",
+      "notes": "Derived sum of two published DESNZ values; UK factor used as Japan proxy (Assumption on geography)."
+    },
+    {
+      "id": "EF3",
+      "parameter": "Petrol (gasoline), 100% mineral, Scope 1 + WTT (UK proxy)",
+      "value": 2.94648,
+      "unit": "kg CO2e/L",
+      "source": "DESNZ 2025 full set: Fuels petrol litres Scope1 2.33984 + WTT-fuels petrol litres 0.60664 kgCO2e/L",
+      "url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
+      "evidence": "Verified",
+      "notes": "Derived sum; UK proxy applied to Japan."
+    },
+    {
+      "id": "EF4",
+      "parameter": "Rigid HGV 3.5-7.5 t all diesel, 50% laden, direct + WTT (UK proxy)",
+      "value": 0.5661,
+      "unit": "kg CO2e/t.km",
+      "source": "DESNZ 2025 full set: Freighting goods rigid >3.5-7.5 t tonne.km 50% laden 0.45916 + WTT-delivery vehs & freight 50% laden 0.10694 kgCO2e/t.km",
+      "url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
+      "evidence": "Verified",
+      "notes": "Paper truck classes are 3 t / 4 t trucks; mapped to DESNZ rigid >3.5-7.5 t category (Assumption). Tonne-km basis prevents whole-vehicle over-allocation."
+    },
+    {
+      "id": "EF5",
+      "parameter": "Wood, primary material production (UK proxy)",
+      "value": 0.26950416,
+      "unit": "kg CO2e/kg",
+      "source": "DESNZ 2025 condensed/full set: Material use sheet, Wood row, 269.50416 kg CO2e/tonne primary material production",
+      "url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
+      "evidence": "Verified",
+      "notes": "Applied per kg of finished wood in the car (density conversion documented); UK proxy for Japanese cedar/cypress."
+    },
+    {
+      "id": "EF6",
+      "parameter": "Steel section, world average (ICE v3.0, as quoted)",
+      "value": 1.55,
+      "unit": "kg CO2e/kg",
+      "source": "Drewniok et al. (Univ. Cambridge MEICON SI), p.13: 'According to ICE v3.0, embodied carbon for steel section was 1.55 kg CO2e/kg' (Module A1-A3)",
+      "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/c4925c11-cc5b-47be-92ed-44f1f04f2773/content",
+      "evidence": "Published secondary",
+      "notes": "ICE itself is form-gated/download-restricted; value traced via Cambridge SI quoting ICE v3.0. Bolts/nuts are steel fasteners - section steel used as proxy."
+    },
+    {
+      "id": "EF7",
+      "parameter": "Paper and board: board (cardboard), primary production (UK proxy)",
+      "value": 1.19972542,
+      "unit": "kg CO2e/kg",
+      "source": "DESNZ 2025: Material use sheet, Paper and board: board, 1199.72542 kg CO2e/tonne",
+      "url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
+      "evidence": "Verified",
+      "notes": "Primary material production column."
+    },
+    {
+      "id": "EF8",
+      "parameter": "Paper and board: paper, primary production (UK proxy)",
+      "value": 1.3450779,
+      "unit": "kg CO2e/kg",
+      "source": "DESNZ 2025: Material use sheet, Paper and board: paper, 1345.0779 kg CO2e/tonne",
+      "url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
+      "evidence": "Verified",
+      "notes": "Used for wrapping paper."
+    },
+    {
+      "id": "EF9",
+      "parameter": "Plastics: average plastic film, primary production (UK proxy)",
+      "value": 2.91650513,
+      "unit": "kg CO2e/kg",
+      "source": "DESNZ 2025: Material use sheet, Plastics: average plastic film, 2916.50513 kg CO2e/tonne",
+      "url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
+      "evidence": "Verified",
+      "notes": "1 g per car; negligible but included for completeness."
+    },
+    {
+      "id": "EF10",
+      "parameter": "Container ship, average, direct + WTT (UK proxy, scenario only)",
+      "value": 0.01977,
+      "unit": "kg CO2e/t.km",
+      "source": "DESNZ 2025 full set: Freighting goods Container ship Average 0.01612 + WTT-delivery Average 0.00365 kgCO2e/t.km",
+      "url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
+      "evidence": "Verified",
+      "notes": "Scenario factor only (long-transport downside), not in baseline."
+    },
+    {
+      "id": "EF11",
+      "parameter": "Steel cans, primary (DESNZ) - range-high proxy only",
+      "value": 2.86390131,
+      "unit": "kg CO2e/kg",
+      "source": "DESNZ 2025: Material use sheet, Metal: steel cans, 2863.90131 kg CO2e/tonne primary material production",
+      "url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025",
+      "evidence": "Verified",
+      "notes": "Range-high proxy for fasteners only; product form differs (cans). Not used in central result."
+    },
+    {
+      "id": "EF12",
+      "parameter": "Japan electricity lifecycle carbon intensity 2024 (range-high only)",
+      "value": 0.48343,
+      "unit": "kg CO2e/kWh",
+      "source": "Our World in Data grapher 'electricity-mix' carbon_intensity metric, Japan 2024 row: 483.43 g/kWh (lifecycle, Ember-based series)",
+      "url": "https://ourworldindata.org/grapher/electricity-mix?metric=carbon_intensity&country=JPN",
+      "evidence": "Verified",
+      "notes": "Range-high alternative to EF1 official CO2-only substitute coefficient. Not used centrally."
+    }
+  ],
+  "stages": [
+    {
+      "id": "A",
+      "name": "Timber sourcing and lumber production",
+      "description": "Finished wood inputs (paper Table 1 volumes at 0.38 kg/L), forestry/lumber fuels and electricity, and inbound tonne-km legs. Upstream log/lumber volumes are context for transport masses only and are not double-counted as material flows.",
+      "flows": [
+        {
+          "ref": "A1",
+          "flow": "Lumber in finished car",
+          "activity": "1017.13 cm3 finished lumber x 0.38 kg/L (sugi density, Assumption)",
+          "activity_value": 0.386509,
+          "activity_unit": "kg/toy car",
+          "factor_id": "EF5",
+          "factor_value": 0.26950416,
+          "factor_unit": "kg CO2e/kg",
+          "kg_per_module": 0.1042,
+          "status": "Assumption",
+          "notes": "Volume from paper Table 1; density 0.38 kg/L from j-wood.org sugi specific gravity average (range 0.30-0.45)"
+        },
+        {
+          "ref": "A2",
+          "flow": "Small-diameter wood in finished car",
+          "activity": "1564.80 cm3 x 0.38 kg/L",
+          "activity_value": 0.594624,
+          "activity_unit": "kg/toy car",
+          "factor_id": "EF5",
+          "factor_value": 0.26950416,
+          "factor_unit": "kg CO2e/kg",
+          "kg_per_module": 0.1603,
+          "status": "Assumption",
+          "notes": "Paper Table 1; density Assumption as A1"
+        },
+        {
+          "ref": "A3",
+          "flow": "Wooden round rod in finished car",
+          "activity": "53.90 cm3 x 0.38 kg/L",
+          "activity_value": 0.020482,
+          "activity_unit": "kg/toy car",
+          "factor_id": "EF5",
+          "factor_value": 0.26950416,
+          "factor_unit": "kg CO2e/kg",
+          "kg_per_module": 0.0055,
+          "status": "Assumption",
+          "notes": "Paper Table 1/2"
+        },
+        {
+          "ref": "A4",
+          "flow": "Diesel, forestry + lumber production",
+          "activity": "0.02 L log production + 0.001 L lumber production (paper Table 2)",
+          "activity_value": 0.021,
+          "activity_unit": "L/toy car",
+          "factor_id": "EF2",
+          "factor_value": 3.28564,
+          "factor_unit": "kg CO2e/L",
+          "kg_per_module": 0.069,
+          "status": "Verified",
+          "notes": ""
+        },
+        {
+          "ref": "A5",
+          "flow": "Gasoline, forestry",
+          "activity": "0.005 L (paper Table 2, log production)",
+          "activity_value": 0.005,
+          "activity_unit": "L/toy car",
+          "factor_id": "EF3",
+          "factor_value": 2.94648,
+          "factor_unit": "kg CO2e/L",
+          "kg_per_module": 0.0147,
+          "status": "Verified",
+          "notes": ""
+        },
+        {
+          "ref": "A6",
+          "flow": "Electricity, lumber production",
+          "activity": "0.11 kWh (paper Table 2)",
+          "activity_value": 0.11,
+          "activity_unit": "kWh/toy car",
+          "factor_id": "EF1",
+          "factor_value": 0.423,
+          "factor_unit": "kg CO2/kWh",
+          "kg_per_module": 0.0465,
+          "status": "Verified",
+          "notes": ""
+        },
+        {
+          "ref": "A7",
+          "flow": "Log transport (10 km)",
+          "activity": "3281.60 cm3 logs (1.2470 kg at 0.38 kg/L) x 10 km",
+          "activity_value": 0.01247,
+          "activity_unit": "t.km/toy car",
+          "factor_id": "EF4",
+          "factor_value": 0.5661,
+          "factor_unit": "kg CO2e/t.km",
+          "kg_per_module": 0.0071,
+          "status": "Assumption",
+          "notes": "Vehicle-km converted to tonne.km with shipped mass"
+        },
+        {
+          "ref": "A8",
+          "flow": "Small-diameter wood transport (11 km)",
+          "activity": "2180.32 cm3 (0.8285 kg) x 11 km",
+          "activity_value": 0.009114,
+          "activity_unit": "t.km/toy car",
+          "factor_id": "EF4",
+          "factor_value": 0.5661,
+          "factor_unit": "kg CO2e/t.km",
+          "kg_per_module": 0.0052,
+          "status": "Assumption",
+          "notes": "As A7"
+        },
+        {
+          "ref": "A9",
+          "flow": "Lumber transport (16 km)",
+          "activity": "2297.12 cm3 lumber produced (0.8729 kg) x 16 km",
+          "activity_value": 0.013966,
+          "activity_unit": "t.km/toy car",
+          "factor_id": "EF4",
+          "factor_value": 0.5661,
+          "factor_unit": "kg CO2e/t.km",
+          "kg_per_module": 0.0079,
+          "status": "Assumption",
+          "notes": "As A7"
+        }
+      ],
+      "subtotal_kg_per_module": 0.4204,
+      "subtotal_t_per_fu": 0.0004,
+      "share_full_pct": 13.9
+    },
+    {
+      "id": "B",
+      "name": "Toy manufacturing",
+      "description": "Product manufacturing electricity and steel fasteners, per paper Table 2.",
+      "flows": [
+        {
+          "ref": "B1",
+          "flow": "Electricity, toy manufacturing",
+          "activity": "4.65 kWh (paper Table 2, product manufacturing, Japan)",
+          "activity_value": 4.65,
+          "activity_unit": "kWh/toy car",
+          "factor_id": "EF1",
+          "factor_value": 0.423,
+          "factor_unit": "kg CO2/kWh",
+          "kg_per_module": 1.967,
+          "status": "Verified",
+          "notes": ""
+        },
+        {
+          "ref": "B2",
+          "flow": "Steel bolts and nuts",
+          "activity": "156.60 g (paper Table 1/2)",
+          "activity_value": 0.1566,
+          "activity_unit": "kg/toy car",
+          "factor_id": "EF6",
+          "factor_value": 1.55,
+          "factor_unit": "kg CO2e/kg",
+          "kg_per_module": 0.2427,
+          "status": "Assumption",
+          "notes": "Steel section factor as proxy for fasteners"
+        }
+      ],
+      "subtotal_kg_per_module": 2.2097,
+      "subtotal_t_per_fu": 0.0022,
+      "share_full_pct": 73.1
+    },
+    {
+      "id": "C",
+      "name": "Packaging",
+      "description": "Cardboard box, wrapping paper and film per toy car (paper Table 2).",
+      "flows": [
+        {
+          "ref": "C1",
+          "flow": "Cardboard box",
+          "activity": "260.00 g (paper Table 2, packaging)",
+          "activity_value": 0.26,
+          "activity_unit": "kg/toy car",
+          "factor_id": "EF7",
+          "factor_value": 1.19972542,
+          "factor_unit": "kg CO2e/kg",
+          "kg_per_module": 0.3119,
+          "status": "Verified",
+          "notes": ""
+        },
+        {
+          "ref": "C2",
+          "flow": "Wrapping paper",
+          "activity": "19.50 g (paper Table 2)",
+          "activity_value": 0.0195,
+          "activity_unit": "kg/toy car",
+          "factor_id": "EF8",
+          "factor_value": 1.3450779,
+          "factor_unit": "kg CO2e/kg",
+          "kg_per_module": 0.0262,
+          "status": "Verified",
+          "notes": ""
+        },
+        {
+          "ref": "C3",
+          "flow": "Flexible plastic film",
+          "activity": "1.00 g (paper Table 2)",
+          "activity_value": 0.001,
+          "activity_unit": "kg/toy car",
+          "factor_id": "EF9",
+          "factor_value": 2.91650513,
+          "factor_unit": "kg CO2e/kg",
+          "kg_per_module": 0.0029,
+          "status": "Verified",
+          "notes": ""
+        }
+      ],
+      "subtotal_kg_per_module": 0.341,
+      "subtotal_t_per_fu": 0.0003,
+      "share_full_pct": 11.3
+    },
+    {
+      "id": "D",
+      "name": "Distribution to user",
+      "description": "Finished car plus packaging shipped 62 km by truck within Tokyo (paper Table 2), modelled in tonne.km.",
+      "flows": [
+        {
+          "ref": "D1",
+          "flow": "Product transport to user, Tokyo (62 km)",
+          "activity": "Shipped mass 1.4387 kg (wood 1.0016 + steel 0.1566 + packaging 0.2805) x 62 km",
+          "activity_value": 0.0892,
+          "activity_unit": "t.km/toy car",
+          "factor_id": "EF4",
+          "factor_value": 0.5661,
+          "factor_unit": "kg CO2e/t.km",
+          "kg_per_module": 0.0505,
+          "status": "Assumption",
+          "notes": "Vehicle-km converted to tonne.km with shipped mass per car"
+        }
+      ],
+      "subtotal_kg_per_module": 0.0505,
+      "subtotal_t_per_fu": 0.0001,
+      "share_full_pct": 1.7
+    }
+  ],
+  "totals": {
+    "screening_kg_per_module": 3.0216,
+    "screening_t_per_fu": 0.003,
+    "full_kg_per_module": 3.0216,
+    "full_t_per_fu": 0.003
+  },
+  "ranges": {
+    "screening_low_kg_per_module": 2.9259,
+    "screening_high_kg_per_module": 3.5749,
+    "full_low_kg_per_module": 2.9259,
+    "full_high_kg_per_module": 3.5749,
+    "drivers": [
+      "Wood density 0.30-0.45 kg/L (j-wood.org sugi range; central 0.38)",
+      "Electricity: official CO2-only 0.423 (central/low) vs OWID lifecycle 0.48343 kg/kWh 2024 (high)",
+      "Truck: 100% laden 0.30551 (low) vs 50% laden 0.56610 kgCO2e/t.km (central/high)",
+      "Steel: ICE-section 1.55 (central/low) vs DESNZ steel-cans primary 2.8639 kg/kg (high proxy)"
+    ]
+  },
+  "open_items": [
+    {
+      "id": 1,
+      "item": "Japan-specific freight and wood factors",
+      "why": "UK DESNZ proxies used for truck, wood, cardboard; Japanese IDEA-based factors (as in the paper) are not freely published with values",
+      "where": "Stages A, C, D",
+      "status": "Assumption"
+    },
+    {
+      "id": 2,
+      "item": "Wood density for volume-to-mass conversion",
+      "why": "Paper volumes are finished-car cm3; central 0.38 kg/L (sugi average), range 0.30-0.45",
+      "where": "Stage A, transport masses",
+      "status": "Assumption"
+    },
+    {
+      "id": 3,
+      "item": "Steel fastener factor is structural-section proxy via secondary ICE citation",
+      "why": "No freely downloadable primary fastener factor verified",
+      "where": "Stage B",
+      "status": "Assumption"
+    },
+    {
+      "id": 4,
+      "item": "Disposal, residues and biogenic carbon",
+      "why": "Outside confirmed screening boundary; paper treats separately",
+      "where": "End of life",
+      "status": "Open"
+    },
+    {
+      "id": 5,
+      "item": "Oil paint (1.68 g/car) and engine oil (0.0001 L/car)",
+      "why": "Documented exclusions; quantities tiny and no factor chosen rather than inventing one",
+      "where": "Stages A, B",
+      "status": "Open"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "baseline": {
+    "id": "S0b",
+    "name": "Current paper-based screening baseline",
+    "kg_per_module": 3.0216,
+    "t_per_fu": 0.003,
+    "scope": "Screening = full here: production, packaging and distribution only; disposal/biogenic excluded"
+  },
+  "scenarios": [
+    {
+      "id": "S-",
+      "name": "Long-transport variant (paper Table 2)",
+      "changes": [
+        {
+          "parameter": "Log supply",
+          "baseline": "Domestic logs, local truck legs",
+          "scenario": "Imported logs by container ship, LA to Tokyo 9724 km (added leg, log mass basis)"
+        },
+        {
+          "parameter": "Product distribution",
+          "baseline": "62 km truck within Tokyo",
+          "scenario": "1135 km truck Tokyo to Hokkaido use site (paper long-transport distance)"
+        }
+      ],
+      "kg_per_module": 4.1352,
+      "t_per_fu": 0.0041,
+      "pct_change": 36.9,
+      "notes": "Reconstructed from paper long-transport distances and DESNZ tonne.km factors; other local legs unchanged (documented simplification)."
+    }
+  ],
+  "levers": [
+    {
+      "id": "L1",
+      "name": "Efficient manufacturing electricity",
+      "change": "Manufacturing electricity 4.65 to 2.0 kWh/car (hypothetical lever, Assumption)",
+      "kg_per_module": 1.9006,
+      "t_per_fu": 0.0019,
+      "pct_change": -37.1
+    },
+    {
+      "id": "L2",
+      "name": "Lightweight packaging",
+      "change": "Cardboard box 260 to 125 g/car (hypothetical lever, Assumption)",
+      "kg_per_module": 2.8596,
+      "t_per_fu": 0.0029,
+      "pct_change": -5.4
+    }
+  ],
+  "combined_target": {
+    "name": "Combined improvement target (L1+L2)",
+    "kg_per_module": 1.7386,
+    "t_per_fu": 0.0017,
+    "pct_change": -42.5
+  }
+}

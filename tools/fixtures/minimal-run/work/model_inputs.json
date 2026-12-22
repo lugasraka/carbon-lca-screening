@@ -1,0 +1,99 @@
+{
+  "project": {
+    "slug": "minimal-fixture",
+    "name": "Minimal synthetic fixture",
+    "location": "Synthetic location",
+    "date": "2026-01-01",
+    "inventory_date": "2026-01-01",
+    "confidentiality": "Synthetic test fixture - not real project data",
+    "functional_unit": {
+      "description": "100 modules in place (synthetic fixture)",
+      "area_m2": 50,
+      "modules": 100,
+      "reference_unit": "module",
+      "service_life_years": 10,
+      "gwp_horizon": "GWP100"
+    }
+  },
+  "boundary": {
+    "description": "Synthetic cradle-to-site boundary used only to exercise the deterministic scripts",
+    "included_stages": ["A", "B", "C", "D"],
+    "screening_stages": ["A", "B", "D"],
+    "full_stages": ["A", "B", "C", "D"],
+    "excluded": ["Maintenance", "End of life"]
+  },
+  "emission_factors": [
+    {"id": "EF1", "parameter": "Synthetic transport factor", "value": 0.05, "unit": "kg CO2e/t.km", "source": "Synthetic fixture source - not a real source", "url": "", "evidence": "Placeholder", "notes": "Invented for the smoke-test fixture only"},
+    {"id": "EF2", "parameter": "Synthetic material factor", "value": 0.2, "unit": "kg CO2e/kg", "source": "Synthetic fixture source - not a real source", "url": "", "evidence": "Placeholder", "notes": "Invented for the smoke-test fixture only"},
+    {"id": "EF3", "parameter": "Synthetic fuel factor", "value": 0.3, "unit": "kg CO2e/MJ", "source": "Synthetic fixture source - not a real source", "url": "", "evidence": "Placeholder", "notes": "Invented for the smoke-test fixture only"},
+    {"id": "EF4", "parameter": "Synthetic electricity factor", "value": 0.25, "unit": "kg CO2e/kWh", "source": "Synthetic fixture source - not a real source", "url": "", "evidence": "Placeholder", "notes": "Invented for the smoke-test fixture only"},
+    {"id": "EF5", "parameter": "Synthetic connector factor", "value": 0.4, "unit": "kg CO2e/kg", "source": "Synthetic fixture source - not a real source", "url": "", "evidence": "Placeholder", "notes": "Invented for the smoke-test fixture only"},
+    {"id": "EF6", "parameter": "Synthetic installation factor", "value": 0.1, "unit": "kg CO2e/unit", "source": "Synthetic fixture source - not a real source", "url": "", "evidence": "Placeholder", "notes": "Invented for the smoke-test fixture only"}
+  ],
+  "stages": [
+    {
+      "id": "A",
+      "name": "Sourcing",
+      "description": "Synthetic sourcing and transport to workshop",
+      "flows": [
+        {"ref": "A1", "flow": "Truck transport", "activity": "2.0 t.km per module", "activity_value": 2.0, "activity_unit": "t.km/module", "factor_id": "EF1", "factor_value": 0.05, "factor_unit": "kg CO2e/t.km", "kg_per_module": 0.1, "status": "Placeholder", "notes": "Synthetic fixture flow"},
+        {"ref": "A2", "flow": "Raw material", "activity": "0.5 kg per module", "activity_value": 0.5, "activity_unit": "kg/module", "factor_id": "EF2", "factor_value": 0.2, "factor_unit": "kg CO2e/kg", "kg_per_module": 0.1, "status": "Placeholder", "notes": "Synthetic fixture flow"}
+      ],
+      "subtotal_kg_per_module": 0.2,
+      "subtotal_t_per_fu": 0.02,
+      "share_full_pct": 3.9
+    },
+    {
+      "id": "B",
+      "name": "Manufacturing",
+      "description": "Synthetic manufacturing energy and electricity",
+      "flows": [
+        {"ref": "B1", "flow": "Fuel use", "activity": "10 MJ per module", "activity_value": 10.0, "activity_unit": "MJ/module", "factor_id": "EF3", "factor_value": 0.3, "factor_unit": "kg CO2e/MJ", "kg_per_module": 3.0, "status": "Placeholder", "notes": "Synthetic fixture flow"},
+        {"ref": "B2", "flow": "Electricity use", "activity": "4 kWh per module", "activity_value": 4.0, "activity_unit": "kWh/module", "factor_id": "EF4", "factor_value": 0.25, "factor_unit": "kg CO2e/kWh", "kg_per_module": 1.0, "status": "Placeholder", "notes": "Synthetic fixture flow"}
+      ],
+      "subtotal_kg_per_module": 4.0,
+      "subtotal_t_per_fu": 0.4,
+      "share_full_pct": 78.4
+    },
+    {
+      "id": "C",
+      "name": "Connectors",
+      "description": "Placeholder connector stage, excluded from the screening total",
+      "flows": [
+        {"ref": "C1", "flow": "Connector material", "activity": "2 kg per module", "activity_value": 2.0, "activity_unit": "kg/module", "factor_id": "EF5", "factor_value": 0.4, "factor_unit": "kg CO2e/kg", "kg_per_module": 0.8, "status": "Placeholder", "notes": "Synthetic fixture flow; full-scope only"}
+      ],
+      "subtotal_kg_per_module": 0.8,
+      "subtotal_t_per_fu": 0.08,
+      "share_full_pct": 15.7
+    },
+    {
+      "id": "D",
+      "name": "Installation",
+      "description": "Synthetic installation activity",
+      "flows": [
+        {"ref": "D1", "flow": "Installation", "activity": "1 unit per module", "activity_value": 1.0, "activity_unit": "unit/module", "factor_id": "EF6", "factor_value": 0.1, "factor_unit": "kg CO2e/unit", "kg_per_module": 0.1, "status": "Placeholder", "notes": "Synthetic fixture flow"}
+      ],
+      "subtotal_kg_per_module": 0.1,
+      "subtotal_t_per_fu": 0.01,
+      "share_full_pct": 2.0
+    }
+  ],
+  "totals": {
+    "screening_kg_per_module": 4.3,
+    "screening_t_per_fu": 0.43,
+    "full_kg_per_module": 5.1,
+    "full_t_per_fu": 0.51,
+    "per_m2_screening_kg": 8.6,
+    "per_m2_full_kg": 10.2
+  },
+  "ranges": {
+    "screening_low_kg_per_module": 3.0,
+    "screening_high_kg_per_module": 5.0,
+    "full_low_kg_per_module": 3.6,
+    "full_high_kg_per_module": 6.1,
+    "drivers": ["Synthetic fixture range driver: fuel use varies"]
+  },
+  "open_items": [
+    {"id": 1, "item": "Synthetic placeholder factor EF3", "why": "Fixture exercises the Open items sheet", "where": "Stage B", "status": "Placeholder"}
+  ]
+}

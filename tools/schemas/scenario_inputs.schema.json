@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "scenario_inputs.schema.json",
+  "title": "scenario_inputs.json",
+  "description": "Scenario/levers inputs for the Excel model and figures. Produced in work/, copied to model/. Human-readable version: .opencode/skills/carbon-lca-screening/references/model-inputs-schema.md",
+  "type": "object",
+  "properties": {
+    "baseline": {
+      "type": "object",
+      "required": ["kg_per_module"],
+      "properties": {
+        "id": {"type": "string"},
+        "name": {"type": "string"},
+        "kg_per_module": {"type": "number"},
+        "t_per_fu": {"type": "number"},
+        "scope": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "scenarios": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "kg_per_module"],
+        "properties": {
+          "id": {"type": "string"},
+          "name": {"type": "string"},
+          "changes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "parameter": {"type": "string"},
+                "baseline": {"type": "string"},
+                "scenario": {"type": "string"}
+              },
+              "additionalProperties": true
+            }
+          },
+          "kg_per_module": {"type": "number"},
+          "t_per_fu": {"type": "number"},
+          "pct_change": {"type": "number"},
+          "notes": {"type": "string"}
+        },
+        "additionalProperties": true
+      }
+    },
+    "levers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "kg_per_module"],
+        "properties": {
+          "id": {"type": "string"},
+          "name": {"type": "string"},
+          "change": {"type": "string"},
+          "kg_per_module": {"type": "number"},
+          "pct_change": {"type": "number"}
+        },
+        "additionalProperties": true
+      }
+    },
+    "combined_target": {
+      "type": "object",
+      "properties": {
+        "name": {"type": "string"},
+        "kg_per_module": {"type": "number"},
+        "t_per_fu": {"type": "number"},
+        "pct_change": {"type": "number"}
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

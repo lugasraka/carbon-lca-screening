@@ -1,0 +1,143 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "model_inputs.schema.json",
+  "title": "model_inputs.json",
+  "description": "Deterministic inputs for the Excel model and figures. Produced in work/, copied to model/. Human-readable version: .opencode/skills/carbon-lca-screening/references/model-inputs-schema.md",
+  "type": "object",
+  "required": ["project", "stages", "totals"],
+  "properties": {
+    "project": {
+      "type": "object",
+      "required": ["slug", "name", "functional_unit"],
+      "properties": {
+        "slug": {"type": "string", "minLength": 1},
+        "name": {"type": "string"},
+        "location": {"type": "string"},
+        "date": {"type": "string"},
+        "inventory_date": {"type": "string"},
+        "confidentiality": {"type": "string"},
+        "functional_unit": {
+          "type": "object",
+          "description": "Project-specific; additional fields are allowed and rendered dynamically by build_model.py. 'modules' (reference-flow units per functional unit) is required by the scripts; 'area_m2' is optional and only gates per-m2 metrics.",
+          "required": ["modules"],
+          "properties": {
+            "description": {"type": "string"},
+            "area_m2": {"type": "number", "exclusiveMinimum": 0},
+            "modules": {"type": "number", "exclusiveMinimum": 0},
+            "reference_unit_label": {"type": "string", "description": "Optional display label for one reference unit, e.g. 'toy car'. Defaults to 'module' in the scripts. JSON field names (kg_per_module etc.) do not change."},
+            "gwp_horizon": {"type": "string"}
+          },
+          "additionalProperties": true
+        }
+      },
+      "additionalProperties": true
+    },
+    "boundary": {
+      "type": "object",
+      "description": "screening_stages/full_stages drive totals and figure stage order. If absent, scripts fall back to all stages as both screening and full scope.",
+      "properties": {
+        "description": {"type": "string"},
+        "included_stages": {"type": "array", "items": {"type": "string"}},
+        "screening_stages": {"type": "array", "items": {"type": "string"}},
+        "full_stages": {"type": "array", "items": {"type": "string"}},
+        "excluded": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": true
+    },
+    "emission_factors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "value", "unit"],
+        "properties": {
+          "id": {"type": "string"},
+          "parameter": {"type": "string"},
+          "value": {"type": "number"},
+          "unit": {"type": "string"},
+          "source": {"type": "string"},
+          "url": {"type": "string"},
+          "evidence": {"type": "string"},
+          "notes": {"type": "string"}
+        },
+        "additionalProperties": true
+      }
+    },
+    "stages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "flows", "subtotal_kg_per_module"],
+        "properties": {
+          "id": {"type": "string"},
+          "name": {"type": "string"},
+          "description": {"type": "string"},
+          "flows": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["activity_value", "factor_value", "kg_per_module"],
+              "properties": {
+                "ref": {"type": "string"},
+                "flow": {"type": "string"},
+                "activity": {"type": "string"},
+                "activity_value": {"type": "number"},
+                "activity_unit": {"type": "string"},
+                "factor_id": {"type": "string"},
+                "factor_value": {"type": "number"},
+                "factor_unit": {"type": "string"},
+                "kg_per_module": {"type": "number"},
+                "status": {"type": "string"},
+                "notes": {"type": "string"}
+              },
+              "additionalProperties": true
+            }
+          },
+          "subtotal_kg_per_module": {"type": "number"},
+          "subtotal_t_per_fu": {"type": "number"},
+          "share_full_pct": {"type": "number"}
+        },
+        "additionalProperties": true
+      }
+    },
+    "totals": {
+      "type": "object",
+      "required": ["screening_kg_per_module", "screening_t_per_fu", "full_kg_per_module", "full_t_per_fu"],
+      "properties": {
+        "screening_kg_per_module": {"type": "number"},
+        "screening_t_per_fu": {"type": "number"},
+        "full_kg_per_module": {"type": "number"},
+        "full_t_per_fu": {"type": "number"},
+        "per_m2_screening_kg": {"type": "number"},
+        "per_m2_full_kg": {"type": "number"}
+      },
+      "additionalProperties": true
+    },
+    "ranges": {
+      "type": "object",
+      "description": "Optional. Scripts skip range rows/figures for any missing low/central/high triple instead of failing.",
+      "properties": {
+        "screening_low_kg_per_module": {"type": "number"},
+        "screening_high_kg_per_module": {"type": "number"},
+        "full_low_kg_per_module": {"type": "number"},
+        "full_high_kg_per_module": {"type": "number"},
+        "drivers": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": true
+    },
+    "open_items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {},
+          "item": {"type": "string"},
+          "why": {"type": "string"},
+          "where": {"type": "string"},
+          "status": {"type": "string"}
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

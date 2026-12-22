@@ -1,0 +1,13 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Private analysis runs (may contain confidential inputs/outputs)
+lca_runs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/

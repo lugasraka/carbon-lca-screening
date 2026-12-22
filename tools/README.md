@@ -1,0 +1,34 @@
+# Tools
+
+Deterministic helpers that complement the agent workflow (no LLM required):
+
+- `verify_run.py` — re-check a finished run folder:
+  `python3 tools/verify_run.py <run_dir> [--json]`
+  Verifies JSON structure; flow arithmetic (`activity × factor`), stage
+  subtotals, t-per-FU, screening/full totals, shares, per-m2 metrics and range
+  ordering; emission-factor library consistency; scenario % recomputation;
+  headline totals in `01_LCA_REPORT.md`; Excel sheets/formulas/check rows
+  (via `openpyxl` when installed — skipped with a warning otherwise, never
+  silently passed); figure presence/PNG validity, drawio XML, and Markdown
+  image links; absence of unresolved placeholder tokens in the five
+  deliverables. Exit code 0 = PASS, 1 = FAIL. Stdlib-only apart from the
+  optional `openpyxl` Excel check.
+- `schemas/` — JSON Schema (draft 2020-12) for `model_inputs.json` and
+  `scenario_inputs.json`, the machine-readable counterpart of
+  `.opencode/skills/carbon-lca-screening/references/model-inputs-schema.md`.
+  Validate with any JSON Schema validator if you have one; `verify_run.py`
+  itself does not depend on one.
+- `fixtures/minimal-run/` — a tiny, fully reconciled **synthetic** run
+  (screening 4.3000, full 5.1000 kg CO2e/module) used to exercise the scripts.
+  Every factor and flow in it is an invented placeholder, not real data.
+- `smoke_test.py` — end-to-end test of the deterministic core: builds a
+  scratch run from the fixture using the skill's script templates, runs the
+  Excel/figure scripts, verifies the result, then checks that corrupted
+  copies (broken arithmetic, placeholder token, missing figure) are rejected
+  and that an edge-case run without ranges/`area_m2`/scenario baseline still
+  builds. Run with a Python that has `openpyxl` and `matplotlib`:
+  ```bash
+  python3 -m venv .venv
+  .venv/bin/pip install openpyxl matplotlib
+  .venv/bin/python tools/smoke_test.py   # add --keep to inspect the scratch run
+  ```

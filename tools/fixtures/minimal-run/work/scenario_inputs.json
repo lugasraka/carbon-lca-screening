@@ -1,0 +1,30 @@
+{
+  "baseline": {
+    "id": "S0b",
+    "name": "Current synthetic baseline",
+    "kg_per_module": 5.1,
+    "t_per_fu": 0.51,
+    "scope": "Full fixture scope incl. Stage C placeholder"
+  },
+  "scenarios": [
+    {
+      "id": "S-",
+      "name": "Downside stress case (synthetic)",
+      "changes": [
+        {"parameter": "Fuel use", "baseline": "10 MJ/module", "scenario": "13 MJ/module"}
+      ],
+      "kg_per_module": 6.5,
+      "t_per_fu": 0.65,
+      "pct_change": 27.5,
+      "notes": "Synthetic fixture scenario"
+    }
+  ],
+  "levers": [
+    {"id": "L1", "name": "Efficient manufacturing (synthetic)", "change": "Fuel use 10 to 6 MJ/module", "kg_per_module": 3.8, "pct_change": -25.5}
+  ],
+  "combined_target": {
+    "name": "Combined improvement target (synthetic)",
+    "kg_per_module": 3.4,
+    "pct_change": -33.3
+  }
+}
