@@ -12,6 +12,11 @@ Start here:
   for finished runs.
 - `../examples/01-wooden-toy-car/README.md` — worked real-product example
   (input pack and checked-in run) to read alongside the references.
+- `anatomy-of-a-run.md` — what every artifact in a finished run is, who
+  writes it, and the three checks to do first.
+- `portability.md` — support matrix and install paths for OpenCode,
+  Claude Code, GitHub Copilot and generic harnesses (adapters are
+  generated from the canonical `.opencode/` sources).
 
-Planned additions: an "anatomy of a run" walkthrough, design-principles notes,
-and portability guidance for other agent harnesses.
+Design principles are stated in `../README.md` (§ Design principles) and
+enforced through the skill references above.
