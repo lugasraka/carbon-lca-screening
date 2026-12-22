@@ -25,18 +25,18 @@ def load(path):
 
 
 def stage_order(data):
-    """Screening stages in boundary order, plus full-only stages as extras.
+    """Included stages in boundary order.
 
-    Generic replacement for the old hard-coded A,B,D,E order with a special
-    stage C: order comes from boundary.screening_stages / boundary.full_stages.
+    The order comes from boundary.included_stages in model_inputs.json.
+    Stages outside the confirmed boundary stay out of the diagram and are
+    named in the excluded list instead. The extras return is kept for
+    call-site compatibility and is always empty.
     """
     stages = {s["id"]: s for s in data.get("stages", [])}
     boundary = data.get("boundary", {}) or {}
-    screening = [sid for sid in (boundary.get("screening_stages") or []) if sid in stages]
-    order = screening or list(stages)
-    full = [sid for sid in (boundary.get("full_stages") or []) if sid in stages]
-    extras = [sid for sid in full if sid not in order]
-    return stages, order, extras
+    included = [sid for sid in (boundary.get("included_stages") or []) if sid in stages]
+    order = included or list(stages)
+    return stages, order, []
 
 
 def wrap_lines(text, width, max_lines):

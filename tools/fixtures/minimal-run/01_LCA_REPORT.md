@@ -1,4 +1,4 @@
-# Minimal synthetic fixture — screening LCA report
+# Minimal synthetic fixture: LCA report
 
 Synthetic smoke-test fixture. Not a real result.
 
@@ -6,10 +6,9 @@ Functional unit: 100 modules in place (synthetic fixture), 50 m2.
 
 | Metric | kg CO2e/module | t CO2e/FU |
 |---|---:|---:|
-| Screening result | 4.3000 | 0.4300 |
-| Full result | 5.1000 | 0.5100 |
+| Total result (all included stages) | 5.1000 | 0.5100 |
 
-Screening per m2: 8.60 kg CO2e/m2. Full per m2: 10.20 kg CO2e/m2.
+Total per m2: 10.20 kg CO2e/m2.
 
 ![System boundary](figures/system_boundary_flow.png)
 

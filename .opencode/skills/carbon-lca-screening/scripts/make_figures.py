@@ -49,19 +49,18 @@ def reference_label(data):
 
 
 def stage_order(data):
-    """Screening stages in boundary order, plus full-only stages as extras.
+    """Included stages in boundary order.
 
-    Generic replacement for the old hard-coded A,B,D,E order with a special
-    stage C: the order now comes from boundary.screening_stages /
-    boundary.full_stages in model_inputs.json.
+    The order comes from boundary.included_stages in model_inputs.json.
+    Stages outside the confirmed boundary stay out of the diagrams and are
+    named in the excluded list instead. The extras return is kept for
+    call-site compatibility and is always empty.
     """
     stages = {s["id"]: s for s in data.get("stages", [])}
     boundary = data.get("boundary", {}) or {}
-    screening = [sid for sid in (boundary.get("screening_stages") or []) if sid in stages]
-    order = screening or list(stages)
-    full = [sid for sid in (boundary.get("full_stages") or []) if sid in stages]
-    extras = [sid for sid in full if sid not in order]
-    return stages, order, extras
+    included = [sid for sid in (boundary.get("included_stages") or []) if sid in stages]
+    order = included or list(stages)
+    return stages, order, []
 
 
 def wrap_lines(text, width, max_lines):
@@ -80,7 +79,7 @@ def stage_ranking(data):
     ranked = sorted(stages, key=lambda s: -float(s["subtotal_kg_per_module"]))
     names = [f"{s['id']}. {s['name']}" for s in ranked]
     vals = [float(s["subtotal_kg_per_module"]) for s in ranked]
-    total = float((data.get("totals") or {}).get("full_kg_per_module") or sum(vals))
+    total = float((data.get("totals") or {}).get("total_kg_per_module") or sum(vals))
     fig, ax = plt.subplots(figsize=(8.6, 4.6), dpi=180)
     colors = [PALETTE[i % len(PALETTE)] for i in range(len(ranked))]
     ax.barh(names, vals, color=colors, height=0.6)
@@ -152,16 +151,11 @@ def range_chart(data):
     t = data.get("totals", {}) or {}
     r = data.get("ranges", {}) or {}
     candidates = [
-        ("Screening scope", r.get("screening_low_kg_per_module"), t.get("screening_kg_per_module"), r.get("screening_high_kg_per_module")),
-        ("Full scope", r.get("full_low_kg_per_module"), t.get("full_kg_per_module"), r.get("full_high_kg_per_module")),
+        ("Total (all included stages)", r.get("low_kg_per_module"), t.get("total_kg_per_module"), r.get("high_kg_per_module")),
     ]
     rows = [row for row in candidates if all(isinstance(v, (int, float)) for v in row[1:])]
     if not rows:
         return
-    # When screening and full ranges are numerically identical (single-scope
-    # runs), draw one bar and say so, instead of repeating the same range twice.
-    if len(rows) == 2 and all(abs(a - b) < 1e-9 for a, b in zip(rows[0][1:], rows[1][1:])):
-        rows = [("Screening and full (identical in this run)",) + rows[0][1:]]
     fig, ax = plt.subplots(figsize=(8.6, 4.0), dpi=180)
     all_vals = [v for row in rows for v in row[1:]]
     span = (max(all_vals) - min(all_vals)) or 1.0

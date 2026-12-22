@@ -55,7 +55,7 @@ Study frame; functional unit/reference flow; process flow and system boundary; i
 Published factors; fuel selectors/switches; placeholders and ranges; source verification notes; handoff. Every factor has ref, parameter, value, unit, exact source and location, hyperlink if available, evidence status.
 
 ### `work/03_calculations_and_results.md`
-Fixed conversions; stage calculation tables with formulas; stage subtotals; screening/full totals; roll-up by stage; low/high ranges; rounding and check results; handoff. Must reconcile to `work/model_inputs.json`.
+Fixed conversions; stage calculation tables with formulas; stage subtotals; total over included stages; roll-up by stage; low/high ranges; rounding and check results; handoff. Must reconcile to `work/model_inputs.json`.
 
 ### `work/04_scenarios_and_ranges.md`
 Baseline; downside; levers; scenario results; parameter-change matrix; range drivers; caveats; handoff. Must reconcile to `work/scenario_inputs.json`.

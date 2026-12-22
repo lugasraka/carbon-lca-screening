@@ -5,8 +5,8 @@ Checks (no LLM, no network):
 - model_inputs.json / scenario_inputs.json locate, parse, and (when both the
   model/ and work/ copies exist) agree with each other;
 - flow arithmetic: activity_value * factor_value == kg_per_module;
-- stage subtotals, t-per-FU roll-ups, screening/full totals from the boundary
-  stage lists, shares of full, per-m2 metrics, range ordering;
+- stage subtotals, t-per-FU roll-ups, the total from the included stage
+  list, shares of the total, per-m2 metrics, range ordering;
 - emission-factor library values match the flow factor_value/factor_unit;
 - scenario/lever/combined pct_change and t-per-FU recompute from the baseline;
 - headline totals appear in 01_LCA_REPORT.md (4dp / 2dp / trimmed formats);
@@ -93,7 +93,7 @@ class Checker:
 
     # -- arithmetic ------------------------------------------------------
     def check_model(self, data) -> dict:
-        info = {"modules": None, "area": None, "screening": None, "full": None}
+        info = {"modules": None, "area": None, "total": None}
         if not isinstance(data, dict):
             self.issue("model_inputs.json: top level is not an object")
             return info
@@ -113,12 +113,9 @@ class Checker:
             return info
         boundary = data.get("boundary") or {}
         all_ids = [s.get("id") for s in stages if isinstance(s, dict)]
-        screening_ids = [s for s in (boundary.get("screening_stages") or all_ids) if s in all_ids]
-        full_ids = [s for s in (boundary.get("full_stages") or all_ids) if s in all_ids]
-        if not screening_ids:
-            self.issue("model_inputs.json: no screening stages resolve against stages[]")
-        if not full_ids:
-            self.issue("model_inputs.json: no full stages resolve against stages[]")
+        included_ids = [s for s in (boundary.get("included_stages") or all_ids) if s in all_ids]
+        if not included_ids:
+            self.issue("model_inputs.json: no included stages resolve against stages[]")
 
         factors = {}
         for ef in data.get("emission_factors", []) or []:
@@ -162,9 +159,8 @@ class Checker:
                     self.issue(f"stage {sid}: subtotal_t_per_fu={st['subtotal_t_per_fu']} != expected {exp}")
 
         totals = data.get("totals") or {}
-        screening = sum(subtotals[s] for s in screening_ids if s in subtotals)
-        full = sum(subtotals[s] for s in full_ids if s in subtotals)
-        info["screening"], info["full"] = screening, full
+        total = sum(subtotals[s] for s in included_ids if s in subtotals)
+        info["total"] = total
 
         def check_total(key, expected):
             got = totals.get(key)
@@ -174,30 +170,22 @@ class Checker:
                 self.issue(f"totals.{key}={got} != recomputed {round(expected, 4)}")
 
         if modules:
-            check_total("screening_kg_per_module", screening)
-            check_total("full_kg_per_module", full)
-            check_total("screening_t_per_fu", screening * modules / 1000)
-            check_total("full_t_per_fu", full * modules / 1000)
-            if info["area"]:
-                for key, base in (("per_m2_screening_kg", screening), ("per_m2_full_kg", full)):
-                    if is_num(totals.get(key)):
-                        exp = base * modules / info["area"]
-                        if abs(exp - totals[key]) > TOL_PER_M2:
-                            self.issue(f"totals.{key}={totals[key]} != recomputed {round(exp, 2)}")
+            check_total("total_kg_per_module", total)
+            check_total("total_t_per_fu", total * modules / 1000)
+            if info["area"] and is_num(totals.get("per_m2_total_kg")):
+                exp = total * modules / info["area"]
+                if abs(exp - totals["per_m2_total_kg"]) > TOL_PER_M2:
+                    self.issue(f"totals.per_m2_total_kg={totals['per_m2_total_kg']} != recomputed {round(exp, 2)}")
         for st in stages:
-            if is_num(st.get("share_full_pct")) and full:
-                exp = st["subtotal_kg_per_module"] / full * 100 if is_num(st.get("subtotal_kg_per_module")) else None
-                if exp is not None and abs(exp - st["share_full_pct"]) > TOL_PCT:
-                    self.issue(f"stage {st.get('id')}: share_full_pct={st['share_full_pct']} != recomputed {round(exp, 1)}")
+            if is_num(st.get("share_pct")) and total:
+                exp = st["subtotal_kg_per_module"] / total * 100 if is_num(st.get("subtotal_kg_per_module")) else None
+                if exp is not None and abs(exp - st["share_pct"]) > TOL_PCT:
+                    self.issue(f"stage {st.get('id')}: share_pct={st['share_pct']} != recomputed {round(exp, 1)}")
 
         ranges = data.get("ranges") or {}
-        triples = [
-            ("screening", ranges.get("screening_low_kg_per_module"), totals.get("screening_kg_per_module"), ranges.get("screening_high_kg_per_module")),
-            ("full", ranges.get("full_low_kg_per_module"), totals.get("full_kg_per_module"), ranges.get("full_high_kg_per_module")),
-        ]
-        for label, lo, mid, hi in triples:
-            if is_num(lo) and is_num(mid) and is_num(hi) and not (lo <= mid <= hi):
-                self.issue(f"ranges ({label}): low={lo}, central={mid}, high={hi} are not ordered low <= central <= high")
+        lo, mid, hi = ranges.get("low_kg_per_module"), totals.get("total_kg_per_module"), ranges.get("high_kg_per_module")
+        if is_num(lo) and is_num(mid) and is_num(hi) and not (lo <= mid <= hi):
+            self.issue(f"ranges: low={lo}, central={mid}, high={hi} are not ordered low <= central <= high")
         return info
 
     def check_scenarios(self, scen, modules):
@@ -262,7 +250,7 @@ class Checker:
                     break
         report = texts.get("01_LCA_REPORT.md")
         if report is not None:
-            for label, val in (("screening_kg_per_module", info.get("screening")), ("full_kg_per_module", info.get("full"))):
+            for label, val in (("total_kg_per_module", info.get("total")),):
                 if is_num(val) and not any(c in report for c in self.number_candidates(val)):
                     self.issue(f"01_LCA_REPORT.md: headline {label}={round(val, 4)} not found in any common format (4dp/2dp/trimmed)")
         # image links resolve
@@ -324,7 +312,7 @@ class Checker:
                 self.issue(f"Excel: missing sheet '{sheet}'")
         if "Summary" in wb.sheetnames:
             ws = wb["Summary"]
-            for cell in ("B5", "B6", "B7", "B8"):
+            for cell in ("B5", "B6"):
                 v = ws[cell].value
                 if not (ws[cell].data_type == "f" or v == 0):
                     self.issue(f"Excel Summary!{cell} should be a live formula (or 0 when no stages resolve), got {v!r}")
@@ -367,7 +355,7 @@ class Checker:
             return
         data = self.load_pair("model_inputs.json")
         scen = self.load_pair("scenario_inputs.json")
-        info = {"modules": None, "area": None, "screening": None, "full": None}
+        info = {"modules": None, "area": None, "total": None}
         stage_ids = []
         ranges_complete = False
         if data is not None:
@@ -376,9 +364,8 @@ class Checker:
             ranges = data.get("ranges") or {}
             totals = data.get("totals") or {}
             ranges_complete = all(is_num(ranges.get(k)) for k in (
-                "screening_low_kg_per_module", "screening_high_kg_per_module",
-                "full_low_kg_per_module", "full_high_kg_per_module")) and \
-                is_num(totals.get("screening_kg_per_module")) and is_num(totals.get("full_kg_per_module"))
+                "low_kg_per_module", "high_kg_per_module")) and \
+                is_num(totals.get("total_kg_per_module"))
         scen_has_rows = self.check_scenarios(scen, info.get("modules"))
         self.check_markdown(info)
         self.check_figures(scen_has_rows, ranges_complete)

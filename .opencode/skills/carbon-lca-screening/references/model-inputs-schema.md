@@ -28,8 +28,6 @@
   "boundary": {
     "description": "Cradle-to-site boundary",
     "included_stages": ["A", "B", "C", "D", "E"],
-    "screening_stages": ["A", "B", "D", "E"],
-    "full_stages": ["A", "B", "C", "D", "E"],
     "excluded": ["Monitoring", "Training", "Administration", "Travel"]
   },
   "emission_factors": [
@@ -66,22 +64,17 @@
       ],
       "subtotal_kg_per_module": 0.0840,
       "subtotal_t_per_fu": 0.1575,
-      "share_full_pct": 1.7
+      "share_pct": 1.7
     }
   ],
   "totals": {
-    "screening_kg_per_module": 4.1982,
-    "screening_t_per_fu": 7.8717,
-    "full_kg_per_module": 5.0444,
-    "full_t_per_fu": 9.4582,
-    "per_m2_screening_kg": 15.74,
-    "per_m2_full_kg": 18.92
+    "total_kg_per_module": 5.0444,
+    "total_t_per_fu": 9.4582,
+    "per_m2_total_kg": 18.92
   },
   "ranges": {
-    "screening_low_kg_per_module": 2.1287,
-    "screening_high_kg_per_module": 6.5626,
-    "full_low_kg_per_module": 2.5508,
-    "full_high_kg_per_module": 7.7769,
+    "low_kg_per_module": 2.5508,
+    "high_kg_per_module": 7.7769,
     "drivers": ["Firing energy 3 to 10 MJ/kg", "Clay carbonate 0 to 10%"]
   },
   "open_items": [
@@ -93,8 +86,8 @@
 Rules:
 - `activity_value * factor_value` must equal `kg_per_module` (within the stated rounding).
 - `subtotal_kg_per_module` is the sum of flows in that stage; `subtotal_t_per_fu = subtotal_kg_per_module * modules / 1000`.
-- `totals.screening_kg_per_module` is the sum of `screening_stages`; `totals.full_kg_per_module` is the sum of `full_stages`.
-- `share_full_pct = stage subtotal / full total * 100`.
+- `totals.total_kg_per_module` is the sum of the stages listed in `boundary.included_stages`. By default a run includes every life cycle stage; anything excluded is named in `boundary.excluded` with the reason recorded in the brief.
+- `share_pct = stage subtotal / total * 100`.
 - `stages` must include a `description` for diagram labels.
 - Preserve all values exactly; do not round differently between JSON and Markdown.
 - `functional_unit.reference_unit_label` is an optional display label for one reference unit (e.g. `"toy car"`); the scripts default it to `"module"`. JSON field names (`kg_per_module`, `subtotal_kg_per_module`, …) never change — only human-facing labels in the workbook and figures do. `modules` is the count of reference units per functional unit (1 for a per-product functional unit).

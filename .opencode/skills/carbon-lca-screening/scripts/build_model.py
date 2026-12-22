@@ -106,8 +106,7 @@ def build():
     slug = project.get("slug", "lca")
     stages = data["stages"]
     boundary = data.get("boundary", {}) or {}
-    full_stages = boundary.get("full_stages") or [s["id"] for s in stages]
-    screening_stages = boundary.get("screening_stages") or list(full_stages)
+    included_stages = boundary.get("included_stages") or [s["id"] for s in stages]
 
     # --- validation of inputs ---
     for st in stages:
@@ -215,39 +214,28 @@ def build():
     title(ws, 1, f"{project.get('name', 'LCA')} — screening carbon footprint")
     ws.cell(row=2, column=1, value=f"Functional unit: {fu.get('description', '')} | GWP horizon: {fu.get('gwp_horizon', 'GWP100')}").font = BODY_FONT
     header(ws, 4, ["Metric", "Value", "Unit", "Note"])
-    screen_refs = ",".join(f"'{stage_sheets[s]}'!I{stage_subtotal_rows[s]}" for s in screening_stages if s in stage_subtotal_rows)
-    full_refs = ",".join(f"'{stage_sheets[s]}'!I{stage_subtotal_rows[s]}" for s in full_stages if s in stage_subtotal_rows)
-    ws.cell(row=5, column=1, value="Screening result (screening stages only)")
-    ws.cell(row=5, column=2, value=f"=ROUND(SUM({screen_refs}),4)" if screen_refs else 0)
+    total_refs = ",".join(f"'{stage_sheets[s]}'!I{stage_subtotal_rows[s]}" for s in included_stages if s in stage_subtotal_rows)
+    ws.cell(row=5, column=1, value="Total result (all included stages)")
+    ws.cell(row=5, column=2, value=f"=ROUND(SUM({total_refs}),4)" if total_refs else 0)
     ws.cell(row=5, column=3, value=unit_per_ref)
     ws.cell(row=5, column=4, value="Computed from stage subtotals")
-    ws.cell(row=6, column=1, value="Screening result per functional unit")
+    ws.cell(row=6, column=1, value="Total result per functional unit")
     ws.cell(row=6, column=2, value="=ROUND(B5*" + str(modules) + "/1000,4)")
     ws.cell(row=6, column=3, value="t CO2e/FU")
-    ws.cell(row=7, column=1, value="Full result (all full-scope stages)")
-    ws.cell(row=7, column=2, value=f"=ROUND(SUM({full_refs}),4)" if full_refs else 0)
-    ws.cell(row=7, column=3, value=unit_per_ref)
-    ws.cell(row=8, column=1, value="Full result per functional unit")
-    ws.cell(row=8, column=2, value="=ROUND(B7*" + str(modules) + "/1000,4)")
-    ws.cell(row=8, column=3, value="t CO2e/FU")
-    ws.cell(row=9, column=1, value="Screening per m2")
-    ws.cell(row=9, column=2, value="=ROUND(B5*" + str(modules) + "/" + str(area) + ",2)" if area else "n/a - no area_m2 in functional unit")
-    ws.cell(row=9, column=3, value="kg CO2e/m2")
-    ws.cell(row=10, column=1, value="Full result per m2")
-    ws.cell(row=10, column=2, value="=ROUND(B7*" + str(modules) + "/" + str(area) + ",2)" if area else "n/a - no area_m2 in functional unit")
-    ws.cell(row=10, column=3, value="kg CO2e/m2")
-    for r in range(5, 11):
+    ws.cell(row=7, column=1, value="Total per m2")
+    ws.cell(row=7, column=2, value="=ROUND(B5*" + str(modules) + "/" + str(area) + ",2)" if area else "n/a - no area_m2 in functional unit")
+    ws.cell(row=7, column=3, value="kg CO2e/m2")
+    for r in range(5, 8):
         for c in range(1, 5):
-            body(ws.cell(row=r, column=c), bold=(r in (5, 7)), fill=TOTAL_FILL if r in (5, 7) else None)
+            body(ws.cell(row=r, column=c), bold=(r == 5), fill=TOTAL_FILL if r == 5 else None)
         ws.cell(row=r, column=2).number_format = "0.0000"
     # expected checks from JSON
     expected = data.get("totals", {})
     ws.cell(row=12, column=1, value="Check vs model_inputs.json").font = SUB_FONT
     checks = [
-        (f"Screening kg/{ref_label}", "B5", expected.get("screening_kg_per_module")),
-        (f"Full kg/{ref_label}", "B7", expected.get("full_kg_per_module")),
-        ("Screening t/FU", "B6", expected.get("screening_t_per_fu")),
-        ("Full t/FU", "B8", expected.get("full_t_per_fu")),
+        (f"Total kg/{ref_label}", "B5", expected.get("total_kg_per_module")),
+        ("Total t/FU", "B6", expected.get("total_t_per_fu")),
+        ("Total per m2", "B7", expected.get("per_m2_total_kg")),
     ]
     check_row = 13
     for label, ref, exp in checks:
@@ -261,14 +249,14 @@ def build():
     # stage roll-up
     start = 20
     ws.cell(row=start - 1, column=1, value="Footprint by stage").font = SUB_FONT
-    header(ws, start, ["Stage", "Stage name", unit_per_ref, "t CO2e/FU", "Share of full"])
+    header(ws, start, ["Stage", "Stage name", unit_per_ref, "t CO2e/FU", "Share of total"])
     for i, st in enumerate(stages, start + 1):
         sid = st["id"]
         ws.cell(row=i, column=1, value=sid)
         ws.cell(row=i, column=2, value=st["name"])
         ws.cell(row=i, column=3, value=f"='{stage_sheets[sid]}'!I{stage_subtotal_rows[sid]}")
         ws.cell(row=i, column=4, value=f"=ROUND(C{i}*{modules}/1000,4)")
-        ws.cell(row=i, column=5, value=f"=IF($B$7=0,\"\",ROUND(C{i}/$B$7*100,1))")
+        ws.cell(row=i, column=5, value=f"=IF($B$5=0,\"\",ROUND(C{i}/$B$5*100,1))")
         for c in range(1, 6):
             body(ws.cell(row=i, column=c))
     # ranges
@@ -277,10 +265,8 @@ def build():
     ws.cell(row=rstart, column=1, value="Low and high ranges").font = SUB_FONT
     header(ws, rstart + 1, ["Case", unit_per_ref, "t CO2e/FU", "Note"])
     range_rows = [
-        ("Screening low", rng.get("screening_low_kg_per_module"), "Documented low case"),
-        ("Screening high", rng.get("screening_high_kg_per_module"), "Documented high case"),
-        ("Full low", rng.get("full_low_kg_per_module"), "Includes placeholder low"),
-        ("Full high", rng.get("full_high_kg_per_module"), "Includes placeholder high"),
+        ("Low", rng.get("low_kg_per_module"), "Documented low case"),
+        ("High", rng.get("high_kg_per_module"), "Documented high case"),
     ]
     for i, (name, val, note) in enumerate(range_rows, rstart + 2):
         ws.cell(row=i, column=1, value=name)
@@ -294,25 +280,25 @@ def build():
     # --- Hotspots ---
     ws = wb.create_sheet("Hotspots")
     title(ws, 1, "Hotspots — stage ranking and input flows")
-    header(ws, 3, ["Stage", "Stage name", unit_per_ref, "Share of full"])
+    header(ws, 3, ["Stage", "Stage name", unit_per_ref, "Share of total"])
     for i, st in enumerate(stages, 4):
         sid = st["id"]
         ws.cell(row=i, column=1, value=sid)
         ws.cell(row=i, column=2, value=st["name"])
         ws.cell(row=i, column=3, value=f"='{stage_sheets[sid]}'!I{stage_subtotal_rows[sid]}")
-        ws.cell(row=i, column=4, value=f"=IF(Summary!$B$7=0,\"\",ROUND(C{i}/Summary!$B$7*100,1))")
+        ws.cell(row=i, column=4, value=f"=IF(Summary!$B$5=0,\"\",ROUND(C{i}/Summary!$B$5*100,1))")
         for c in range(1, 5):
             body(ws.cell(row=i, column=c))
     frow = len(stages) + 7
     ws.cell(row=frow, column=1, value="Input flows by stage").font = SUB_FONT
-    header(ws, frow + 1, ["Stage", "Flow", unit_per_ref, "Share of full"])
+    header(ws, frow + 1, ["Stage", "Flow", unit_per_ref, "Share of total"])
     rr = frow + 2
     for st in stages:
         for f in st["flows"]:
             ws.cell(row=rr, column=1, value=st["id"])
             ws.cell(row=rr, column=2, value=f.get("flow", ""))
             ws.cell(row=rr, column=3, value=float(f["kg_per_module"]))
-            ws.cell(row=rr, column=4, value=f"=IF(Summary!$B$7=0,\"\",ROUND(C{rr}/Summary!$B$7*100,1))")
+            ws.cell(row=rr, column=4, value=f"=IF(Summary!$B$5=0,\"\",ROUND(C{rr}/Summary!$B$5*100,1))")
             for c in range(1, 5):
                 body(ws.cell(row=rr, column=c))
             rr += 1

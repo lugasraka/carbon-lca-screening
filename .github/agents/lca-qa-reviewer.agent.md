@@ -16,7 +16,7 @@ Write only `<RUN_DIR>/qa/QA_REVIEW.md` using the QA template. Include the verdic
 ## Checks
 
 - Scope and functional unit consistent in every output.
-- Units and conversions correct; stage subtotals, screening/full totals, shares and ranges reconcile arithmetically.
+- Units and conversions correct; stage subtotals, total, shares and ranges reconcile arithmetically.
 - Headline numbers identical across all final Markdown files and `model_inputs.json`.
 - Every emission factor has source/location or an explicit status (`Placeholder`, `Not traceable`, `Needs reconciliation`); no invented citations.
 - Brief is standalone: no local Markdown/Excel file references; external source links allowed.

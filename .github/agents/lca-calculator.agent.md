@@ -21,7 +21,7 @@ Write only:
 1. Fixed conversions: functional unit and reference flow (reference units per FU in `modules`, plus any project-specific parameters such as area or mass), t/FU = kg per reference unit × reference units per FU / 1000, per-m² conversion only where an area is defined. Set `functional_unit.reference_unit_label` to the project's display noun for one reference unit (default `module`); JSON field names do not change.
 2. Stage calculation tables: flow, activity value × factor value = kg CO2e per reference unit (JSON `kg_per_module`), formula text, t CO2e/FU, status, source. Use the project's reference-unit label in prose.
 3. Stage subtotals and shares of the full solution.
-4. Screening total (defined stages) and full-solution total (all stages) with reconciliation checks.
+4. Total over the included stages (all life cycle stages by default; exclusions only as confirmed in the brief) with reconciliation checks.
 5. Low and high range totals with drivers from the brief.
 6. Rounding rules and check results.
 
@@ -34,4 +34,4 @@ Write only:
 - If a required factor is missing or conflicting, record an open item and use a clearly labelled placeholder only if the brief permits it.
 - Do not edit other files; return open questions to the orchestrator.
 
-Return to the orchestrator: files written, screening and full totals, range totals, checks, and any unresolved issues.
+Return to the orchestrator: files written, total, range totals, checks, and any unresolved issues.
