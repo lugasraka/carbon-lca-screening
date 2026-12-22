@@ -100,7 +100,9 @@ def draw_png(data):
         ax.add_patch(Rectangle((x, 0.34), w, 0.54, facecolor="#F2F5F9", edgecolor="#8EA9DB", linewidth=1.4))
         ax.text(x + 0.012, 0.82, f"Stage {sid}", fontsize=8.5, fontweight="bold", color="#0079B5")
         ax.text(x + 0.012, 0.74, wrap_lines(stages[sid]["name"], 16, 3), fontsize=10.5, fontweight="bold", color="#0B2A5B", va="top")
-        ax.text(x + 0.012, 0.50, wrap_lines(stages[sid].get("description", "")[:110], 26, 3), fontsize=7.2, color="#16233A", va="top")
+        _desc = stages[sid].get("description", "")
+        _first = (_desc.split(". ")[0].rstrip(".") + ".") if _desc else ""
+        ax.text(x + 0.012, 0.52, wrap_lines(_first, 30, 5), fontsize=6.8, color="#16233A", va="top")
         if i < n - 1:
             ax.annotate("", xy=(x + w + gap - 0.004, 0.64), xytext=(x + w + 0.003, 0.64),
                         arrowprops=dict(arrowstyle="->", color="#0B2A5B", lw=1.8))
@@ -113,8 +115,8 @@ def draw_png(data):
             ax.text(x + 0.012, 0.185, wrap_lines(stages[sid].get("description", "")[:120], 48, 2), fontsize=7.5, color="#16233A", va="top")
     excluded = (data.get("boundary", {}) or {}).get("excluded", [])
     if excluded:
-        footer = wrap_lines("Outside the study: " + "; ".join(excluded), 115, 2)
-        ax.text(0.02, 0.09, footer, fontsize=7.5, color="#5A6B7F", va="top")
+        footer = wrap_lines("Outside the study: " + "; ".join(excluded), 115, 3)
+        ax.text(0.02, 0.11, footer, fontsize=7.5, color="#5A6B7F", va="top")
     fig.tight_layout()
     out = FIG / "system_boundary_flow.png"
     fig.savefig(out, facecolor="white")

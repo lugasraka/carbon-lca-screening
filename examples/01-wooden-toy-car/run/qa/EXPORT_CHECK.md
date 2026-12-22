@@ -6,8 +6,8 @@
 
 | Markdown source | DOCX exists | PDF exists | Pages / images | Numbers preserved | Notes |
 |---|---:|---:|---|---:|---|
-| `00_README.md` | Yes | Yes | 1 pp / 0 img | Yes | Headline 3.0216 present in both |
-| `01_LCA_REPORT.md` | Yes | Yes | 4 pp / 5 img | Yes | All 5 report figures embedded in DOCX and PDF |
+| `00_README.md` | Yes | Yes | 2 pp / 0 img | Yes | Headline 3.0216 present in both |
+| `01_LCA_REPORT.md` | Yes | Yes | 6 pp / 5 img | Yes | All 5 report figures embedded in DOCX and PDF (regenerated 2026-12-22 with fixed chart scripts and rewritten report layout) |
 | `02_LCA_DATA_AND_PARAMETERS.md` | Yes | Yes | 3 pp / 0 img | Yes | Tables render; headline present |
 | `03_LCA_DATA_AND_PARAMETERS_BRIEF.md` | Yes | Yes | 2 pp / 1 img | Yes | Brief-flow figure embedded |
 | `04_PROJECT_RECAP_AND_REPLICATION_GUIDE.md` | Yes | Yes | 2 pp / 0 img | Yes | Headline present |

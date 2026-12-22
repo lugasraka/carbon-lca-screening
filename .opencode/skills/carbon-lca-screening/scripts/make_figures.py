@@ -76,13 +76,18 @@ def stage_ranking(data):
     stages = data.get("stages", [])
     if not stages:
         return
-    names = [f"{s['id']}. {s['name']}" for s in stages]
-    vals = [float(s["subtotal_kg_per_module"]) for s in stages]
+    # Rank descending by subtotal so the chart answers "which stage is biggest".
+    ranked = sorted(stages, key=lambda s: -float(s["subtotal_kg_per_module"]))
+    names = [f"{s['id']}. {s['name']}" for s in ranked]
+    vals = [float(s["subtotal_kg_per_module"]) for s in ranked]
+    total = float((data.get("totals") or {}).get("full_kg_per_module") or sum(vals))
     fig, ax = plt.subplots(figsize=(8.6, 4.6), dpi=180)
-    colors = [PALETTE[i % len(PALETTE)] for i in range(len(stages))]
+    colors = [PALETTE[i % len(PALETTE)] for i in range(len(ranked))]
     ax.barh(names, vals, color=colors, height=0.6)
+    ax.set_xlim(0, max(vals) * 1.22)
     for i, v in enumerate(vals):
-        ax.text(v + max(vals) * 0.015, i, f"{v:.2f}", va="center", fontsize=10, fontweight="bold", color="#262626")
+        share = f" ({v/total*100:.1f}%)" if total else ""
+        ax.text(v + max(vals) * 0.015, i, f"{v:.2f}{share}", va="center", fontsize=10, fontweight="bold", color="#262626")
     ax.invert_yaxis()
     ax.set_xlabel(f"kg CO₂e per {reference_label(data)}", color=MUTED)
     ax.grid(axis="x", color="#E5E7EB", zorder=0)
@@ -97,33 +102,49 @@ def stacked_inputs(data):
     stages = data.get("stages", [])
     if not stages:
         return
-    fig, ax = plt.subplots(figsize=(9.2, 5.0), dpi=180)
-    labels = [f"{s['id']}. {s['name']}" for s in stages]
-    left = [0.0] * len(stages)
-    flow_names = []
+    # Group flow names across stages, keep the largest 7 contributors named,
+    # and aggregate the rest as "Other flows". This caps the legend at 8
+    # categories so every colour is used once (the old palette cycling made
+    # different flows share colours), and the legend sits below the axes
+    # instead of on top of the bars.
+    totals_by_flow = {}
     for s in stages:
         for f in s["flows"]:
-            if f["flow"] not in flow_names:
-                flow_names.append(f["flow"])
-    for j, name in enumerate(flow_names):
+            totals_by_flow[f["flow"]] = totals_by_flow.get(f["flow"], 0.0) + float(f["kg_per_module"])
+    ranked = sorted(totals_by_flow, key=lambda n: -totals_by_flow[n])
+    top_names = [n for n in ranked[:7] if totals_by_flow[n] > 0]
+    has_other = sum(totals_by_flow[n] for n in ranked[7:]) > 0 if len(ranked) > 7 else False
+    categories = top_names + (["Other flows"] if has_other else [])
+
+    fig, ax = plt.subplots(figsize=(9.2, 5.4), dpi=180)
+    labels = [f"{s['id']}. {s['name']}" for s in stages]
+    left = [0.0] * len(stages)
+    for j, name in enumerate(categories):
         vals = []
         for s in stages:
-            v = sum(float(f["kg_per_module"]) for f in s["flows"] if f["flow"] == name)
+            if name == "Other flows":
+                v = sum(float(f["kg_per_module"]) for f in s["flows"] if f["flow"] not in top_names)
+            else:
+                v = sum(float(f["kg_per_module"]) for f in s["flows"] if f["flow"] == name)
             vals.append(v)
         if sum(vals) == 0:
             continue
-        ax.barh(labels, vals, left=left, color=PALETTE[j % len(PALETTE)], height=0.6, label=name)
+        ax.barh(labels, vals, left=left, color=PALETTE[j % len(PALETTE)], height=0.6,
+                label=wrap_lines(name, 34, 2))
         left = [a + b for a, b in zip(left, vals)]
+    max_total = max(left) if left else 0.0
+    ax.set_xlim(0, max_total * 1.14 if max_total else 1)
     for i, s in enumerate(stages):
-        ax.text(left[i] + 0.03, i, f"{float(s['subtotal_kg_per_module']):.2f}", va="center", fontsize=9, fontweight="bold")
+        ax.text(left[i] + max_total * 0.015, i, f"{float(s['subtotal_kg_per_module']):.2f}",
+                va="center", fontsize=9, fontweight="bold")
     ax.invert_yaxis()
     ax.set_xlabel(f"kg CO₂e per {reference_label(data)}", color=MUTED)
     ax.grid(axis="x", color="#E5E7EB", zorder=0)
     ax.set_axisbelow(True)
     clean(ax)
-    ax.legend(loc="lower right", fontsize=8, frameon=False)
+    ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.14), ncol=2, fontsize=8.5, frameon=False)
     fig.tight_layout()
-    fig.savefig(FIG / "stacked_inputs_by_stage.png", facecolor="white")
+    fig.savefig(FIG / "stacked_inputs_by_stage.png", facecolor="white", bbox_inches="tight")
     plt.close(fig)
 
 
@@ -137,6 +158,10 @@ def range_chart(data):
     rows = [row for row in candidates if all(isinstance(v, (int, float)) for v in row[1:])]
     if not rows:
         return
+    # When screening and full ranges are numerically identical (single-scope
+    # runs), draw one bar and say so, instead of repeating the same range twice.
+    if len(rows) == 2 and all(abs(a - b) < 1e-9 for a, b in zip(rows[0][1:], rows[1][1:])):
+        rows = [("Screening and full (identical in this run)",) + rows[0][1:]]
     fig, ax = plt.subplots(figsize=(8.6, 4.0), dpi=180)
     all_vals = [v for row in rows for v in row[1:]]
     span = (max(all_vals) - min(all_vals)) or 1.0
@@ -181,8 +206,14 @@ def scenario_chart(data, scen):
     vals = [r[1] for r in rows]
     colors = [r[2] for r in rows]
     ax.barh(names, vals, color=colors, height=0.6)
+    ax.set_xlim(0, max(vals) * 1.24 if vals else 1)
+    base_val = float(base.get("kg_per_module")) if isinstance(base.get("kg_per_module"), (int, float)) else (vals[0] if vals else 0)
     for i, v in enumerate(vals):
-        ax.text(v + max(vals) * 0.012, i, f"{v:.2f}", va="center", fontsize=9.5, fontweight="bold")
+        if i == 0 or not base_val:
+            label = f"{v:.2f} (baseline)"
+        else:
+            label = f"{v:.2f} ({(v/base_val-1)*100:+.1f}%)"
+        ax.text(v + max(vals) * 0.012, i, label, va="center", fontsize=9.5, fontweight="bold")
     ax.invert_yaxis()
     ax.set_xlabel(f"kg CO₂e per {reference_label(data)}", color=MUTED)
     ax.grid(axis="x", color="#E5E7EB", zorder=0)
@@ -208,7 +239,8 @@ def brief_flow(data):
         ax.text(x + 0.015, 0.82, f"Stage {sid}", fontsize=9, fontweight="bold", color=ACCENT)
         ax.text(x + 0.015, 0.74, wrap_lines(stages[sid]["name"], 16, 3), fontsize=10.5, fontweight="bold", color=NAVY, va="top")
         desc = stages[sid].get("description", "")
-        ax.text(x + 0.015, 0.50, wrap_lines(desc[:110], 26, 3), fontsize=7.5, color="#16233A", va="top")
+        first_sentence = (desc.split(". ")[0].rstrip(".") + ".") if desc else ""
+        ax.text(x + 0.015, 0.52, wrap_lines(first_sentence, 30, 5), fontsize=7.2, color="#16233A", va="top")
         if i < n - 1:
             ax.annotate("", xy=(x + w + gap - 0.005, 0.64), xytext=(x + w + 0.004, 0.64),
                         arrowprops=dict(arrowstyle="->", color=NAVY, lw=1.8))
@@ -221,8 +253,8 @@ def brief_flow(data):
             ax.text(x + 0.015, 0.185, wrap_lines(stages[sid].get("description", "")[:120], 48, 2), fontsize=7.5, color="#16233A", va="top")
     excluded = (data.get("boundary", {}) or {}).get("excluded", [])
     if excluded:
-        footer = wrap_lines("Outside the study: " + "; ".join(excluded), 115, 2)
-        ax.text(0.02, 0.09, footer, fontsize=7.5, color=MUTED, va="top")
+        footer = wrap_lines("Outside the study: " + "; ".join(excluded), 115, 3)
+        ax.text(0.02, 0.11, footer, fontsize=7.5, color=MUTED, va="top")
     fig.tight_layout()
     fig.savefig(FIG / "brief_flow.png", facecolor="white")
     plt.close(fig)
