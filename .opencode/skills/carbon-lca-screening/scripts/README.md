@@ -5,7 +5,7 @@ These scripts are copied into a run folder's `scripts/` directory and run from t
 - `build_model.py` — builds `model/<slug>_carbon_model.xlsx` from `model/model_inputs.json` and `model/scenario_inputs.json` (the canonical copies; each script falls back to the `work/` copies when the `model/` copy is absent).
 - `make_figures.py` — builds report/brief figures from the JSON inputs into `figures/`.
 - `make_system_boundary.py` — builds `figures/system_boundary_flow.drawio` and `.png`.
-- `export_documents.py` — optional: converts the five Markdown deliverables to DOCX and/or PDF.
+- `export_documents.py` — optional: converts the five Markdown deliverables to DOCX and/or PDF. PDF image paths are rewritten to absolute file URIs (the temp HTML lives in `exports/pdf/`), and missing Chrome/python-docx fails fast with exit code 2 before writing partial exports. Requires Chrome/Chromium for PDF.
 - `requirements.txt` — Python dependencies.
 
 Typical run from the run folder:

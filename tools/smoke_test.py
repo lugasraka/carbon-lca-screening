@@ -9,7 +9,9 @@ verification) and an edge-case run with ranges/area/baseline removed (the
 scripts must still exit 0).
 
 Usage: python3 tools/smoke_test.py [--keep]
-Requires: openpyxl, matplotlib (e.g. in a venv:
+Requires: openpyxl, matplotlib. Optional (skipped with a note when absent):
+python-docx + markdown for the DOCX export check, Chrome/Chromium for PDF.
+(e.g. in a venv:
   python3 -m venv .venv && .venv/bin/pip install openpyxl matplotlib
   .venv/bin/python tools/smoke_test.py)
 
@@ -163,6 +165,56 @@ def main(argv=None):
                 edge_ok = False
                 edge_detail = f"Summary unit label is {unit_text!r}, expected it to contain 'toy car'"
         step("edge-case run (no ranges/area/baseline, custom unit label) builds without crashing", edge_ok, edge_detail)
+
+        # 6. optional export branch (docx always when deps present; pdf when Chrome exists)
+        export_run = root / "export-test"
+        shutil.copytree(happy, export_run)
+        shutil.copy2(SCRIPT_TEMPLATES / "export_documents.py", export_run / "scripts" / "export_documents.py")
+        try:
+            import docx  # noqa: F401
+            import markdown  # noqa: F401
+            have_docx_deps = True
+        except ImportError:
+            have_docx_deps = False
+        if have_docx_deps:
+            r = run_cmd([sys.executable, str(export_run / "scripts" / "export_documents.py"), "--formats", "docx"], cwd=export_run)
+            docx_ok = r.returncode == 0
+            detail = (r.stdout + r.stderr)[-500:] if not docx_ok else ""
+            if docx_ok:
+                import zipfile
+                docxs = sorted((export_run / "exports" / "docx").glob("*.docx"))
+                if len(docxs) != 5:
+                    docx_ok, detail = False, f"expected 5 docx files, found {len(docxs)}"
+                else:
+                    with zipfile.ZipFile(export_run / "exports" / "docx" / "01_LCA_REPORT.docx") as zf:
+                        media = [n for n in zf.namelist() if n.startswith("word/media/")]
+                    if not media:
+                        docx_ok, detail = False, "report docx embeds no images (figures missing)"
+            step("export branch: DOCX export embeds figures", docx_ok, detail)
+        else:
+            print("SKIP: export branch DOCX (python-docx/markdown not installed)")
+
+        chrome = None
+        for cand in ("/usr/bin/google-chrome", "/usr/bin/chromium", "/usr/bin/chromium-browser",
+                     "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"):
+            if Path(cand).is_file():
+                chrome = cand
+                break
+        if chrome:
+            r = run_cmd([sys.executable, str(export_run / "scripts" / "export_documents.py"), "--formats", "pdf"], cwd=export_run)
+            pdf_ok = r.returncode == 0
+            detail = (r.stdout + r.stderr)[-500:] if not pdf_ok else ""
+            if pdf_ok:
+                pdfs = sorted((export_run / "exports" / "pdf").glob("*.pdf"))
+                if len(pdfs) != 5:
+                    pdf_ok, detail = False, f"expected 5 pdf files, found {len(pdfs)}"
+                else:
+                    report_pdf = (export_run / "exports" / "pdf" / "01_LCA_REPORT.pdf").read_bytes()
+                    if b"/Subtype /Image" not in report_pdf:
+                        pdf_ok, detail = False, "report pdf embeds no images (relative figure paths broken?)"
+            step("export branch: PDF export embeds figures", pdf_ok, detail)
+        else:
+            print("SKIP: export branch PDF (no Chrome/Chromium found)")
     finally:
         if tmp_ctx is not None:
             tmp_ctx.cleanup()

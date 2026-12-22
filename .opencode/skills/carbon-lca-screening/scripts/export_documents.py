@@ -42,7 +42,7 @@ def md_to_html(md: str, title: str, base_dir: Path) -> str:
         import markdown as mdlib
         body = mdlib.markdown(md, extensions=["tables", "fenced_code", "sane_lists", "nl2br"])
     except Exception:
-        # minimal fallback: headings, paragraphs, tables preserved as pre
+        # minimal fallback: headings and paragraphs only
         lines = []
         for line in md.splitlines():
             if line.startswith("# "):
@@ -54,6 +54,17 @@ def md_to_html(md: str, title: str, base_dir: Path) -> str:
             elif line.strip():
                 lines.append(f"<p>{html.escape(line)}</p>")
         body = "\n".join(lines)
+    # Resolve relative image sources against the Markdown file's folder.
+    # The temporary HTML lives in exports/pdf/, so bare "figures/..." paths
+    # would otherwise break in Chrome's PDF rendering.
+    def _abs_src(m):
+        src = m.group(1)
+        if src.startswith(("http://", "https://", "data:", "file:")):
+            return m.group(0)
+        target = (base_dir / src.split("#")[0]).resolve()
+        return f'src="{target.as_uri()}"' if target.is_file() else m.group(0)
+
+    body = re.sub(r'src="([^"]+)"', _abs_src, body)
     css = """
     @page { size: A4; margin: 16mm; }
     body { font-family: Calibri, Arial, sans-serif; font-size: 10pt; line-height: 1.4; color: #16233A; }
@@ -161,6 +172,23 @@ def main():
     ap.add_argument("--output-dir", default="exports")
     args = ap.parse_args()
     formats = [f.strip().lower() for f in args.formats.split(",") if f.strip()]
+    unknown = [f for f in formats if f not in ("docx", "pdf")]
+    if unknown:
+        print(f"unknown format(s): {', '.join(unknown)} (expected docx and/or pdf)", file=sys.stderr)
+        return 2
+    # Preflight dependencies so a missing tool fails before any partial exports.
+    if "pdf" in formats:
+        try:
+            find_chrome()
+        except FileNotFoundError as exc:
+            print(f"PDF export unavailable: {exc}", file=sys.stderr)
+            return 2
+    if "docx" in formats:
+        try:
+            import docx  # noqa: F401
+        except ImportError:
+            print("DOCX export unavailable: python-docx not installed (pip install python-docx)", file=sys.stderr)
+            return 2
     out_dir = ROOT / args.output_dir
     for name in args.files:
         md = ROOT / name
@@ -176,4 +204,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main() or 0)

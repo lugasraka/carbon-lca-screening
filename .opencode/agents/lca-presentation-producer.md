@@ -22,6 +22,8 @@ Write only inside `<RUN_DIR>/presentation/`:
 - Use the Modern Consulting theme unless the user specifies another; keep the deck concise and evidence-led.
 - Keep figures from `figures/` where useful; native editable tables/charts where appropriate.
 - Do not modify the Markdown deliverables, model, figures or scripts.
+- After `finalize` succeeds, copy the delivered files from the workspace root to the contract locations: `presentation/<slug>.pptx` and `presentation/<slug>.pdf` (PPTAgent writes them inside `presentation/workspace/`; the run contract wants them at `presentation/` level).
+- Spec-driven decks (`deck.yaml` → `pptagent.py spec`) are the fastest reliable path for these evidence decks. Layout lessons from the 2026-12-22 hardening test: keep the cover wordmark to one short line (a wrapping wordmark overlaps the subtitle), and keep stat-wall hero numbers short enough for their box (a long range string wraps into its label — put the range in the note instead). Always visually inspect every slide render before recording reviews.
 - If the PPTAgent workflow cannot complete, report the issue and any partial files to the orchestrator; do not claim final delivery.
 
 Return to the orchestrator: files produced, slide count, QA/finalize status and any issues.

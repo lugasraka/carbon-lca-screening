@@ -26,7 +26,14 @@ Deterministic helpers that complement the agent workflow (no LLM required):
   Excel/figure scripts, verifies the result, then checks that corrupted
   copies (broken arithmetic, placeholder token, missing figure) are rejected
   and that an edge-case run without ranges/`area_m2`/scenario baseline still
-  builds. Run with a Python that has `openpyxl` and `matplotlib`:
+  builds. It also exercises the optional export branch when its dependencies
+  are present: DOCX export (via `python-docx`) must embed the report figures,
+  and PDF export (when Chrome/Chromium is found) must embed them too —
+  skipped with a note, never silently, when a dependency is absent. The
+  presentation branch (PPTAgent) was hardened separately on 2026-12-22:
+  a 7-slide spec-driven deck from the toy-car example finalized with
+  `complete: true` (PowerPoint-checked PPTX + PDF). Run with a Python that
+  has `openpyxl` and `matplotlib`:
   ```bash
   python3 -m venv .venv
   .venv/bin/pip install openpyxl matplotlib

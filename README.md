@@ -1,5 +1,7 @@
 # carbon-lca-screening
 
+[![CI](https://github.com/lugasraka/carbon-lca-screening/actions/workflows/ci.yml/badge.svg)](https://github.com/lugasraka/carbon-lca-screening/actions/workflows/ci.yml)
+
 A multi-agent **screening** carbon-footprint LCA workflow for OpenCode: a hidden
 orchestrator coordinates specialist subagents through intake, boundary and inventory,
 emission-factor verification, calculation, scenarios, a live Excel model, figures,

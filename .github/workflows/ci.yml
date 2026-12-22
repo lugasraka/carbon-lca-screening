@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  deterministic-core:
+    name: Smoke test and example verification
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install smoke-test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install openpyxl matplotlib python-docx markdown
+
+      - name: Compile all scripts
+        run: |
+          python -m py_compile \
+            .opencode/skills/carbon-lca-screening/scripts/*.py \
+            tools/verify_run.py tools/smoke_test.py
+
+      - name: Run deterministic-core smoke test
+        run: python tools/smoke_test.py
+
+      - name: Verify the checked-in wooden toy car example
+        run: python tools/verify_run.py examples/01-wooden-toy-car/run
