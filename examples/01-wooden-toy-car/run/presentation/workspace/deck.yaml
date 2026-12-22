@@ -1,0 +1,63 @@
+title: Wooden toy car screening footprint
+theme: modern-consulting
+palette: light
+footer: "Wooden toy car screening LCA · carbon-lca-screening example"
+sources:
+  S1: "carbon-lca-screening example run, 01_LCA_REPORT.md (2026-12-22)"
+  S2: "Yamane & Kayo (2025), Sustainability 17(6):2351, DOI 10.3390/su17062351"
+  S3: "Example run, 02_LCA_DATA_AND_PARAMETERS.md (factor library with exact source locations)"
+slides:
+  - type: cover
+    wordmark: TOY CAR
+    subtitle: Screening carbon footprint of one wooden toy
+    text: Production to delivery in Tokyo, worked end to end as a public example
+    presenter: "carbon-lca-screening example · 2026-12-22"
+    sources: [S1]
+  - type: stat-wall
+    title: One wooden toy car carries a 3.0216 kg CO2e screening footprint
+    stats:
+      - {num: "3.0216", label: KG CO2E PER TOY CAR, text: Screening total, production scope}
+      - {num: "65.1%", label: MANUFACTURING ELECTRICITY, text: 1.9670 of 3.0216 kg}
+      - {num: "2.2097", label: STAGE B MANUFACTURING, text: kg CO2e per toy car}
+    note: Reconstructed range 2.9259–3.5749 kg CO2e/toy car. Screening assessment only — not a certified footprint. Disposal and biogenic carbon excluded and documented.
+    note_label: SCOPE
+    sources: [S1]
+  - type: chain
+    title: Four stages from timber sourcing to the user's hands
+    nodes:
+      - {text: "A Timber + lumber", detail: "Wood inputs, fuels, inbound transport"}
+      - {text: "B Manufacturing", detail: "4.65 kWh electricity, steel bolts"}
+      - {text: "C Packaging", detail: "Cardboard box, paper, film"}
+      - {text: "D Distribution", detail: "62 km truck leg, Tokyo"}
+    caption: Manufacturing dominates; transport is small under tonne.km allocation.
+    caption_label: KEY POINT
+    sources: [S1, S2]
+  - type: table
+    title: Manufacturing outweighs every other stage combined
+    columns: [Stage, kg CO2e/toy car, Share]
+    widths: [520, 300, 220]
+    rows:
+      - [A Timber sourcing and lumber, "0.4204", "13.9%"]
+      - [B Toy manufacturing, "2.2097", "73.1%"]
+      - [C Packaging, "0.3410", "11.3%"]
+      - [D Distribution to user, "0.0505", "1.7%"]
+      - [Total, "3.0216", "100%"]
+    sources: [S1]
+  - type: bullets
+    title: Transport extremes matter less than factory electricity
+    items:
+      - "Long-transport downside (imported logs, 1135 km delivery): 4.1352 kg, +36.9%"
+      - "Efficient manufacturing lever (hypothetical): 1.9006 kg, -37.1%"
+      - "Lightweight packaging lever (hypothetical): 2.8596 kg, -5.4%"
+      - "Combined levers: 1.7386 kg, -42.5%"
+    sources: [S1]
+  - type: bullets
+    title: Read the result with its caveats attached
+    items:
+      - "Foreground data: published Japanese study (Yamane & Kayo 2025)"
+      - "Factors: official Japan electricity coefficient; UK DESNZ proxies labelled as assumptions"
+      - "Wood density 0.38 kg/L converted from published sugi range 0.30-0.45"
+      - "Excluded: disposal, residues, biogenic carbon, paint and engine oil (documented)"
+    sources: [S2, S3]
+  - type: references
+    title: Sources

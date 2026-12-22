@@ -1,0 +1,36 @@
+/* Warm Minimal — sand paper, terracotta and olive.
+   Serif display, generous whitespace, calm editorial feel. */
+:root {
+  --paper: #F7F2E8;
+  --card: #FCF9F2;
+  --ink: #2B2A26;
+  --muted: #7A7366;
+  --line: #DED3BF;
+  --terracotta: #C4633E;
+  --olive: #6B7A4F;
+  --sand: #E6D8BF;
+  --tint: #F0E6D5;
+}
+body { background: #F7F2E8; color: #2B2A26; font-family: Arial, Helvetica, sans-serif; }
+.slide { position: relative; background: #F7F2E8; }
+.kicker { position: absolute; left: 56px; top: 28px; margin: 0; font-size: 11.5px; font-weight: 700; letter-spacing: 2.4px; color: #C4633E; text-transform: uppercase; }
+h1 { position: absolute; left: 56px; top: 48px; width: 1168px; margin: 0; font-family: Georgia, 'Times New Roman', serif; font-size: 33px; line-height: 1.16; font-weight: 700; color: #2B2A26; }
+.hrule { position: absolute; left: 56px; top: 132px; width: 1168px; height: 1px; background: #C4633E; }
+.message { position: absolute; left: 56px; top: 172px; width: 900px; margin: 0; font-family: Georgia, 'Times New Roman', serif; font-size: 21px; line-height: 1.45; color: #2B2A26; }
+.source { position: absolute; left: 56px; top: 690px; width: 1100px; margin: 0; font-size: 10.5px; line-height: 1.3; color: #7A7366; }
+.pagenum { position: absolute; right: 56px; top: 690px; width: 130px; margin: 0; font-size: 10.5px; color: #7A7366; text-align: right; }
+.h2 { position: absolute; margin: 0; font-family: Georgia, 'Times New Roman', serif; font-size: 21px; line-height: 1.2; font-weight: 700; color: #2B2A26; }
+.h3 { position: absolute; margin: 0; font-family: Georgia, 'Times New Roman', serif; font-size: 17px; line-height: 1.22; font-weight: 700; color: #2B2A26; }
+.body { position: absolute; margin: 0; font-size: 16px; line-height: 1.48; color: #2B2A26; }
+.small { position: absolute; margin: 0; font-size: 14px; line-height: 1.42; color: #4E4A40; }
+.tiny { position: absolute; margin: 0; font-size: 12.5px; line-height: 1.35; color: #4E4A40; }
+.tag { position: absolute; margin: 0; font-size: 11.5px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; line-height: 1.25; color: #C4633E; }
+.note { position: absolute; margin: 0; font-family: Georgia, 'Times New Roman', serif; font-style: italic; font-size: 18px; line-height: 1.38; color: #2B2A26; }
+.quote { position: absolute; margin: 0; font-family: Georgia, 'Times New Roman', serif; font-style: italic; color: #2B2A26; }
+.num { position: absolute; margin: 0; font-family: Georgia, 'Times New Roman', serif; font-weight: 700; line-height: 1.0; color: #2B2A26; }
+.card { position: absolute; background: #FCF9F2; border: 1px solid #DED3BF; border-radius: 14px; }
+.pill { position: absolute; border-radius: 999px; background: #6B7A4F; color: #FFFFFF; padding: 5px 14px; font-size: 11.5px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; line-height: 1.3; }
+.bullets { position: absolute; margin: 0; padding: 0 0 0 18px; font-size: 15px; line-height: 1.46; color: #2B2A26; }
+.bullets li { margin: 0 0 6px 0; }
+.bullets-light { position: absolute; margin: 0; padding: 0 0 0 18px; font-size: 15.5px; line-height: 1.46; color: #F5EFE4; }
+.placeholder { position: absolute; }

@@ -1,0 +1,39 @@
+/* Modern Consulting — crisp white, deep blue and cyan.
+   Sharp sans-serif hierarchy for strategy / finance decks. */
+:root {
+  --paper: #FFFFFF;
+  --panel: #F2F5F9;
+  --navy: #0B2A5B;
+  --ink: #16233A;
+  --muted: #5A6B7F;
+  --line: #D9E1EA;
+  --blue: #0B2A5B;
+  --accent: #00A6ED;
+  --accent-deep: #0079B5;
+  --red: #D64545;
+  --green: #1F8A6D;
+  --amber: #E8A33D;
+}
+body { background: #FFFFFF; color: #16233A; font-family: Arial, Helvetica, sans-serif; }
+.slide { position: relative; background: #FFFFFF; }
+.kicker { position: absolute; left: 56px; top: 28px; margin: 0; font-size: 11px; font-weight: 700; letter-spacing: 2.2px; color: #00A6ED; text-transform: uppercase; }
+h1 { position: absolute; left: 56px; top: 48px; width: 1168px; margin: 0; font-family: Arial, Helvetica, sans-serif; font-size: 31px; line-height: 1.16; font-weight: 700; color: #0B2A5B; }
+.hrule { position: absolute; left: 56px; top: 132px; width: 1168px; height: 2px; background: #0B2A5B; }
+.message { position: absolute; left: 56px; top: 170px; width: 900px; margin: 0; font-size: 19px; line-height: 1.45; color: #16233A; }
+.source { position: absolute; left: 56px; top: 690px; width: 1100px; margin: 0; font-size: 10.5px; line-height: 1.3; color: #5A6B7F; }
+.pagenum { position: absolute; right: 56px; top: 690px; width: 130px; margin: 0; font-size: 10.5px; color: #5A6B7F; text-align: right; }
+.h2 { position: absolute; margin: 0; font-size: 20px; line-height: 1.2; font-weight: 700; color: #0B2A5B; }
+.h3 { position: absolute; margin: 0; font-size: 16px; line-height: 1.25; font-weight: 700; color: #0B2A5B; }
+.body { position: absolute; margin: 0; font-size: 16px; line-height: 1.45; color: #16233A; }
+.small { position: absolute; margin: 0; font-size: 14px; line-height: 1.4; color: #44546A; }
+.tiny { position: absolute; margin: 0; font-size: 12.5px; line-height: 1.35; color: #44546A; }
+.tag { position: absolute; margin: 0; font-size: 11.5px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25; color: #0079B5; }
+.note { position: absolute; margin: 0; font-style: italic; font-size: 17px; line-height: 1.35; color: #0B2A5B; }
+.quote { position: absolute; margin: 0; font-style: italic; color: #0B2A5B; }
+.num { position: absolute; margin: 0; font-weight: 700; line-height: 1.0; color: #0B2A5B; }
+.card { position: absolute; background: #F2F5F9; border-radius: 6px; }
+.pill { position: absolute; border-radius: 2px; background: #0B2A5B; color: #FFFFFF; padding: 5px 12px; font-size: 11.5px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; line-height: 1.3; }
+.bullets { position: absolute; margin: 0; padding: 0 0 0 18px; font-size: 15px; line-height: 1.42; color: #16233A; }
+.bullets li { margin: 0 0 6px 0; }
+.bullets-light { position: absolute; margin: 0; padding: 0 0 0 18px; font-size: 15.5px; line-height: 1.45; color: #EAF1F8; }
+.placeholder { position: absolute; }

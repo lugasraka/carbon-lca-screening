@@ -36,6 +36,8 @@ as assumptions — nothing is invented.
    change the yellow input cells; Summary check rows should stay zero
    only while inputs still match the JSON)
 8. `run/qa/QA_REVIEW.md` — independent QA verdict (PASS)
+9. `run/exports/` + `run/presentation/` — Word/PDF exports and the
+   PowerPoint deck (format-gate addendum, checked in `run/qa/EXPORT_CHECK.md`)
 
 ## Cross-check against the paper
 

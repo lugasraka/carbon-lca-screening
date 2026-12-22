@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "schema_version": "pptagent.standalone.final.v1",
+  "complete": true,
+  "delivery_ready": true,
+  "checks": {
+    "slide_html_count": true,
+    "slide_reviews_current": true,
+    "answer_exists": true,
+    "pptx_structure": true,
+    "build_current": true,
+    "design_lint": true,
+    "pdf_export_current": true,
+    "pdf_fonts_current": true,
+    "pdf_vectors_current": true,
+    "deck_review_current": true
+  },
+  "artifact": "wooden-toy-car-screening-footprint.pptx",
+  "artifact_sha256": "bccbe4d63d7db131f409d3e386a8be5199e088d6c467a5f48d743a2991e39a26",
+  "slides": 7,
+  "aspect_ratio": "16:9"
+}

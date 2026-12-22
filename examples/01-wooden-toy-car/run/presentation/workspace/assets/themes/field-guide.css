@@ -1,0 +1,45 @@
+/* Field Guide — warm editorial "economic naturalist" look.
+   Paper, ink navy, Georgia display, Arial data. Amber = expectation,
+   coral = loss, teal = gain/choice. */
+:root {
+  --paper: #FAF7F0;
+  --card: #FFFDF8;
+  --navy: #0B1F3A;
+  --ink: #1B2A41;
+  --muted: #7B7263;
+  --line: #DED4C2;
+  --amber: #F2A33A;
+  --amber-deep: #B26A10;
+  --coral: #E4572E;
+  --coral-deep: #B23A18;
+  --teal: #1B998B;
+  --teal-deep: #0E6B61;
+  --sky: #0B7FB0;
+  --tint-amber: #FBEED6;
+  --tint-teal: #E1F2EE;
+  --tint-coral: #FBE7DF;
+  --tint-sky: #E2EEF4;
+}
+body { background: #FAF7F0; color: #1B2A41; font-family: Arial, Helvetica, sans-serif; }
+.slide { position: relative; background: #FAF7F0; }
+.kicker { position: absolute; left: 56px; top: 26px; margin: 0; font-size: 11.5px; font-weight: 700; letter-spacing: 2.4px; color: #0B7FB0; text-transform: uppercase; }
+h1 { position: absolute; left: 56px; top: 46px; width: 1168px; margin: 0; font-family: Georgia, 'Times New Roman', serif; font-size: 32px; line-height: 1.16; font-weight: 700; color: #0B1F3A; }
+.hrule { position: absolute; left: 56px; top: 132px; width: 1168px; height: 1px; background: #DED4C2; }
+.message { position: absolute; left: 56px; top: 168px; width: 900px; margin: 0; font-family: Georgia, 'Times New Roman', serif; font-size: 22px; line-height: 1.4; color: #1B2A41; }
+.source { position: absolute; left: 56px; top: 690px; width: 1100px; margin: 0; font-size: 10.5px; line-height: 1.3; color: #7B7263; }
+.pagenum { position: absolute; right: 56px; top: 690px; width: 130px; margin: 0; font-size: 10.5px; color: #7B7263; text-align: right; }
+.h2 { position: absolute; margin: 0; font-family: Georgia, 'Times New Roman', serif; font-size: 21px; line-height: 1.2; font-weight: 700; color: #0B1F3A; }
+.h3 { position: absolute; margin: 0; font-family: Georgia, 'Times New Roman', serif; font-size: 17px; line-height: 1.22; font-weight: 700; color: #0B1F3A; }
+.body { position: absolute; margin: 0; font-size: 16px; line-height: 1.45; color: #1B2A41; }
+.small { position: absolute; margin: 0; font-size: 14px; line-height: 1.4; color: #4A5568; }
+.tiny { position: absolute; margin: 0; font-size: 12.5px; line-height: 1.35; color: #4A5568; }
+.tag { position: absolute; margin: 0; font-size: 11.5px; font-weight: 700; letter-spacing: 1.7px; text-transform: uppercase; line-height: 1.25; }
+.note { position: absolute; margin: 0; font-family: Georgia, 'Times New Roman', serif; font-style: italic; font-size: 18px; line-height: 1.35; color: #0B1F3A; }
+.quote { position: absolute; margin: 0; font-family: Georgia, 'Times New Roman', serif; font-style: italic; color: #0B1F3A; }
+.num { position: absolute; margin: 0; font-family: Georgia, 'Times New Roman', serif; font-weight: 700; line-height: 1.0; color: #0B1F3A; }
+.card { position: absolute; background: #FFFDF8; border: 1px solid #DED4C2; border-radius: 12px; }
+.pill { position: absolute; border-radius: 4px; background: #0B1F3A; color: #FFFFFF; padding: 5px 12px; font-size: 11.5px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.3; }
+.bullets { position: absolute; margin: 0; padding: 0 0 0 18px; font-size: 15px; line-height: 1.42; color: #1B2A41; }
+.bullets li { margin: 0 0 6px 0; }
+.bullets-light { position: absolute; margin: 0; padding: 0 0 0 18px; font-size: 15.5px; line-height: 1.45; color: #F1ECDF; }
+.placeholder { position: absolute; }

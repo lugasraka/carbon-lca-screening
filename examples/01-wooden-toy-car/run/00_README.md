@@ -29,6 +29,9 @@ documented — see `01_LCA_REPORT.md`).
 | `figures/` | Report figures and editable system-boundary diagram (.drawio) |
 | `scripts/` | Rebuild scripts |
 | `qa/QA_REVIEW.md` | Independent QA verdict |
+| `exports/docx/`, `exports/pdf/` | Word and PDF versions of the five deliverables (format-gate addendum — see below) |
+| `presentation/` | Presentation deck (PPTX + PDF) with trimmed PPTAgent workspace evidence |
+| `qa/EXPORT_CHECK.md` | Export verification for the addendum formats |
 
 ## Rebuild
 
@@ -39,5 +42,13 @@ python scripts/make_figures.py
 ```
 
 Requires `openpyxl` and `matplotlib` (see `scripts/requirements.txt`).
+
+> **Format-gate addendum (2026-12-22):** after the original Markdown QA
+> PASS, the optional formats were also produced for this public example —
+> Word/PDF exports (`exports/`, checked in `qa/EXPORT_CHECK.md`) and a
+> PowerPoint deck (`presentation/`, PPTAgent `finalize: complete: true`).
+> The Markdown deliverables and Excel model are unchanged from the QA'd
+> run; exports regenerate with `python scripts/export_documents.py
+> --formats docx,pdf` (PDF needs Chrome/Chromium).
 Verify a run with the kit verifier: `python3 tools/verify_run.py <run_dir>`
 (from a kit checkout with the verifier available).

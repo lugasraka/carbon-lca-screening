@@ -1,0 +1,754 @@
+{
+  "schema_version": "pptagent.standalone.state.v1",
+  "renders": {
+    "slides": {
+      "slides/slide01.html": {
+        "inputs": {
+          "task": {
+            "slides": 7,
+            "aspect_ratio": "16:9",
+            "language": "en",
+            "charts": "hybrid",
+            "title": "Wooden toy car screening footprint",
+            "theme": "modern-consulting"
+          },
+          "files": {
+            "assets/ASSET-CREDITS.md": "3f26d4dc1a572f6ef3d9bd7a8cddad2245f348f999ec2d6b16099c5fc43a6d69",
+            "assets/themes/bold-tech.css": "93ce7b1ec7e992797e46a126cf17a780a3d1ca7f2f52b0bf2b5db9ab0dad1721",
+            "assets/themes/field-guide.css": "33dd5e154850f0dc70e7004386809bf73aa494d77a30c8c21a00dce1239891e2",
+            "assets/themes/modern-consulting.css": "d1a9b30a3cc9a04d8314f2535d3494525a3d0f3e8be36cd48a1bf20c1d3c494b",
+            "assets/themes/theme.json": "5f7131d2ab577f58c7b7a16a5700235c3b6120d092ca20be42cd8d50ca7ab5a5",
+            "assets/themes/warm-minimal.css": "8b70a8226901fa4533eddcc85e4ccdedb53797ff41d6f316507019e99a8cd03b",
+            "slides/slide01.html": "e190252634a0841039b9b1054dbd85bdbe1f97ec58d7ac054fc4d1da1a72c63e"
+          }
+        },
+        "images": {
+          "qa/slides/slide01.jpg": "830487626a5983ae52c299a0d0715f71a5eeed1930898bb9b42d1f3b0628d699"
+        }
+      },
+      "slides/slide02.html": {
+        "inputs": {
+          "task": {
+            "slides": 7,
+            "aspect_ratio": "16:9",
+            "language": "en",
+            "charts": "hybrid",
+            "title": "Wooden toy car screening footprint",
+            "theme": "modern-consulting"
+          },
+          "files": {
+            "assets/ASSET-CREDITS.md": "3f26d4dc1a572f6ef3d9bd7a8cddad2245f348f999ec2d6b16099c5fc43a6d69",
+            "assets/themes/bold-tech.css": "93ce7b1ec7e992797e46a126cf17a780a3d1ca7f2f52b0bf2b5db9ab0dad1721",
+            "assets/themes/field-guide.css": "33dd5e154850f0dc70e7004386809bf73aa494d77a30c8c21a00dce1239891e2",
+            "assets/themes/modern-consulting.css": "d1a9b30a3cc9a04d8314f2535d3494525a3d0f3e8be36cd48a1bf20c1d3c494b",
+            "assets/themes/theme.json": "5f7131d2ab577f58c7b7a16a5700235c3b6120d092ca20be42cd8d50ca7ab5a5",
+            "assets/themes/warm-minimal.css": "8b70a8226901fa4533eddcc85e4ccdedb53797ff41d6f316507019e99a8cd03b",
+            "slides/slide02.html": "5c0b0722b6588abddcba4cbf5076ce4073cc97be6153ff2dbfa489c9dc73cccd"
+          }
+        },
+        "images": {
+          "qa/slides/slide02.jpg": "437b67f30b56f35ec2c061e6516643d7912d966e827b95f778e0f4d226ef549f"
+        }
+      },
+      "slides/slide03.html": {
+        "inputs": {
+          "task": {
+            "slides": 7,
+            "aspect_ratio": "16:9",
+            "language": "en",
+            "charts": "hybrid",
+            "title": "Wooden toy car screening footprint",
+            "theme": "modern-consulting"
+          },
+          "files": {
+            "assets/ASSET-CREDITS.md": "3f26d4dc1a572f6ef3d9bd7a8cddad2245f348f999ec2d6b16099c5fc43a6d69",
+            "assets/themes/bold-tech.css": "93ce7b1ec7e992797e46a126cf17a780a3d1ca7f2f52b0bf2b5db9ab0dad1721",
+            "assets/themes/field-guide.css": "33dd5e154850f0dc70e7004386809bf73aa494d77a30c8c21a00dce1239891e2",
+            "assets/themes/modern-consulting.css": "d1a9b30a3cc9a04d8314f2535d3494525a3d0f3e8be36cd48a1bf20c1d3c494b",
+            "assets/themes/theme.json": "5f7131d2ab577f58c7b7a16a5700235c3b6120d092ca20be42cd8d50ca7ab5a5",
+            "assets/themes/warm-minimal.css": "8b70a8226901fa4533eddcc85e4ccdedb53797ff41d6f316507019e99a8cd03b",
+            "slides/slide03.html": "3c9a431d3ab991874f437c4b5922f7225f4a1a2b6094621516cfe0ef293948d3"
+          }
+        },
+        "images": {
+          "qa/slides/slide03.jpg": "3711effdd9d39aa347fe78b669724081424a10c3c4ea387ed15e8f287fc8ec94"
+        }
+      },
+      "slides/slide04.html": {
+        "inputs": {
+          "task": {
+            "slides": 7,
+            "aspect_ratio": "16:9",
+            "language": "en",
+            "charts": "hybrid",
+            "title": "Wooden toy car screening footprint",
+            "theme": "modern-consulting"
+          },
+          "files": {
+            "assets/ASSET-CREDITS.md": "3f26d4dc1a572f6ef3d9bd7a8cddad2245f348f999ec2d6b16099c5fc43a6d69",
+            "assets/themes/bold-tech.css": "93ce7b1ec7e992797e46a126cf17a780a3d1ca7f2f52b0bf2b5db9ab0dad1721",
+            "assets/themes/field-guide.css": "33dd5e154850f0dc70e7004386809bf73aa494d77a30c8c21a00dce1239891e2",
+            "assets/themes/modern-consulting.css": "d1a9b30a3cc9a04d8314f2535d3494525a3d0f3e8be36cd48a1bf20c1d3c494b",
+            "assets/themes/theme.json": "5f7131d2ab577f58c7b7a16a5700235c3b6120d092ca20be42cd8d50ca7ab5a5",
+            "assets/themes/warm-minimal.css": "8b70a8226901fa4533eddcc85e4ccdedb53797ff41d6f316507019e99a8cd03b",
+            "slides/slide04.html": "7172fb012f1057a2a7c7a80ff7a8f101ace6c4ab4fac486841e55f9d93569f5a"
+          }
+        },
+        "images": {
+          "qa/slides/slide04.jpg": "9fe783604956dd87853e7689c11a04dc9ba55add845ddcecd21e8f5077e13df9"
+        }
+      },
+      "slides/slide05.html": {
+        "inputs": {
+          "task": {
+            "slides": 7,
+            "aspect_ratio": "16:9",
+            "language": "en",
+            "charts": "hybrid",
+            "title": "Wooden toy car screening footprint",
+            "theme": "modern-consulting"
+          },
+          "files": {
+            "assets/ASSET-CREDITS.md": "3f26d4dc1a572f6ef3d9bd7a8cddad2245f348f999ec2d6b16099c5fc43a6d69",
+            "assets/themes/bold-tech.css": "93ce7b1ec7e992797e46a126cf17a780a3d1ca7f2f52b0bf2b5db9ab0dad1721",
+            "assets/themes/field-guide.css": "33dd5e154850f0dc70e7004386809bf73aa494d77a30c8c21a00dce1239891e2",
+            "assets/themes/modern-consulting.css": "d1a9b30a3cc9a04d8314f2535d3494525a3d0f3e8be36cd48a1bf20c1d3c494b",
+            "assets/themes/theme.json": "5f7131d2ab577f58c7b7a16a5700235c3b6120d092ca20be42cd8d50ca7ab5a5",
+            "assets/themes/warm-minimal.css": "8b70a8226901fa4533eddcc85e4ccdedb53797ff41d6f316507019e99a8cd03b",
+            "slides/slide05.html": "3a818c118800f7a63f275095041933c862e077384b6e389b1a9ff3c721cee80e"
+          }
+        },
+        "images": {
+          "qa/slides/slide05.jpg": "d78d7792e425f8ae781399ed603644b137b9b5fa7407f9b9684bccddbc7cb65a"
+        }
+      },
+      "slides/slide06.html": {
+        "inputs": {
+          "task": {
+            "slides": 7,
+            "aspect_ratio": "16:9",
+            "language": "en",
+            "charts": "hybrid",
+            "title": "Wooden toy car screening footprint",
+            "theme": "modern-consulting"
+          },
+          "files": {
+            "assets/ASSET-CREDITS.md": "3f26d4dc1a572f6ef3d9bd7a8cddad2245f348f999ec2d6b16099c5fc43a6d69",
+            "assets/themes/bold-tech.css": "93ce7b1ec7e992797e46a126cf17a780a3d1ca7f2f52b0bf2b5db9ab0dad1721",
+            "assets/themes/field-guide.css": "33dd5e154850f0dc70e7004386809bf73aa494d77a30c8c21a00dce1239891e2",
+            "assets/themes/modern-consulting.css": "d1a9b30a3cc9a04d8314f2535d3494525a3d0f3e8be36cd48a1bf20c1d3c494b",
+            "assets/themes/theme.json": "5f7131d2ab577f58c7b7a16a5700235c3b6120d092ca20be42cd8d50ca7ab5a5",
+            "assets/themes/warm-minimal.css": "8b70a8226901fa4533eddcc85e4ccdedb53797ff41d6f316507019e99a8cd03b",
+            "slides/slide06.html": "6517c6ec00726f20d0659870c0b2e6d9c3fb084d5309a2098d196051026412f6"
+          }
+        },
+        "images": {
+          "qa/slides/slide06.jpg": "69bf2c441f12cce2f50d91312f85c68168a55e4811c922c0885bf85ecc20c835"
+        }
+      },
+      "slides/slide07.html": {
+        "inputs": {
+          "task": {
+            "slides": 7,
+            "aspect_ratio": "16:9",
+            "language": "en",
+            "charts": "hybrid",
+            "title": "Wooden toy car screening footprint",
+            "theme": "modern-consulting"
+          },
+          "files": {
+            "assets/ASSET-CREDITS.md": "3f26d4dc1a572f6ef3d9bd7a8cddad2245f348f999ec2d6b16099c5fc43a6d69",
+            "assets/themes/bold-tech.css": "93ce7b1ec7e992797e46a126cf17a780a3d1ca7f2f52b0bf2b5db9ab0dad1721",
+            "assets/themes/field-guide.css": "33dd5e154850f0dc70e7004386809bf73aa494d77a30c8c21a00dce1239891e2",
+            "assets/themes/modern-consulting.css": "d1a9b30a3cc9a04d8314f2535d3494525a3d0f3e8be36cd48a1bf20c1d3c494b",
+            "assets/themes/theme.json": "5f7131d2ab577f58c7b7a16a5700235c3b6120d092ca20be42cd8d50ca7ab5a5",
+            "assets/themes/warm-minimal.css": "8b70a8226901fa4533eddcc85e4ccdedb53797ff41d6f316507019e99a8cd03b",
+            "slides/slide07.html": "87ea03198bc0ce5d305f6076343f2dc005f3ae3eb5b850c5bae708ba530e3ca2"
+          }
+        },
+        "images": {
+          "qa/slides/slide07.jpg": "f5cb2501fde046f0257cb4f5dc9e1b581156acce8930b1c58a56020361918924"
+        }
+      }
+    },
+    "deck": {
+      "inputs": {
+        "artifact_sha256": "bccbe4d63d7db131f409d3e386a8be5199e088d6c467a5f48d743a2991e39a26"
+      },
+      "images": {
+        "qa/deck/contact-01.jpg": "f557a8118a481db4e9e1f1efec1063e84ec166fe84e49bc8d1ac194aa0e16397",
+        "qa/deck/contact-02.jpg": "72bafa5b94b65a9999a1856571ace78038ea928a3753c6b6a402be090a9a59fe"
+      }
+    }
+  },
+  "reviews": {
+    "slides": {
+      "slides/slide01.html": {
+        "verdict": "pass",
+        "summary": "All 7 slides inspected visually. Fixed cover wordmark/subtitle overlap and stat-wall range-number wrap; re-rendered clean. No clipping or overlap; numbers match example run deliverables.",
+        "issues": [],
+        "ok": true,
+        "review_mode": "host",
+        "render": {
+          "inputs": {
+            "task": {
+              "slides": 7,
+              "aspect_ratio": "16:9",
+              "language": "en",
+              "charts": "hybrid",
+              "title": "Wooden toy car screening footprint",
+              "theme": "modern-consulting"
+            },
+            "files": {
+              "assets/ASSET-CREDITS.md": "3f26d4dc1a572f6ef3d9bd7a8cddad2245f348f999ec2d6b16099c5fc43a6d69",
+              "assets/themes/bold-tech.css": "93ce7b1ec7e992797e46a126cf17a780a3d1ca7f2f52b0bf2b5db9ab0dad1721",
+              "assets/themes/field-guide.css": "33dd5e154850f0dc70e7004386809bf73aa494d77a30c8c21a00dce1239891e2",
+              "assets/themes/modern-consulting.css": "d1a9b30a3cc9a04d8314f2535d3494525a3d0f3e8be36cd48a1bf20c1d3c494b",
+              "assets/themes/theme.json": "5f7131d2ab577f58c7b7a16a5700235c3b6120d092ca20be42cd8d50ca7ab5a5",
+              "assets/themes/warm-minimal.css": "8b70a8226901fa4533eddcc85e4ccdedb53797ff41d6f316507019e99a8cd03b",
+              "slides/slide01.html": "e190252634a0841039b9b1054dbd85bdbe1f97ec58d7ac054fc4d1da1a72c63e"
+            }
+          },
+          "images": {
+            "qa/slides/slide01.jpg": "830487626a5983ae52c299a0d0715f71a5eeed1930898bb9b42d1f3b0628d699"
+          }
+        }
+      },
+      "slides/slide02.html": {
+        "verdict": "pass",
+        "summary": "All 7 slides inspected visually. Fixed cover wordmark/subtitle overlap and stat-wall range-number wrap; re-rendered clean. No clipping or overlap; numbers match example run deliverables.",
+        "issues": [],
+        "ok": true,
+        "review_mode": "host",
+        "render": {
+          "inputs": {
+            "task": {
+              "slides": 7,
+              "aspect_ratio": "16:9",
+              "language": "en",
+              "charts": "hybrid",
+              "title": "Wooden toy car screening footprint",
+              "theme": "modern-consulting"
+            },
+            "files": {
+              "assets/ASSET-CREDITS.md": "3f26d4dc1a572f6ef3d9bd7a8cddad2245f348f999ec2d6b16099c5fc43a6d69",
+              "assets/themes/bold-tech.css": "93ce7b1ec7e992797e46a126cf17a780a3d1ca7f2f52b0bf2b5db9ab0dad1721",
+              "assets/themes/field-guide.css": "33dd5e154850f0dc70e7004386809bf73aa494d77a30c8c21a00dce1239891e2",
+              "assets/themes/modern-consulting.css": "d1a9b30a3cc9a04d8314f2535d3494525a3d0f3e8be36cd48a1bf20c1d3c494b",
+              "assets/themes/theme.json": "5f7131d2ab577f58c7b7a16a5700235c3b6120d092ca20be42cd8d50ca7ab5a5",
+              "assets/themes/warm-minimal.css": "8b70a8226901fa4533eddcc85e4ccdedb53797ff41d6f316507019e99a8cd03b",
+              "slides/slide02.html": "5c0b0722b6588abddcba4cbf5076ce4073cc97be6153ff2dbfa489c9dc73cccd"
+            }
+          },
+          "images": {
+            "qa/slides/slide02.jpg": "437b67f30b56f35ec2c061e6516643d7912d966e827b95f778e0f4d226ef549f"
+          }
+        }
+      },
+      "slides/slide03.html": {
+        "verdict": "pass",
+        "summary": "All 7 slides inspected visually. Fixed cover wordmark/subtitle overlap and stat-wall range-number wrap; re-rendered clean. No clipping or overlap; numbers match example run deliverables.",
+        "issues": [],
+        "ok": true,
+        "review_mode": "host",
+        "render": {
+          "inputs": {
+            "task": {
+              "slides": 7,
+              "aspect_ratio": "16:9",
+              "language": "en",
+              "charts": "hybrid",
+              "title": "Wooden toy car screening footprint",
+              "theme": "modern-consulting"
+            },
+            "files": {
+              "assets/ASSET-CREDITS.md": "3f26d4dc1a572f6ef3d9bd7a8cddad2245f348f999ec2d6b16099c5fc43a6d69",
+              "assets/themes/bold-tech.css": "93ce7b1ec7e992797e46a126cf17a780a3d1ca7f2f52b0bf2b5db9ab0dad1721",
+              "assets/themes/field-guide.css": "33dd5e154850f0dc70e7004386809bf73aa494d77a30c8c21a00dce1239891e2",
+              "assets/themes/modern-consulting.css": "d1a9b30a3cc9a04d8314f2535d3494525a3d0f3e8be36cd48a1bf20c1d3c494b",
+              "assets/themes/theme.json": "5f7131d2ab577f58c7b7a16a5700235c3b6120d092ca20be42cd8d50ca7ab5a5",
+              "assets/themes/warm-minimal.css": "8b70a8226901fa4533eddcc85e4ccdedb53797ff41d6f316507019e99a8cd03b",
+              "slides/slide03.html": "3c9a431d3ab991874f437c4b5922f7225f4a1a2b6094621516cfe0ef293948d3"
+            }
+          },
+          "images": {
+            "qa/slides/slide03.jpg": "3711effdd9d39aa347fe78b669724081424a10c3c4ea387ed15e8f287fc8ec94"
+          }
+        }
+      },
+      "slides/slide04.html": {
+        "verdict": "pass",
+        "summary": "All 7 slides inspected visually. Fixed cover wordmark/subtitle overlap and stat-wall range-number wrap; re-rendered clean. No clipping or overlap; numbers match example run deliverables.",
+        "issues": [],
+        "ok": true,
+        "review_mode": "host",
+        "render": {
+          "inputs": {
+            "task": {
+              "slides": 7,
+              "aspect_ratio": "16:9",
+              "language": "en",
+              "charts": "hybrid",
+              "title": "Wooden toy car screening footprint",
+              "theme": "modern-consulting"
+            },
+            "files": {
+              "assets/ASSET-CREDITS.md": "3f26d4dc1a572f6ef3d9bd7a8cddad2245f348f999ec2d6b16099c5fc43a6d69",
+              "assets/themes/bold-tech.css": "93ce7b1ec7e992797e46a126cf17a780a3d1ca7f2f52b0bf2b5db9ab0dad1721",
+              "assets/themes/field-guide.css": "33dd5e154850f0dc70e7004386809bf73aa494d77a30c8c21a00dce1239891e2",
+              "assets/themes/modern-consulting.css": "d1a9b30a3cc9a04d8314f2535d3494525a3d0f3e8be36cd48a1bf20c1d3c494b",
+              "assets/themes/theme.json": "5f7131d2ab577f58c7b7a16a5700235c3b6120d092ca20be42cd8d50ca7ab5a5",
+              "assets/themes/warm-minimal.css": "8b70a8226901fa4533eddcc85e4ccdedb53797ff41d6f316507019e99a8cd03b",
+              "slides/slide04.html": "7172fb012f1057a2a7c7a80ff7a8f101ace6c4ab4fac486841e55f9d93569f5a"
+            }
+          },
+          "images": {
+            "qa/slides/slide04.jpg": "9fe783604956dd87853e7689c11a04dc9ba55add845ddcecd21e8f5077e13df9"
+          }
+        }
+      },
+      "slides/slide05.html": {
+        "verdict": "pass",
+        "summary": "All 7 slides inspected visually. Fixed cover wordmark/subtitle overlap and stat-wall range-number wrap; re-rendered clean. No clipping or overlap; numbers match example run deliverables.",
+        "issues": [],
+        "ok": true,
+        "review_mode": "host",
+        "render": {
+          "inputs": {
+            "task": {
+              "slides": 7,
+              "aspect_ratio": "16:9",
+              "language": "en",
+              "charts": "hybrid",
+              "title": "Wooden toy car screening footprint",
+              "theme": "modern-consulting"
+            },
+            "files": {
+              "assets/ASSET-CREDITS.md": "3f26d4dc1a572f6ef3d9bd7a8cddad2245f348f999ec2d6b16099c5fc43a6d69",
+              "assets/themes/bold-tech.css": "93ce7b1ec7e992797e46a126cf17a780a3d1ca7f2f52b0bf2b5db9ab0dad1721",
+              "assets/themes/field-guide.css": "33dd5e154850f0dc70e7004386809bf73aa494d77a30c8c21a00dce1239891e2",
+              "assets/themes/modern-consulting.css": "d1a9b30a3cc9a04d8314f2535d3494525a3d0f3e8be36cd48a1bf20c1d3c494b",
+              "assets/themes/theme.json": "5f7131d2ab577f58c7b7a16a5700235c3b6120d092ca20be42cd8d50ca7ab5a5",
+              "assets/themes/warm-minimal.css": "8b70a8226901fa4533eddcc85e4ccdedb53797ff41d6f316507019e99a8cd03b",
+              "slides/slide05.html": "3a818c118800f7a63f275095041933c862e077384b6e389b1a9ff3c721cee80e"
+            }
+          },
+          "images": {
+            "qa/slides/slide05.jpg": "d78d7792e425f8ae781399ed603644b137b9b5fa7407f9b9684bccddbc7cb65a"
+          }
+        }
+      },
+      "slides/slide06.html": {
+        "verdict": "pass",
+        "summary": "All 7 slides inspected visually. Fixed cover wordmark/subtitle overlap and stat-wall range-number wrap; re-rendered clean. No clipping or overlap; numbers match example run deliverables.",
+        "issues": [],
+        "ok": true,
+        "review_mode": "host",
+        "render": {
+          "inputs": {
+            "task": {
+              "slides": 7,
+              "aspect_ratio": "16:9",
+              "language": "en",
+              "charts": "hybrid",
+              "title": "Wooden toy car screening footprint",
+              "theme": "modern-consulting"
+            },
+            "files": {
+              "assets/ASSET-CREDITS.md": "3f26d4dc1a572f6ef3d9bd7a8cddad2245f348f999ec2d6b16099c5fc43a6d69",
+              "assets/themes/bold-tech.css": "93ce7b1ec7e992797e46a126cf17a780a3d1ca7f2f52b0bf2b5db9ab0dad1721",
+              "assets/themes/field-guide.css": "33dd5e154850f0dc70e7004386809bf73aa494d77a30c8c21a00dce1239891e2",
+              "assets/themes/modern-consulting.css": "d1a9b30a3cc9a04d8314f2535d3494525a3d0f3e8be36cd48a1bf20c1d3c494b",
+              "assets/themes/theme.json": "5f7131d2ab577f58c7b7a16a5700235c3b6120d092ca20be42cd8d50ca7ab5a5",
+              "assets/themes/warm-minimal.css": "8b70a8226901fa4533eddcc85e4ccdedb53797ff41d6f316507019e99a8cd03b",
+              "slides/slide06.html": "6517c6ec00726f20d0659870c0b2e6d9c3fb084d5309a2098d196051026412f6"
+            }
+          },
+          "images": {
+            "qa/slides/slide06.jpg": "69bf2c441f12cce2f50d91312f85c68168a55e4811c922c0885bf85ecc20c835"
+          }
+        }
+      },
+      "slides/slide07.html": {
+        "verdict": "pass",
+        "summary": "All 7 slides inspected visually. Fixed cover wordmark/subtitle overlap and stat-wall range-number wrap; re-rendered clean. No clipping or overlap; numbers match example run deliverables.",
+        "issues": [],
+        "ok": true,
+        "review_mode": "host",
+        "render": {
+          "inputs": {
+            "task": {
+              "slides": 7,
+              "aspect_ratio": "16:9",
+              "language": "en",
+              "charts": "hybrid",
+              "title": "Wooden toy car screening footprint",
+              "theme": "modern-consulting"
+            },
+            "files": {
+              "assets/ASSET-CREDITS.md": "3f26d4dc1a572f6ef3d9bd7a8cddad2245f348f999ec2d6b16099c5fc43a6d69",
+              "assets/themes/bold-tech.css": "93ce7b1ec7e992797e46a126cf17a780a3d1ca7f2f52b0bf2b5db9ab0dad1721",
+              "assets/themes/field-guide.css": "33dd5e154850f0dc70e7004386809bf73aa494d77a30c8c21a00dce1239891e2",
+              "assets/themes/modern-consulting.css": "d1a9b30a3cc9a04d8314f2535d3494525a3d0f3e8be36cd48a1bf20c1d3c494b",
+              "assets/themes/theme.json": "5f7131d2ab577f58c7b7a16a5700235c3b6120d092ca20be42cd8d50ca7ab5a5",
+              "assets/themes/warm-minimal.css": "8b70a8226901fa4533eddcc85e4ccdedb53797ff41d6f316507019e99a8cd03b",
+              "slides/slide07.html": "87ea03198bc0ce5d305f6076343f2dc005f3ae3eb5b850c5bae708ba530e3ca2"
+            }
+          },
+          "images": {
+            "qa/slides/slide07.jpg": "f5cb2501fde046f0257cb4f5dc9e1b581156acce8930b1c58a56020361918924"
+          }
+        }
+      }
+    },
+    "deck": {
+      "verdict": "pass",
+      "summary": "Story/evidence/design passes: 7 slides inspected via PowerPoint ppt-check renders; numbers reconcile to example run (3.0216 total, stage table, scenarios); native table on slide 4, no charts/photos (spec-driven text deck); fonts match (PowerPoint engine); design lint ok with 3 contrast warnings on accent-coloured hero text (2.5-2.7:1 vs 3.0 target, theme accent, disclosed). Cover/stat fixes applied before build.",
+      "issues": [],
+      "ok": true,
+      "review_mode": "host",
+      "render": {
+        "inputs": {
+          "artifact_sha256": "bccbe4d63d7db131f409d3e386a8be5199e088d6c467a5f48d743a2991e39a26"
+        },
+        "images": {
+          "qa/deck/contact-01.jpg": "f557a8118a481db4e9e1f1efec1063e84ec166fe84e49bc8d1ac194aa0e16397",
+          "qa/deck/contact-02.jpg": "72bafa5b94b65a9999a1856571ace78038ea928a3753c6b6a402be090a9a59fe"
+        }
+      }
+    }
+  },
+  "build": {
+    "ok": true,
+    "artifact": "wooden-toy-car-screening-footprint.pptx",
+    "artifact_sha256": "bccbe4d63d7db131f409d3e386a8be5199e088d6c467a5f48d743a2991e39a26",
+    "inputs": {
+      "task": {
+        "slides": 7,
+        "aspect_ratio": "16:9",
+        "language": "en",
+        "charts": "hybrid",
+        "title": "Wooden toy car screening footprint",
+        "theme": "modern-consulting"
+      },
+      "files": {
+        "assets/ASSET-CREDITS.md": "3f26d4dc1a572f6ef3d9bd7a8cddad2245f348f999ec2d6b16099c5fc43a6d69",
+        "assets/themes/bold-tech.css": "93ce7b1ec7e992797e46a126cf17a780a3d1ca7f2f52b0bf2b5db9ab0dad1721",
+        "assets/themes/field-guide.css": "33dd5e154850f0dc70e7004386809bf73aa494d77a30c8c21a00dce1239891e2",
+        "assets/themes/modern-consulting.css": "d1a9b30a3cc9a04d8314f2535d3494525a3d0f3e8be36cd48a1bf20c1d3c494b",
+        "assets/themes/theme.json": "5f7131d2ab577f58c7b7a16a5700235c3b6120d092ca20be42cd8d50ca7ab5a5",
+        "assets/themes/warm-minimal.css": "8b70a8226901fa4533eddcc85e4ccdedb53797ff41d6f316507019e99a8cd03b",
+        "slides/slide01.html": "e190252634a0841039b9b1054dbd85bdbe1f97ec58d7ac054fc4d1da1a72c63e",
+        "slides/slide02.html": "5c0b0722b6588abddcba4cbf5076ce4073cc97be6153ff2dbfa489c9dc73cccd",
+        "slides/slide03.html": "3c9a431d3ab991874f437c4b5922f7225f4a1a2b6094621516cfe0ef293948d3",
+        "slides/slide04.html": "7172fb012f1057a2a7c7a80ff7a8f101ace6c4ab4fac486841e55f9d93569f5a",
+        "slides/slide05.html": "3a818c118800f7a63f275095041933c862e077384b6e389b1a9ff3c721cee80e",
+        "slides/slide06.html": "6517c6ec00726f20d0659870c0b2e6d9c3fb084d5309a2098d196051026412f6",
+        "slides/slide07.html": "87ea03198bc0ce5d305f6076343f2dc005f3ae3eb5b850c5bae708ba530e3ca2"
+      }
+    },
+    "slides": 7,
+    "aspect_ratio": "16:9",
+    "quality_warnings": [
+      "design lint [warn]: slide 2: text '3.0216' is 2.5:1 against its background (target 3.0:1).",
+      "design lint [warn]: slide 3: text '1' is 2.7:1 against its background (target 3.0:1).",
+      "design lint [warn]: slide 3: text 'KEY POINT' is 2.5:1 against its background (target 3.0:1)."
+    ],
+    "charts": [],
+    "diagrams": [],
+    "lint": {
+      "ok": true,
+      "slides": [
+        {
+          "slide": 1,
+          "archetype": "cover",
+          "anchor": "illustration",
+          "title_pt": 84.0,
+          "chars": 227,
+          "small_text_share": 0.286,
+          "charts": 0,
+          "tables": 0,
+          "pictures": 0,
+          "exempt": true
+        },
+        {
+          "slide": 2,
+          "archetype": "stat-wall",
+          "anchor": "hero-number",
+          "title_pt": 23.2,
+          "chars": 427,
+          "small_text_share": 0.152,
+          "charts": 0,
+          "tables": 0,
+          "pictures": 0,
+          "exempt": false
+        },
+        {
+          "slide": 3,
+          "archetype": "chain",
+          "anchor": "diagram",
+          "title_pt": 23.2,
+          "chars": 375,
+          "small_text_share": 0.173,
+          "charts": 0,
+          "tables": 0,
+          "pictures": 0,
+          "exempt": false
+        },
+        {
+          "slide": 4,
+          "archetype": "table",
+          "anchor": "table",
+          "title_pt": 23.2,
+          "chars": 278,
+          "small_text_share": 0.234,
+          "charts": 0,
+          "tables": 1,
+          "pictures": 0,
+          "exempt": false
+        },
+        {
+          "slide": 5,
+          "archetype": "bullets",
+          "anchor": "typography",
+          "title_pt": 23.2,
+          "chars": 353,
+          "small_text_share": 0.184,
+          "charts": 0,
+          "tables": 0,
+          "pictures": 0,
+          "exempt": false
+        },
+        {
+          "slide": 6,
+          "archetype": "bullets",
+          "anchor": "typography",
+          "title_pt": 23.2,
+          "chars": 405,
+          "small_text_share": 0.16,
+          "charts": 0,
+          "tables": 0,
+          "pictures": 0,
+          "exempt": false
+        },
+        {
+          "slide": 7,
+          "archetype": "references",
+          "anchor": "typography",
+          "title_pt": 23.2,
+          "chars": 299,
+          "small_text_share": 0.217,
+          "charts": 0,
+          "tables": 0,
+          "pictures": 0,
+          "exempt": true
+        }
+      ],
+      "findings": [
+        {
+          "severity": "warn",
+          "code": "low_contrast",
+          "message": "slide 2: text '3.0216' is 2.5:1 against its background (target 3.0:1).",
+          "slide": 2
+        },
+        {
+          "severity": "warn",
+          "code": "low_contrast",
+          "message": "slide 3: text '1' is 2.7:1 against its background (target 3.0:1).",
+          "slide": 3
+        },
+        {
+          "severity": "warn",
+          "code": "low_contrast",
+          "message": "slide 3: text 'KEY POINT' is 2.5:1 against its background (target 3.0:1).",
+          "slide": 3
+        }
+      ],
+      "failures": [],
+      "warnings": [
+        {
+          "severity": "warn",
+          "code": "low_contrast",
+          "message": "slide 2: text '3.0216' is 2.5:1 against its background (target 3.0:1).",
+          "slide": 2
+        },
+        {
+          "severity": "warn",
+          "code": "low_contrast",
+          "message": "slide 3: text '1' is 2.7:1 against its background (target 3.0:1).",
+          "slide": 3
+        },
+        {
+          "severity": "warn",
+          "code": "low_contrast",
+          "message": "slide 3: text 'KEY POINT' is 2.5:1 against its background (target 3.0:1).",
+          "slide": 3
+        }
+      ],
+      "metrics": {
+        "slide_count": 7,
+        "min_title_pt": 23.2,
+        "max_small_text_share": 0.234,
+        "max_chars": 427,
+        "charts": 0,
+        "tables": 1,
+        "pictures": 0,
+        "archetypes_used": [
+          "bullets",
+          "chain",
+          "cover",
+          "references",
+          "stat-wall",
+          "table"
+        ]
+      },
+      "thresholds": {
+        "title_min_pt": 20.0,
+        "small_text_warn_share": 0.4,
+        "small_text_max_share": 0.55,
+        "max_chars_per_slide": 1500.0,
+        "max_chars_fail": 2200.0,
+        "max_same_archetype_run": 2.0,
+        "min_contrast_ratio": 3.0
+      },
+      "manifest": {
+        "present": true,
+        "path": "design.json",
+        "slides": [
+          {
+            "slide": 1,
+            "archetype": "cover",
+            "anchor": "illustration"
+          },
+          {
+            "slide": 2,
+            "archetype": "stat-wall",
+            "anchor": "hero-number"
+          },
+          {
+            "slide": 3,
+            "archetype": "chain",
+            "anchor": "diagram"
+          },
+          {
+            "slide": 4,
+            "archetype": "table",
+            "anchor": "table"
+          },
+          {
+            "slide": 5,
+            "archetype": "bullets",
+            "anchor": "typography"
+          },
+          {
+            "slide": 6,
+            "archetype": "bullets",
+            "anchor": "typography"
+          },
+          {
+            "slide": 7,
+            "archetype": "references",
+            "anchor": "typography"
+          }
+        ],
+        "archetype_by_slide": {
+          "1": {
+            "archetype": "cover",
+            "anchor": "illustration"
+          },
+          "2": {
+            "archetype": "stat-wall",
+            "anchor": "hero-number"
+          },
+          "3": {
+            "archetype": "chain",
+            "anchor": "diagram"
+          },
+          "4": {
+            "archetype": "table",
+            "anchor": "table"
+          },
+          "5": {
+            "archetype": "bullets",
+            "anchor": "typography"
+          },
+          "6": {
+            "archetype": "bullets",
+            "anchor": "typography"
+          },
+          "7": {
+            "archetype": "references",
+            "anchor": "typography"
+          }
+        },
+        "theme": "modern-consulting"
+      }
+    }
+  },
+  "exports": {
+    "pdf": {
+      "artifact_sha256": "bccbe4d63d7db131f409d3e386a8be5199e088d6c467a5f48d743a2991e39a26",
+      "pdf_sha256": "f898108f5317bb0cf8c818e17079694b210f83462417a8d66db368d089587aaa",
+      "path": "wooden-toy-car-screening-footprint.pdf",
+      "pages": 7,
+      "engine": "powerpoint",
+      "font_check": {
+        "ok": true,
+        "expected": [
+          "Arial"
+        ],
+        "actual": [
+          "Arial"
+        ],
+        "missing": [],
+        "substitutions": {},
+        "summary": "font families match",
+        "engine": "powerpoint",
+        "override": false
+      },
+      "vector_check": {
+        "ok": true,
+        "svg_picture_count": 0,
+        "native_vector_shapes": 3,
+        "summary": "no SVG-picture fallbacks remain"
+      }
+    }
+  },
+  "ppt_checks": {
+    "powerpoint": {
+      "artifact_sha256": "bccbe4d63d7db131f409d3e386a8be5199e088d6c467a5f48d743a2991e39a26",
+      "pdf": "qa/pptagent/presentation.pdf",
+      "pages": [
+        "qa/pptagent/page-01.jpg",
+        "qa/pptagent/page-02.jpg",
+        "qa/pptagent/page-03.jpg",
+        "qa/pptagent/page-04.jpg",
+        "qa/pptagent/page-05.jpg",
+        "qa/pptagent/page-06.jpg",
+        "qa/pptagent/page-07.jpg"
+      ],
+      "count": 7,
+      "engine": "powerpoint",
+      "font_check": {
+        "ok": true,
+        "expected": [
+          "Arial"
+        ],
+        "actual": [
+          "Arial"
+        ],
+        "missing": [],
+        "substitutions": {},
+        "summary": "font families match",
+        "engine": "powerpoint",
+        "override": false
+      },
+      "vector_check": {
+        "ok": true,
+        "svg_picture_count": 0,
+        "native_vector_shapes": 3,
+        "summary": "no SVG-picture fallbacks remain"
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "theme": "modern-consulting",
+  "slides": [
+    {
+      "slide": 1,
+      "archetype": "cover",
+      "anchor": "illustration"
+    },
+    {
+      "slide": 2,
+      "archetype": "stat-wall",
+      "anchor": "hero-number"
+    },
+    {
+      "slide": 3,
+      "archetype": "chain",
+      "anchor": "diagram"
+    },
+    {
+      "slide": 4,
+      "archetype": "table",
+      "anchor": "table"
+    },
+    {
+      "slide": 5,
+      "archetype": "bullets",
+      "anchor": "typography"
+    },
+    {
+      "slide": 6,
+      "archetype": "bullets",
+      "anchor": "typography"
+    },
+    {
+      "slide": 7,
+      "archetype": "references",
+      "anchor": "typography"
+    }
+  ]
+}

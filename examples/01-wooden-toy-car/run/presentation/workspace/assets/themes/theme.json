@@ -1,0 +1,36 @@
+{
+  "themes": [
+    {
+      "id": "field-guide",
+      "name": "Field Guide",
+      "description": "Warm paper, deep navy, amber/coral/teal semantics, Georgia display with Arial data. Editorial 'economic naturalist' feel; best for case studies, humanities and strategy narratives.",
+      "fonts": {"display": "Georgia", "body": "Arial"},
+      "palette": ["#FAF7F0", "#0B1F3A", "#F2A33A", "#E4572E", "#1B998B", "#0B7FB0"],
+      "motifs": ["field-note tags", "pull quotes", "hero numerals", "photo plates", "illustrated diagrams"]
+    },
+    {
+      "id": "modern-consulting",
+      "name": "Modern Consulting",
+      "description": "Crisp white, deep blue and cyan. Sharp sans hierarchy for strategy, finance and board updates.",
+      "fonts": {"display": "Arial", "body": "Arial"},
+      "palette": ["#FFFFFF", "#0B2A5B", "#00A6ED", "#F2F5F9", "#D64545", "#1F8A6D"],
+      "motifs": ["action titles", "exhibit-first layouts", "waterfall/column exhibits", "three-part storylines"]
+    },
+    {
+      "id": "bold-tech",
+      "name": "Bold Tech",
+      "description": "High-contrast neutral ground with electric blue and acid yellow. Big numerals, tight sans headings; product launches, technology and startup decks.",
+      "fonts": {"display": "Arial", "body": "Arial"},
+      "palette": ["#F7F7F5", "#0B0B10", "#2F5BFF", "#E8FF3A", "#E5484D", "#12A594"],
+      "motifs": ["acid highlight pills", "oversized stats", "thick rules", "dark hero panels"]
+    },
+    {
+      "id": "warm-minimal",
+      "name": "Warm Minimal",
+      "description": "Sand paper, terracotta and olive with serif display headings and generous whitespace. Calm editorial feel for research, sustainability and education.",
+      "fonts": {"display": "Georgia", "body": "Arial"},
+      "palette": ["#F7F2E8", "#2B2A26", "#C4633E", "#6B7A4F", "#E6D8BF", "#7A7366"],
+      "motifs": ["hairline terracotta rules", "rounded cards", "serif pull quotes", "quiet photo bands"]
+    }
+  ]
+}
