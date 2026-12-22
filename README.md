@@ -2,69 +2,41 @@
 
 [![CI](https://github.com/lugasraka/carbon-lca-screening/actions/workflows/ci.yml/badge.svg)](https://github.com/lugasraka/carbon-lca-screening/actions/workflows/ci.yml)
 
-A multi-agent **screening** carbon-footprint LCA workflow: a hidden
-orchestrator coordinates specialist subagents through intake, boundary and inventory,
-emission-factor verification, calculation, scenarios, a live Excel model, figures,
-reporting, independent QA, and an optional format gate (Word / PDF / presentation).
-Native to OpenCode, with generated adapters for Claude Code and GitHub Copilot
-(see [docs/portability.md](docs/portability.md)).
+A multi-agent screening carbon-footprint LCA workflow. A hidden orchestrator
+coordinates specialist subagents from intake to QA, then an optional format
+gate for Word, PDF, and presentations. Native to OpenCode, with generated
+adapters for Claude Code and GitHub Copilot ([docs/portability.md](docs/portability.md)).
 
-Every value carries provenance (source, location, status). Unknowns stay
-`Open`, `Assumption`, `Placeholder`, `Not traceable` or `Needs reconciliation` —
-the workflow never invents values, citations, URLs or units. Analysis starts only
-after you confirm the project brief, and optional formats are produced only after
-QA passes **and** you select them.
+Every number traces to a source document, or it is marked Open, Assumption, or
+Placeholder. The workflow does not invent values, citations, or units to fill
+gaps. Analysis starts only after you confirm the project brief. Optional
+formats are made only after QA passes and you choose them.
 
-> Status: **v0.1.0**. The kit is ready to run in any supported harness; its
-> deterministic core (script templates, JSON Schemas, `tools/verify_run.py`,
-> smoke test, CI) is verified, the optional Word/PDF/presentation branches
-> are tested, and a complete real-product example (wooden toy car, including
-> Word/PDF/presentation outputs) is checked in under
-> `examples/01-wooden-toy-car/`.
+> v0.1.0. CI verifies the deterministic core on every push, and a complete
+> example run is checked in at `examples/01-wooden-toy-car/`.
 
-## Quickstart (zero install)
+## Quickstart
 
-Clone or download this repo (release zips include the adapters), open it in
-your harness, and run the same entry point everywhere — project-level
-definitions are auto-discovered from the working directory:
+Clone or download this repo, open it in your harness, and run the same entry
+point. Project-level definitions load from the working directory, so there is
+nothing to copy first:
 
 | Harness | Entry point |
 |---|---|
 | OpenCode (V2) | `/lca-screen <your-lci-pdf-or-spreadsheet> [optional project name]` |
 | Claude Code | `/lca-screen <your-lci-pdf-or-spreadsheet> [optional project name]` (`.claude/commands/`) |
-| GitHub Copilot (VS Code) | Select the **lca-orchestrator** agent, or run the `/lca-screen` prompt (`.github/prompts/`) |
+| GitHub Copilot (VS Code) | Select the `lca-orchestrator` agent, or run the `/lca-screen` prompt (`.github/prompts/`) |
 | Any other agent harness | Read `AGENTS.md`, then follow the canonical skill in `.opencode/skills/carbon-lca-screening/` |
 
-For a global skill install outside this repo:
-`python3 tools/install_skill.py --target all --dry-run` (then without
-`--dry-run` for the harnesses you use). Details and honest support levels:
-[docs/portability.md](docs/portability.md).
+For a global skill install, run `python3 tools/install_skill.py --target all
+--dry-run` to preview, then without `--dry-run`.
 
-Then answer the Phase 0 questions, confirm the brief, and let the agents run.
-Outputs land in `lca_runs/<project-slug>-<YYYY-MM-DD>/` (git-ignored):
-five Markdown deliverables, a formula-driven Excel model, figures, scripts and a
-QA review. Word, PDF and presentation files are offered only at the format gate
-after QA passes.
+Answer the Phase 0 questions and confirm the brief. Outputs land in
+`lca_runs/<project-slug>-<YYYY-MM-DD>/` (git-ignored): five Markdown deliverables,
+an Excel model, figures, scripts, and a QA review. Runs need `openpyxl` and
+`matplotlib`. LibreOffice is optional. Presentations also use the `pptagent` skill.
 
-Optional runtime dependencies per generated run (see the run's
-`scripts/requirements.txt`): `openpyxl`, `matplotlib`. LibreOffice is optional
-(used to bake cached values into the Excel model). The presentation branch
-additionally uses the companion `pptagent` skill.
-
-## Architecture at a glance
-
-| Phase | What happens | Who |
-|---|---|---|
-| 0 Intake | Read inputs, build provenance register, pre-fill brief, **user confirms brief** | `lca-document-intake` + orchestrator |
-| 1 Discovery | Boundary + LCI inventory; verified factor library (parallel) | `lca-boundary-inventory`, `lca-emission-factors` |
-| 2 Calculation | Stage calculations, screening & full totals, ranges, `model_inputs.json` | `lca-calculator` |
-| 3 Scenarios & data | Downside/levers/target; data & parameters docs (parallel) | `lca-scenario-analyst`, `lca-data-writer` |
-| 4 Delivery | Excel model, figures, report/README (parallel) | `lca-model-builder`, `lca-figure-builder`, `lca-report-writer` |
-| 5 QA | Independent review: numbers, sources, model, figures, scripts → PASS/FAIL loop | `lca-qa-reviewer` |
-| Format gate | You choose Word / PDF / presentation / Markdown only | `lca-document-exporter`, `lca-presentation-producer` |
-
-Handoff contracts (front matter, `## Handoff`, one writer per file) are in
-`.opencode/skills/carbon-lca-screening/references/handoff-contracts.md`.
+## How it works
 
 ```mermaid
 flowchart TD
@@ -81,73 +53,49 @@ flowchart TD
     H --> K["Markdown only"]
 ```
 
-## See the outputs
+Phase details, roles, and handoff contracts:
+`.opencode/skills/carbon-lca-screening/references/architecture.md` and
+`handoff-contracts.md`.
 
-From the checked-in wooden toy car example — **3.0216 kg CO2e per toy car**,
-manufacturing electricity alone 65.1% (full run:
-[`examples/01-wooden-toy-car/run/`](examples/01-wooden-toy-car/run/)):
+## Outputs from the example run
 
-**Markdown report → Word/PDF export** — headline result, boundary diagram, stage table
-([open the PDF](examples/01-wooden-toy-car/run/exports/pdf/01_LCA_REPORT.pdf) ·
-[read the Markdown](examples/01-wooden-toy-car/run/01_LCA_REPORT.md)):
+The wooden toy car example totals 3.0216 kg CO2e per toy car. Manufacturing
+electricity accounts for 65.1% of that. Full run:
+[`examples/01-wooden-toy-car/run/`](examples/01-wooden-toy-car/run/).
 
-<img src="docs/assets/showcase/report-pdf.jpg" width="640" alt="Report PDF first page: headline result 3.0216 kg CO2e per toy car and the A-D system boundary diagram">
-
-**Live Excel model** — formula-driven Summary; the check rows against
-`model_inputs.json` read zero, screening and full totals reported separately
-([open the workbook](examples/01-wooden-toy-car/run/model/wooden-toy-car_carbon_model.xlsx)):
-
-<img src="docs/assets/showcase/excel-summary.jpg" width="720" alt="Excel Summary sheet: screening and full results 3.0216 kg CO2e per toy car with check rows reading zero">
-
-**Presentation deck** — generated only at the format gate, from the Markdown
-deliverables alone
-([open the deck (PPTX)](examples/01-wooden-toy-car/run/presentation/wooden-toy-car.pptx) ·
-[PDF](examples/01-wooden-toy-car/run/presentation/wooden-toy-car.pdf)):
-
-<img src="docs/assets/showcase/presentation-stats.jpg" width="720" alt="Presentation slide: 3.0216 kg CO2e per toy car, 65.1% manufacturing electricity, 2.2097 kg stage B">
-<img src="docs/assets/showcase/presentation-table.jpg" width="720" alt="Presentation slide: footprint by stage table, manufacturing 2.2097 kg and 73.1 percent">
+<table>
+<tr><td width="50%"><img src="docs/assets/showcase/report-pdf.jpg" alt="Report PDF first page: headline result 3.0216 kg CO2e per toy car and the A to D system boundary diagram"><br><sub>Report. <a href="examples/01-wooden-toy-car/run/exports/pdf/01_LCA_REPORT.pdf">PDF</a> · <a href="examples/01-wooden-toy-car/run/01_LCA_REPORT.md">Markdown</a></sub></td>
+<td width="50%"><img src="docs/assets/showcase/excel-summary.jpg" alt="Excel Summary sheet: screening and full results 3.0216 kg CO2e per toy car with check rows reading zero"><br><sub>Excel model (live formulas, checks against the JSON read zero). <a href="examples/01-wooden-toy-car/run/model/wooden-toy-car_carbon_model.xlsx">Workbook</a></sub></td></tr>
+<tr><td width="50%"><img src="docs/assets/showcase/presentation-stats.jpg" alt="Presentation slide: 3.0216 kg CO2e per toy car, 65.1% manufacturing electricity, 2.2097 kg stage B"><br><sub>Presentation, headline numbers. <a href="examples/01-wooden-toy-car/run/presentation/wooden-toy-car.pptx">PPTX</a> · <a href="examples/01-wooden-toy-car/run/presentation/wooden-toy-car.pdf">PDF</a></sub></td>
+<td width="50%"><img src="docs/assets/showcase/presentation-table.jpg" alt="Presentation slide: footprint by stage table, manufacturing 2.2097 kg and 73.1 percent"><br><sub>Presentation, footprint by stage.</sub></td></tr>
+</table>
 
 ## Repository layout
 
 ```text
-.opencode/              canonical OpenCode sources: agents, command, skill
-.claude/ .github/       GENERATED Claude Code / Copilot adapters (do not edit;
-                        run tools/generate_harness_adapters.py — see docs/portability.md)
+.opencode/              canonical sources: agents, command, skill
+.claude/ .github/       generated Claude Code and Copilot adapters (do not edit)
 AGENTS.md CLAUDE.md     generic harness entry points (generated)
-docs/                   anatomy-of-a-run walkthrough, portability matrix, showcase assets
-tools/                  verify_run.py, JSON Schemas, adapter generator, install_skill.py,
-                        smoke-test fixture + harness
-examples/01-wooden-toy-car/  real-product example: input pack + checked-in run
-                        (Markdown, Excel, figures, Word/PDF exports, presentation)
+docs/                   anatomy of a run, portability matrix, showcase images
+tools/                  verifier, JSON Schemas, adapter generator, install script, smoke test
+examples/01-wooden-toy-car/  input pack plus checked-in run (all deliverable types)
 ```
-
-To use the kit globally instead of per-project, copy `.opencode/agents/*`,
-`.opencode/commands/*` and `.opencode/skills/carbon-lca-screening/` into
-`~/.config/opencode/agents/`, `~/.config/opencode/commands/` and
-`~/.config/opencode/skills/` respectively.
 
 ## Examples and confidentiality
 
-`examples/01-wooden-toy-car/` contains a complete example built on a real
-product: an extracted published inventory (Yamane & Kayo 2025, CC BY) in
-`input/`, and the finished workflow run in `run/` (five Markdown
-deliverables, live Excel model, figures, scripts, QA PASS, plus Word/PDF
-exports and a presentation deck from the format gate) so newcomers can
-read real outputs in minutes and replicate the process on their own data.
-A larger flagship case study exists privately; it will only be published
-with the project owner's written permission — until then, nothing from
-private projects is included here.
+The toy car example uses a published inventory (Yamane and Kayo 2025, CC BY) in
+`examples/01-wooden-toy-car/input/`, with the finished run checked in. A larger
+flagship case study exists privately. It will be published only with the project
+owner's written permission, and nothing from private projects is included here.
 
 ## Design principles
 
-- **Provenance first** — every number traces to a source document with page/table
-  location, or is explicitly marked open/assumed/placeholder.
-- **Human gates** — confirmed brief before analysis; QA PASS before optional formats.
-- **One writer per file** — subagents write only their assigned artifacts; handoffs are files, not chat.
-- **Deterministic core** — numbers flow through `model_inputs.json`; the Excel model,
-  figures and exports regenerate without an LLM.
-- **Honest uncertainty** — source-reported vs reconstructed ranges are kept separate;
-  screening and full totals are never mixed.
+Numbers trace to a source with an exact location, or they are marked unknown.
+Analysis starts only after you confirm the brief, and optional formats are made
+only after QA passes and you choose them. Numbers flow through
+`model_inputs.json`, so the Excel model, figures, and exports rebuild without an
+LLM. Source-reported and reconstructed ranges stay separate, and screening and
+full totals are never mixed.
 
 ## License
 
