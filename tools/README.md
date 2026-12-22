@@ -13,6 +13,15 @@ Deterministic helpers that complement the agent workflow (no LLM required):
   image links; absence of unresolved placeholder tokens in the five
   deliverables. Exit code 0 = PASS, 1 = FAIL. Stdlib-only apart from the
   optional `openpyxl` Excel check.
+- `generate_harness_adapters.py` — regenerates the Claude Code
+  (`.claude/`) and GitHub Copilot (`.github/`) agent/command/skill adapters
+  from the canonical OpenCode sources in `.opencode/`. Run
+  `python3 tools/generate_harness_adapters.py --check` to fail if adapters
+  are stale (the smoke test and CI do this). Never edit generated files by
+  hand — edit `.opencode/` and re-run.
+- `install_skill.py` — copies the canonical skill into a harness skill
+  directory for global use outside this repo
+  (`--target opencode|claude|copilot|all`, `--force`, `--dry-run`).
 - `schemas/` — JSON Schema (draft 2020-12) for `model_inputs.json` and
   `scenario_inputs.json`, the machine-readable counterpart of
   `.opencode/skills/carbon-lca-screening/references/model-inputs-schema.md`.

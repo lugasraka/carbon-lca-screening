@@ -27,7 +27,8 @@ jobs:
         run: |
           python -m py_compile \
             .opencode/skills/carbon-lca-screening/scripts/*.py \
-            tools/verify_run.py tools/smoke_test.py
+            tools/verify_run.py tools/smoke_test.py \
+            tools/generate_harness_adapters.py tools/install_skill.py
 
       - name: Run deterministic-core smoke test
         run: python tools/smoke_test.py

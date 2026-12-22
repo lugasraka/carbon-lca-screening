@@ -97,6 +97,10 @@ def main(argv=None):
             failures.append(label)
 
     try:
+        # harness adapters must be current with their canonical sources
+        r = run_cmd([sys.executable, str(REPO / "tools" / "generate_harness_adapters.py"), "--check"])
+        step("harness adapters are current (generate_harness_adapters.py --check)", r.returncode == 0, (r.stdout + r.stderr).strip())
+
         # schemas are at least well-formed JSON
         for schema_name in ("model_inputs.schema.json", "scenario_inputs.schema.json"):
             try:
@@ -166,7 +170,7 @@ def main(argv=None):
                 edge_detail = f"Summary unit label is {unit_text!r}, expected it to contain 'toy car'"
         step("edge-case run (no ranges/area/baseline, custom unit label) builds without crashing", edge_ok, edge_detail)
 
-        # 6. optional export branch (docx always when deps present; pdf when Chrome exists)
+        # 7. optional export branch (docx always when deps present; pdf when Chrome exists)
         export_run = root / "export-test"
         shutil.copytree(happy, export_run)
         shutil.copy2(SCRIPT_TEMPLATES / "export_documents.py", export_run / "scripts" / "export_documents.py")

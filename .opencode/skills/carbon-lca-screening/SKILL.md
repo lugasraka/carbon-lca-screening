@@ -1,5 +1,5 @@
 ---
-name: Carbon LCA Screening Workflow
+name: carbon-lca-screening
 description: Multi-agent workflow for a screening carbon-footprint LCA from uploaded documents and parameters. Produces Markdown deliverables, a live Excel model, figures and scripts; Word/PDF and a presentation are optional and only produced after user selection at the format gate.
 ---
 
