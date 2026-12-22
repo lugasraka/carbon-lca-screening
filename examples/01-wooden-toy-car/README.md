@@ -4,9 +4,10 @@ A screening carbon footprint of a real, simple product — one wooden toy car
 — worked end to end with this kit, so newcomers can read real outputs in
 minutes and replicate the process on their own data.
 
-**Headline result: 3.0216 kg CO2e per toy car** (reconstructed range
-2.9259–3.5749), production scope to delivery in Tokyo. Manufacturing
-electricity dominates (65.1%).
+**Headline result: 3.1753 kg CO2e per toy car** (reconstructed range
+3.0781 to 3.7291), across all five stages A to E, from timber sourcing to
+end-of-life treatment, including packaging and delivery to Tokyo.
+Manufacturing electricity dominates (61.9%).
 
 ## Source of the inventory
 
@@ -43,9 +44,10 @@ as assumptions — nothing is invented.
 
 The paper's climate headline (0.45 kg CO2e/product/year × 7.29-year
 lifespan) derives to ≈3.28 kg CO2e per car, gross of biogenic carbon, full
-cradle-to-grave with Japanese IDEA factors. Our production-screening
-3.0216 kg/toy car is 7.9% below that — same order of magnitude, with the
-difference explained by scope and factor sources in `run/01_LCA_REPORT.md`.
+cradle-to-grave with Japanese IDEA factors. Our cradle-to-grave gross
+total of 3.1753 kg/toy car is 3.2% below that, same order of magnitude, with
+the difference explained by excluded substitution credits and factor sources
+in `run/01_LCA_REPORT.md`.
 No input was tuned to match the paper. This run is a screening example,
 not a replication of the paper and not a manufacturer footprint.
 

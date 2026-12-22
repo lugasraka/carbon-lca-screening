@@ -69,7 +69,7 @@ the total. Chart labels are rounded to two decimals. Exact values are in
 Table 1.
 
 Figure 3 breaks each stage into its largest flows. The seven largest flows
-reach 96.2% of the total. The top three, manufacturing electricity, the
+reach 93.4% of the total. The top three, manufacturing electricity, the
 cardboard box (0.3119 kg), and the steel bolts and nuts (0.2427 kg), sum to
 79.4% of the new total. Cutting manufacturing electricity moves the total
 more than any other single change available here. Transport stays small.

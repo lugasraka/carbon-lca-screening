@@ -39,7 +39,7 @@ First public release of the carbon-lca-screening kit.
 ### Workflow kit
 
 - Multi-agent screening LCA workflow for OpenCode: hidden orchestrator,
-  13 specialist subagents, `/lca-screen` command, and the
+  twelve specialist subagents, `/lca-screen` command, and the
   `carbon-lca-screening` skill (references, templates, script templates).
 - Human gates enforced by design: confirmed project brief before any
   analysis; optional Word/PDF/presentation formats only after independent

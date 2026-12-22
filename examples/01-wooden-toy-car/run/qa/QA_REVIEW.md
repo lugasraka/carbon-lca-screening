@@ -9,6 +9,14 @@ generated_at: 2026-12-22
 
 # QA review — wooden toy car
 
+> Numeric reconciliation note, 2026-12-22 (Option B): stale pre-v0.2.0 values
+> in the checks below were reconciled to `model/model_inputs.json` and
+> `model/scenario_inputs.json`, Excel check values were read from a
+> LibreOffice recalculation of `model/wooden-toy-car_carbon_model.xlsx`, and
+> the run was re-checked with `tools/verify_run.py` (PASS, 0 issues,
+> 0 warnings). This note updates numbers only. It is not a replacement
+> independent review.
+
 ## Verdict
 
 **PASS** (after one fix cycle, documented below). The format gate may open
@@ -20,13 +28,13 @@ them.
 ### Numbers and arithmetic — PASS
 
 - Independent recomputation of every flow from `model_inputs.json`
-  (activity × factor, stage sums, screening/full totals,
-  t/car roll-ups, shares): all reconcile. Total 3.0216 kg CO2e/toy car,
-  stage subtotals A 0.4204 / B 2.2097 / C 0.3410 / D 0.0505.
+  (activity × factor, stage sums, total,
+  t/car roll-ups, shares): all reconcile. Total 3.1753 kg CO2e/toy car,
+  stage subtotals A 0.4204 / B 2.2097 / C 0.3410 / D 0.0505 / E 0.1537.
 - Ranges recomputed from the documented parameter substitutions:
-  low 2.9259, high 3.5749; low ≤ central ≤ high holds.
-- Scenarios recomputed: downside 4.1352 (+36.9%), L1 1.9006 (−37.1%),
-  L2 2.8596 (−5.4%), combined 1.7386 (−42.5%); percentages match JSON.
+  low 3.0781, high 3.7291; low ≤ central ≤ high holds.
+- Scenarios recomputed: downside 4.2889 (+35.1%), L1 2.0543 (−35.3%),
+  L2 3.0127 (−5.1%), combined 1.8917 (−40.4%); percentages match JSON.
 - `tools/verify_run.py` on this run: **PASS, 0 issues, 0 warnings**
   (JSON structure/drift between model/ and work/ copies, arithmetic,
   factor-library vs flow values, scenario percentages, headline presence
@@ -36,9 +44,11 @@ them.
 
 ### Sources and provenance — PASS with flagged proxies
 
-- Every central factor EF1–EF9 has an exact published location (official
-  MOE coefficient list p.16; DESNZ 2025 full-set sheet/row values read
-  directly from the spreadsheet; steel via Cambridge SI quoting ICE v3.0).
+- Every central factor EF1–EF9 plus EF13, EF15, and EF16 has an exact
+  published location (official MOE coefficient list p.16; DESNZ 2025
+  full-set sheet/row values read directly from the spreadsheet, including
+  Bioenergy and Waste disposal sheets for Stage E; steel via Cambridge SI
+  quoting ICE v3.0). EF14 is a memo-only biogenic CO2 factor.
 - Geography/product proxies (UK→Japan freight/wood/materials, section
   steel→fasteners, truck class mapping, sugi density) are labelled
   `Assumption` at flow level and carried as open items — not hidden.
@@ -50,15 +60,16 @@ them.
 
 ### Excel model — PASS
 
-- Sheets: Guide, Summary, Stage A–D, Functional unit, Emission factors,
+- Sheets: Guide, Summary, Stage A–E, Functional unit, Emission factors,
   Hotspots, Scenarios, Open items — all present.
 - Stage sheets carry live `ROUND(D*G,4)` flow formulas and SUM subtotals;
-  Summary B5/B7 sum the screening/full stage subtotals; unit labels read
-  "kg CO2e/toy car" (parameterised label works); check rows B13:B16 are
-  formulas against `model_inputs.json`.
+  Summary B5 sums the included stage subtotals (A to E); unit labels read
+  "kg CO2e/toy car" (parameterised label works); check rows B13:B14 are
+  formulas against `model_inputs.json` (the per-m2 check is skipped
+  because the run defines no area).
 - LibreOffice headless recalculation of a copy: cached Summary values
-  B5–B8 = 3.0216 / 0.0030 / 3.0216 / 0.0030 and all four check rows = 0;
-  no error cells (the single "#" cell found is the Open items header).
+  B5 = 3.1753, B6 = 0.0032, B7 = n/a text (no area_m2), and both check
+  rows B13:B14 = 0; no error cells.
   The checked-in workbook itself is the un-baked script output
   (`fullCalcOnLoad`), consistent with rebuild-by-script.
 
@@ -76,7 +87,7 @@ them.
 
 ### Documents — PASS
 
-- Five deliverables present; headline 3.0216 appears consistently in
+- Five deliverables present; headline 3.1753 appears consistently in
   JSON, Markdown, Excel-check formulas and figures.
 - No unresolved `TODO`/`TBD`/`[insert]`/`{{...}}` tokens (verifier scan).
 - Screening assessment labelling is explicit; no comparative claim
@@ -88,14 +99,14 @@ them.
 2. Official electricity coefficient is CO2-only; lifecycle alternative
    bounds it in the range (open via EF12).
 3. Steel fastener factor is a secondary-citation proxy.
-4. Disposal/biogenic scope is excluded by confirmed brief; results must
-   not be quoted as cradle-to-grave numbers.
+4. Stage E is gross: substitution credits are excluded and biogenic CO2
+   is memo-only (M1); results must not be quoted as net cradle-to-grave numbers.
 
 ## Handoff
 
 - `Read:` all work artifacts, deliverables, model (incl. LibreOffice recalc), figures (visual), scripts.
 - `Key facts:` Numerically reconciled end to end; one figure-render fix cycle completed and re-verified; proxies/open items explicit.
-- `Open questions:` Japan-specific freight/wood factors; disposal/biogenic scope for a future full run.
+- `Open questions:` Japan-specific freight/wood/waste factors; substitution credits (open item 4).
 - `Conflicts:` None outstanding.
 
 ## Addendum, 2026-12-22 (post-QA rebuilds)
@@ -105,8 +116,12 @@ hardening and v0.1.1 passes: chart scripts fixed (stacked grouping and
 legend, sorted ranking, deduplicated ranges, scenario percent labels,
 boundary wrapping), the report rewritten with numbered figures and
 captions, and the Markdown deliverables humanized. The presentation deck
-was rebuilt (v2, native charts) and the Word/PDF exports regenerated;
-see `qa/EXPORT_CHECK.md`. JSON inputs, Excel model logic, and every
-headline number are unchanged, and `tools/verify_run.py` passes on the
-current files. The PASS verdict above stands for the numbers; figures
-and prose were re-inspected visually after regeneration.
+was rebuilt (v2, then v3 for the all-stages total, native charts) and the
+Word/PDF exports regenerated; see `qa/EXPORT_CHECK.md`.
+
+In v0.2.0 the JSON inputs changed deliberately: schema v2 (one total),
+Stage E modelled, and the total moved to 3.1753 kg CO2e per toy car.
+Stale figures from the original review were reconciled under the dated
+note at the top of this file, with `tools/verify_run.py` passing on the
+current files. Figures and prose were re-inspected visually after each
+regeneration.
