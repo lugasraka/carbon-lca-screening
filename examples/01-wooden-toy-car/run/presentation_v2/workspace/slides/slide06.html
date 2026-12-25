@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><link rel="stylesheet" href="../assets/field-guide-v2.css"></head><body><main class="slide">
+<div class="box" style="left:0px;top:0px;width:1280px;height:720px;background:#FAF7F0;"></div>
+<p class="kicker" style="position:absolute;left:56px;top:44px;width:700px;">05 · Uncertainty</p>
+<h1 class="title" style="position:absolute;left:56px;top:68px;width:1168px;">The range is built from four documented parameter choices</h1>
+<div class="box" style="left:56px;top:122px;width:1168px;height:2px;background:#0B1F3A;"></div>
+<p class="label" style="position:absolute;left:56px;top:140px;width:500px;color:#0B7FB0;">Reconstructed range · kg CO₂e per toy car</p>
+<div class="box" style="left:56px;top:170px;width:1168px;height:20px;background:#F3EDE0;border:1px solid #D7CDBB;"></div>
+<div class="box" style="left:56px;top:170px;width:175px;height:20px;background:#1B998B;"></div>
+<div class="box" style="left:231px;top:165px;width:20px;height:30px;background:#0B1F3A;border-radius:10px;"></div>
+<p class="small" style="position:absolute;left:56px;top:198px;width:180px;font-weight:700;">3.0781 low</p>
+<p class="small" style="position:absolute;left:196px;top:198px;width:220px;font-weight:700;color:#0B1F3A;">3.1753 central</p>
+<p class="small" style="position:absolute;left:1080px;top:198px;width:144px;text-align:right;font-weight:700;">3.7291 high</p>
+<div class="box" style="left:56px;top:236px;width:572px;height:158px;background:#F3EDE0;border:1px solid #D7CDBB;border-radius:5px;"></div>
+<div class="box" style="left:56px;top:236px;width:5px;height:158px;background:#E4572E;"></div>
+<p class="label" style="position:absolute;left:78px;top:252px;width:340px;color:#0B7FB0;">Driver 01 · electricity factor</p>
+<p class="num" style="position:absolute;left:442px;top:248px;width:168px;text-align:right;font-size:30px;color:#C9432B;">+0.29 kg</p>
+<p class="body" style="position:absolute;left:78px;top:294px;width:530px;font-size:13px;">Official CO₂-only coefficient 0.423 → lifecycle intensity 0.48343 kg CO₂e/kWh</p>
+<p class="tiny" style="position:absolute;left:78px;top:336px;width:530px;">Single largest swing: the electricity definition changes the dominant flow (EF12, Our World in Data / Ember, Japan 2024)</p>
+<div class="box" style="left:652px;top:236px;width:572px;height:158px;background:#F3EDE0;border:1px solid #D7CDBB;border-radius:5px;"></div>
+<div class="box" style="left:652px;top:236px;width:5px;height:158px;background:#E4572E;"></div>
+<p class="label" style="position:absolute;left:674px;top:252px;width:340px;color:#0B7FB0;">Driver 02 · steel factor</p>
+<p class="num" style="position:absolute;left:1038px;top:248px;width:168px;text-align:right;font-size:30px;color:#C9432B;">+0.21 kg</p>
+<p class="body" style="position:absolute;left:674px;top:294px;width:530px;font-size:13px;">ICE structural section 1.55 → DESNZ steel cans proxy 2.86390131 kg CO₂e/kg</p>
+<p class="tiny" style="position:absolute;left:674px;top:336px;width:530px;">Applies to steel bolts and nuts; a fastener-specific factor was not freely traceable (EF6 vs EF11)</p>
+<div class="box" style="left:56px;top:412px;width:572px;height:158px;background:#F3EDE0;border:1px solid #D7CDBB;border-radius:5px;"></div>
+<div class="box" style="left:56px;top:412px;width:5px;height:158px;background:#F2A33A;"></div>
+<p class="label" style="position:absolute;left:78px;top:428px;width:340px;color:#0B7FB0;">Driver 03 · sugi wood density</p>
+<p class="num" style="position:absolute;left:422px;top:428px;width:188px;text-align:right;font-size:22px;color:#C87A1E;">−0.07 / +0.06 kg</p>
+<p class="body" style="position:absolute;left:78px;top:470px;width:530px;font-size:13px;">0.38 kg/L central → 0.30 kg/L low, 0.45 kg/L high (Japan Wood Products Export Association)</p>
+<p class="tiny" style="position:absolute;left:78px;top:512px;width:530px;">Volume from paper Table 1 is converted to mass at this density (Assumption)</p>
+<div class="box" style="left:652px;top:412px;width:572px;height:158px;background:#F3EDE0;border:1px solid #D7CDBB;border-radius:5px;"></div>
+<div class="box" style="left:652px;top:412px;width:5px;height:158px;background:#1B998B;"></div>
+<p class="label" style="position:absolute;left:674px;top:428px;width:340px;color:#0B7FB0;">Driver 04 · truck laden factor</p>
+<p class="num" style="position:absolute;left:1038px;top:424px;width:168px;text-align:right;font-size:30px;color:#1B998B;">−0.03 kg</p>
+<p class="body" style="position:absolute;left:674px;top:470px;width:530px;font-size:13px;">50% laden central factor → 100% laden DESNZ freight factor (0.5661 kg CO₂e/t·km)</p>
+<p class="tiny" style="position:absolute;left:674px;top:512px;width:530px;">Small effect because all transport legs together contribute only 0.0733 kg</p>
+<div class="box" style="left:56px;top:590px;width:1168px;height:62px;background:#0B1F3A;border-radius:5px;"></div>
+<p class="body" style="position:absolute;left:78px;top:602px;width:1120px;font-size:13px;color:#FAF7F0;">High end sums the three upward moves; low end combines density bottom and 100% laden truck. Stage E uses central factors except its density-dependent transport term. This is a reconstructed range, not one reported by the source paper.</p>
+<div class="box" style="left:56px;top:666px;width:1168px;height:1px;background:#D7CDBB;"></div>
+<p class="tiny" style="position:absolute;left:56px;top:676px;width:900px;">Source: 01_LCA_REPORT.md Uncertainty; work/model_inputs.json ranges and emission_factors</p>
+<p class="tiny" style="position:absolute;left:1140px;top:676px;width:84px;text-align:right;color:#0B1F3A;font-weight:700;">06 / 10</p>
+</main></body></html>

@@ -1,5 +1,6 @@
 # OS
 .DS_Store
+.~lock.*#
 Thumbs.db
 
 # Private analysis runs (may contain confidential inputs/outputs)

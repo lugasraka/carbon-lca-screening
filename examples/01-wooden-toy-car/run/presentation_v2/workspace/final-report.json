@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "schema_version": "pptagent.standalone.final.v1",
+  "complete": true,
+  "delivery_ready": true,
+  "checks": {
+    "slide_html_count": true,
+    "slide_reviews_current": true,
+    "answer_exists": true,
+    "pptx_structure": true,
+    "build_current": true,
+    "deck_review_current": true
+  },
+  "artifact": "answer.pptx",
+  "artifact_sha256": "249f679fb6f9d4180fac5654d2fb17e41588e492d798d3acfd30fbd48d702260",
+  "slides": 11,
+  "aspect_ratio": "16:9"
+}

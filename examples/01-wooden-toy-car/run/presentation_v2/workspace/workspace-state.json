@@ -1,0 +1,496 @@
+{
+  "schema_version": "pptagent.standalone.state.v1",
+  "renders": {
+    "slides": {
+      "slides/slide01.html": {
+        "inputs": {
+          "task": {
+            "slides": 11,
+            "aspect_ratio": "16:9",
+            "language": "en"
+          },
+          "files": {
+            "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
+            "slides/slide01.html": "bea3596289a9f2777d13885e86b779fa96c8771282d14c9d378fcf9ee760b6b8"
+          }
+        },
+        "images": {
+          "qa/slides/slide01.jpg": "b3439a470ab04d0fc364b83e431ad7a03fbbe44e486fc415fc4385682093c58f"
+        }
+      },
+      "slides/slide02.html": {
+        "inputs": {
+          "task": {
+            "slides": 11,
+            "aspect_ratio": "16:9",
+            "language": "en"
+          },
+          "files": {
+            "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
+            "slides/slide02.html": "ce20cea4520a1b3f0e31d145e0b9f5f6e4371231519eda2832f89197f99badaf"
+          }
+        },
+        "images": {
+          "qa/slides/slide02.jpg": "211fe7aa5d3fedb7508d819148888b1d2bc63c63f957543dfdc2c253358359f6"
+        }
+      },
+      "slides/slide03.html": {
+        "inputs": {
+          "task": {
+            "slides": 11,
+            "aspect_ratio": "16:9",
+            "language": "en"
+          },
+          "files": {
+            "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
+            "slides/slide03.html": "6ffb9a2745ff674efcbfbdf018d53637ed0ec334990a497973004abc5ea96f63"
+          }
+        },
+        "images": {
+          "qa/slides/slide03.jpg": "0c387201563c6133c54bc1f8d63038da7d58f7138c780d210a9a61bc4195e646"
+        }
+      },
+      "slides/slide04.html": {
+        "inputs": {
+          "task": {
+            "slides": 11,
+            "aspect_ratio": "16:9",
+            "language": "en"
+          },
+          "files": {
+            "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
+            "slides/slide04.html": "091653246ae30fb3dc38c4872ecd9a549db5ca4a91315d499c88331a49b7bd16"
+          }
+        },
+        "images": {
+          "qa/slides/slide04.jpg": "e543e142064f32fc82aac212cd736a8454e8f2dd8c762ac304e57c6325e17793"
+        }
+      },
+      "slides/slide05.html": {
+        "inputs": {
+          "task": {
+            "slides": 11,
+            "aspect_ratio": "16:9",
+            "language": "en"
+          },
+          "files": {
+            "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
+            "slides/slide05.html": "1e623890b39cf3b0417da4e0781c9144289ae173bd8c5ce631a0027b11f751d4"
+          }
+        },
+        "images": {
+          "qa/slides/slide05.jpg": "d318c8e3c67db5e21c6c4e5273106c7047e26558fd431fbcb49ec58b5354efed"
+        }
+      },
+      "slides/slide06.html": {
+        "inputs": {
+          "task": {
+            "slides": 11,
+            "aspect_ratio": "16:9",
+            "language": "en"
+          },
+          "files": {
+            "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
+            "slides/slide06.html": "5f1dfd7362a736edc0a4582b8216ef5a66e5d07f0de4c804daa9a970778a04bf"
+          }
+        },
+        "images": {
+          "qa/slides/slide06.jpg": "6fce55477d95cdd1b10c000813db40dc6529d4a1eafa16e781aaf7c18168d6f1"
+        }
+      },
+      "slides/slide07.html": {
+        "inputs": {
+          "task": {
+            "slides": 11,
+            "aspect_ratio": "16:9",
+            "language": "en"
+          },
+          "files": {
+            "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
+            "slides/slide07.html": "7c348a8fa100fa4853e94a26cb3654ba8c512e47f9e589bd81fdaaeb4682f6bd"
+          }
+        },
+        "images": {
+          "qa/slides/slide07.jpg": "d1a9d0d3a2772e337b7d03ac95fa9b9cdd9f3fc32479012626ffed1b116bdc94"
+        }
+      },
+      "slides/slide08.html": {
+        "inputs": {
+          "task": {
+            "slides": 11,
+            "aspect_ratio": "16:9",
+            "language": "en"
+          },
+          "files": {
+            "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
+            "slides/slide08.html": "46d8d09266a55e9352eb25f6347eb2de7796af1904ffe7ff90f1faaa4b828268"
+          }
+        },
+        "images": {
+          "qa/slides/slide08.jpg": "e8ae166eced8e84c06e7319f20365f5b22f58a39d2664ddd4e68f53d5e74dfee"
+        }
+      },
+      "slides/slide09.html": {
+        "inputs": {
+          "task": {
+            "slides": 11,
+            "aspect_ratio": "16:9",
+            "language": "en"
+          },
+          "files": {
+            "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
+            "slides/slide09.html": "d462b01abb544acb2ed413ce6b82a7b429cffbb07245946892db3c6df4ae93ef"
+          }
+        },
+        "images": {
+          "qa/slides/slide09.jpg": "27cacadd0a19bd0995bb3445bea1a81634cdf6ba7b52b01000e1af105e55d375"
+        }
+      },
+      "slides/slide10.html": {
+        "inputs": {
+          "task": {
+            "slides": 11,
+            "aspect_ratio": "16:9",
+            "language": "en"
+          },
+          "files": {
+            "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
+            "slides/slide10.html": "467421c4921417ea6d5592c18dfdbc1ac28ef4ec18db3188c0142fafa1323ced"
+          }
+        },
+        "images": {
+          "qa/slides/slide10.jpg": "a9637a5e254c6dbe1d1ed614940412ed30988d72f6ca13bea4a64d98a2e5c36b"
+        }
+      },
+      "slides/slide11.html": {
+        "inputs": {
+          "task": {
+            "slides": 11,
+            "aspect_ratio": "16:9",
+            "language": "en"
+          },
+          "files": {
+            "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
+            "slides/slide11.html": "00b89dd269356d71ede243b3cf2c0a558fc7450fa5d5e2a691d902cfb97bc8e4"
+          }
+        },
+        "images": {
+          "qa/slides/slide11.jpg": "631f66db47da26865336d130fe14827f9731b984c6f564ec7f8b06ce828bd8f0"
+        }
+      }
+    },
+    "deck": {
+      "inputs": {
+        "artifact_sha256": "249f679fb6f9d4180fac5654d2fb17e41588e492d798d3acfd30fbd48d702260"
+      },
+      "images": {
+        "qa/deck/contact-01.jpg": "3c2444d4e3fae0a33db407ce756cc77611befb4963e3d628980afe59bd0ab9f9",
+        "qa/deck/contact-02.jpg": "7a93bed2221e3997c04feee378afc962ff2016933fa1366c634f757f1c4d26c9",
+        "qa/deck/contact-03.jpg": "afdfe6e80cf50c8832478749fbabb765beb71056f4cefa9ee3383b396bdc5536"
+      }
+    }
+  },
+  "reviews": {
+    "slides": {
+      "slides/slide01.html": {
+        "verdict": "pass",
+        "summary": "Cover renders cleanly; question-led title, functional-unit block, native car specimen illustration and screening-only stamp have no clipping or overlap.",
+        "issues": [],
+        "ok": true,
+        "review_mode": "host",
+        "render": {
+          "inputs": {
+            "task": {
+              "slides": 11,
+              "aspect_ratio": "16:9",
+              "language": "en"
+            },
+            "files": {
+              "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
+              "slides/slide01.html": "bea3596289a9f2777d13885e86b779fa96c8771282d14c9d378fcf9ee760b6b8"
+            }
+          },
+          "images": {
+            "qa/slides/slide01.jpg": "b3439a470ab04d0fc364b83e431ad7a03fbbe44e486fc415fc4385682093c58f"
+          }
+        }
+      },
+      "slides/slide02.html": {
+        "verdict": "pass",
+        "summary": "Headline 3.1753 kg CO2e and counting contract are legible; memo-line teal callout fits without overlap.",
+        "issues": [],
+        "ok": true,
+        "review_mode": "host",
+        "render": {
+          "inputs": {
+            "task": {
+              "slides": 11,
+              "aspect_ratio": "16:9",
+              "language": "en"
+            },
+            "files": {
+              "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
+              "slides/slide02.html": "ce20cea4520a1b3f0e31d145e0b9f5f6e4371231519eda2832f89197f99badaf"
+            }
+          },
+          "images": {
+            "qa/slides/slide02.jpg": "211fe7aa5d3fedb7508d819148888b1d2bc63c63f957543dfdc2c253358359f6"
+          }
+        }
+      },
+      "slides/slide03.html": {
+        "verdict": "pass",
+        "summary": "Process-order A-E accumulation bar and five stage cards align cleanly; D and E callouts fit below the bar.",
+        "issues": [],
+        "ok": true,
+        "review_mode": "host",
+        "render": {
+          "inputs": {
+            "task": {
+              "slides": 11,
+              "aspect_ratio": "16:9",
+              "language": "en"
+            },
+            "files": {
+              "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
+              "slides/slide03.html": "6ffb9a2745ff674efcbfbdf018d53637ed0ec334990a497973004abc5ea96f63"
+            }
+          },
+          "images": {
+            "qa/slides/slide03.jpg": "0c387201563c6133c54bc1f8d63038da7d58f7138c780d210a9a61bc4195e646"
+          }
+        }
+      },
+      "slides/slide04.html": {
+        "verdict": "pass",
+        "summary": "Eight flow bars and concentration-of-impact card are readable with no clipping or broken text.",
+        "issues": [],
+        "ok": true,
+        "review_mode": "host",
+        "render": {
+          "inputs": {
+            "task": {
+              "slides": 11,
+              "aspect_ratio": "16:9",
+              "language": "en"
+            },
+            "files": {
+              "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
+              "slides/slide04.html": "091653246ae30fb3dc38c4872ecd9a549db5ca4a91315d499c88331a49b7bd16"
+            }
+          },
+          "images": {
+            "qa/slides/slide04.jpg": "e543e142064f32fc82aac212cd736a8454e8f2dd8c762ac304e57c6325e17793"
+          }
+        }
+      },
+      "slides/slide05.html": {
+        "verdict": "pass",
+        "summary": "Native dashed boundary plate, five stage blocks, exclusions panel and memo M1 card sit cleanly without overlap.",
+        "issues": [],
+        "ok": true,
+        "review_mode": "host",
+        "render": {
+          "inputs": {
+            "task": {
+              "slides": 11,
+              "aspect_ratio": "16:9",
+              "language": "en"
+            },
+            "files": {
+              "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
+              "slides/slide05.html": "1e623890b39cf3b0417da4e0781c9144289ae173bd8c5ce631a0027b11f751d4"
+            }
+          },
+          "images": {
+            "qa/slides/slide05.jpg": "d318c8e3c67db5e21c6c4e5273106c7047e26558fd431fbcb49ec58b5354efed"
+          }
+        }
+      },
+      "slides/slide06.html": {
+        "verdict": "pass",
+        "summary": "Range bar, central marker and four driver cards with kg deltas are legible; density delta shows units.",
+        "issues": [],
+        "ok": true,
+        "review_mode": "host",
+        "render": {
+          "inputs": {
+            "task": {
+              "slides": 11,
+              "aspect_ratio": "16:9",
+              "language": "en"
+            },
+            "files": {
+              "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
+              "slides/slide06.html": "5f1dfd7362a736edc0a4582b8216ef5a66e5d07f0de4c804daa9a970778a04bf"
+            }
+          },
+          "images": {
+            "qa/slides/slide06.jpg": "6fce55477d95cdd1b10c000813db40dc6529d4a1eafa16e781aaf7c18168d6f1"
+          }
+        }
+      },
+      "slides/slide07.html": {
+        "verdict": "pass",
+        "summary": "Scenario table, assumption note and comparison bars plus decision insight card render cleanly.",
+        "issues": [],
+        "ok": true,
+        "review_mode": "host",
+        "render": {
+          "inputs": {
+            "task": {
+              "slides": 11,
+              "aspect_ratio": "16:9",
+              "language": "en"
+            },
+            "files": {
+              "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
+              "slides/slide07.html": "7c348a8fa100fa4853e94a26cb3654ba8c512e47f9e589bd81fdaaeb4682f6bd"
+            }
+          },
+          "images": {
+            "qa/slides/slide07.jpg": "d1a9d0d3a2772e337b7d03ac95fa9b9cdd9f3fc32479012626ffed1b116bdc94"
+          }
+        }
+      },
+      "slides/slide08.html": {
+        "verdict": "pass",
+        "summary": "Side-by-side 3.1753 vs 3.2805 comparison, -3.2% badge and interpretation band are legible with no overlap.",
+        "issues": [],
+        "ok": true,
+        "review_mode": "host",
+        "render": {
+          "inputs": {
+            "task": {
+              "slides": 11,
+              "aspect_ratio": "16:9",
+              "language": "en"
+            },
+            "files": {
+              "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
+              "slides/slide08.html": "46d8d09266a55e9352eb25f6347eb2de7796af1904ffe7ff90f1faaa4b828268"
+            }
+          },
+          "images": {
+            "qa/slides/slide08.jpg": "e8ae166eced8e84c06e7319f20365f5b22f58a39d2664ddd4e68f53d5e74dfee"
+          }
+        }
+      },
+      "slides/slide09.html": {
+        "verdict": "pass",
+        "summary": "Four limitation field notes with status pills and bottom evidence note fit cleanly.",
+        "issues": [],
+        "ok": true,
+        "review_mode": "host",
+        "render": {
+          "inputs": {
+            "task": {
+              "slides": 11,
+              "aspect_ratio": "16:9",
+              "language": "en"
+            },
+            "files": {
+              "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
+              "slides/slide09.html": "d462b01abb544acb2ed413ce6b82a7b429cffbb07245946892db3c6df4ae93ef"
+            }
+          },
+          "images": {
+            "qa/slides/slide09.jpg": "27cacadd0a19bd0995bb3445bea1a81634cdf6ba7b52b01000e1af105e55d375"
+          }
+        }
+      },
+      "slides/slide10.html": {
+        "verdict": "pass",
+        "summary": "Eight-factor provenance table with exact values, units, contributions and source locations plus footnote bands is legible with clear column separation.",
+        "issues": [],
+        "ok": true,
+        "review_mode": "host",
+        "render": {
+          "inputs": {
+            "task": {
+              "slides": 11,
+              "aspect_ratio": "16:9",
+              "language": "en"
+            },
+            "files": {
+              "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
+              "slides/slide10.html": "467421c4921417ea6d5592c18dfdbc1ac28ef4ec18db3188c0142fafa1323ced"
+            }
+          },
+          "images": {
+            "qa/slides/slide10.jpg": "a9637a5e254c6dbe1d1ed614940412ed30988d72f6ca13bea4a64d98a2e5c36b"
+          }
+        }
+      },
+      "slides/slide11.html": {
+        "verdict": "pass",
+        "summary": "Bibliography slide renders cleanly: six numbered references with exact authors, titles, locators and URLs, plus dark citation-map band; no clipping or overlap.",
+        "issues": [],
+        "ok": true,
+        "review_mode": "host",
+        "render": {
+          "inputs": {
+            "task": {
+              "slides": 11,
+              "aspect_ratio": "16:9",
+              "language": "en"
+            },
+            "files": {
+              "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
+              "slides/slide11.html": "00b89dd269356d71ede243b3cf2c0a558fc7450fa5d5e2a691d902cfb97bc8e4"
+            }
+          },
+          "images": {
+            "qa/slides/slide11.jpg": "631f66db47da26865336d130fe14827f9731b984c6f564ec7f8b06ce828bd8f0"
+          }
+        }
+      }
+    },
+    "deck": {
+      "verdict": "pass",
+      "summary": "All three contact sheets and full-size exported page 11 inspected: the new bibliography slide matches its HTML render with six complete citations and URLs; no clipping, overlap or broken glyphs across the 11-slide deck.",
+      "issues": [],
+      "ok": true,
+      "review_mode": "host",
+      "render": {
+        "inputs": {
+          "artifact_sha256": "249f679fb6f9d4180fac5654d2fb17e41588e492d798d3acfd30fbd48d702260"
+        },
+        "images": {
+          "qa/deck/contact-01.jpg": "3c2444d4e3fae0a33db407ce756cc77611befb4963e3d628980afe59bd0ab9f9",
+          "qa/deck/contact-02.jpg": "7a93bed2221e3997c04feee378afc962ff2016933fa1366c634f757f1c4d26c9",
+          "qa/deck/contact-03.jpg": "afdfe6e80cf50c8832478749fbabb765beb71056f4cefa9ee3383b396bdc5536"
+        }
+      }
+    }
+  },
+  "build": {
+    "ok": true,
+    "artifact": "answer.pptx",
+    "artifact_sha256": "249f679fb6f9d4180fac5654d2fb17e41588e492d798d3acfd30fbd48d702260",
+    "inputs": {
+      "task": {
+        "slides": 11,
+        "aspect_ratio": "16:9",
+        "language": "en"
+      },
+      "files": {
+        "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
+        "slides/slide01.html": "bea3596289a9f2777d13885e86b779fa96c8771282d14c9d378fcf9ee760b6b8",
+        "slides/slide02.html": "ce20cea4520a1b3f0e31d145e0b9f5f6e4371231519eda2832f89197f99badaf",
+        "slides/slide03.html": "6ffb9a2745ff674efcbfbdf018d53637ed0ec334990a497973004abc5ea96f63",
+        "slides/slide04.html": "091653246ae30fb3dc38c4872ecd9a549db5ca4a91315d499c88331a49b7bd16",
+        "slides/slide05.html": "1e623890b39cf3b0417da4e0781c9144289ae173bd8c5ce631a0027b11f751d4",
+        "slides/slide06.html": "5f1dfd7362a736edc0a4582b8216ef5a66e5d07f0de4c804daa9a970778a04bf",
+        "slides/slide07.html": "7c348a8fa100fa4853e94a26cb3654ba8c512e47f9e589bd81fdaaeb4682f6bd",
+        "slides/slide08.html": "46d8d09266a55e9352eb25f6347eb2de7796af1904ffe7ff90f1faaa4b828268",
+        "slides/slide09.html": "d462b01abb544acb2ed413ce6b82a7b429cffbb07245946892db3c6df4ae93ef",
+        "slides/slide10.html": "467421c4921417ea6d5592c18dfdbc1ac28ef4ec18db3188c0142fafa1323ced",
+        "slides/slide11.html": "00b89dd269356d71ede243b3cf2c0a558fc7450fa5d5e2a691d902cfb97bc8e4"
+      }
+    },
+    "slides": 11,
+    "aspect_ratio": "16:9",
+    "quality_warnings": []
+  }
+}
