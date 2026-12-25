@@ -10,12 +10,13 @@
             "language": "en"
           },
           "files": {
+            "assets/chart-specs.json": "f80d651dc0f4275724fe9b3ff74f0a10b97718f5152b6099313bb55e8df74715",
             "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
             "slides/slide01.html": "0800165c8cde06d7a110a3785510201ed280c5bdbe9a8f5d1df0233146954734"
           }
         },
         "images": {
-          "qa/slides/slide01.jpg": "ef910ed64e7e0cb223cc55f20f0edc4b1100f3f3b25e2d1871e555fc5ba29989"
+          "qa/slides/slide01.jpg": "1c4114a2adda6dc3d2b3df863f5cfc2aadc5981fd4ef18c6b006e0838a9abf3b"
         }
       },
       "slides/slide02.html": {
@@ -26,12 +27,13 @@
             "language": "en"
           },
           "files": {
+            "assets/chart-specs.json": "f80d651dc0f4275724fe9b3ff74f0a10b97718f5152b6099313bb55e8df74715",
             "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
             "slides/slide02.html": "b5bd21547b46c78d7041c1a2304b45d55db57214cc592ea090a7d61df6b47b43"
           }
         },
         "images": {
-          "qa/slides/slide02.jpg": "acc73a78aabb49eebc9b8fc3bec8a72273f07eb365db1b21280cf17ef15be897"
+          "qa/slides/slide02.jpg": "2396ad0cba0c305f20086defb9e4f80c0c1c9d70b9d5e00d26deb4644f6d5d57"
         }
       },
       "slides/slide03.html": {
@@ -42,12 +44,13 @@
             "language": "en"
           },
           "files": {
+            "assets/chart-specs.json": "f80d651dc0f4275724fe9b3ff74f0a10b97718f5152b6099313bb55e8df74715",
             "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
-            "slides/slide03.html": "47f5ad5e3a279c86b574d069d1c9235536f0131b408d5b505453fe892fc83dee"
+            "slides/slide03.html": "9c0e2ab1c443cce0d89c79a927746cb04000f1bad82a7beddd103b327e36f06d"
           }
         },
         "images": {
-          "qa/slides/slide03.jpg": "7625799045b3729fe5bf0225cd7fe4152417852a2622be48b42d91bdcc37834a"
+          "qa/slides/slide03.jpg": "a4ec762afe6dc470c2e64a9f3cb3763f4a65eee2049d4ee8621da49c8f117081"
         }
       },
       "slides/slide04.html": {
@@ -58,12 +61,13 @@
             "language": "en"
           },
           "files": {
+            "assets/chart-specs.json": "f80d651dc0f4275724fe9b3ff74f0a10b97718f5152b6099313bb55e8df74715",
             "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
-            "slides/slide04.html": "58e5dc4d0171a6d19c5e5b241b683e028cbdaa7d53d6640d37614eb261c7bbcf"
+            "slides/slide04.html": "dbf8529b47327cc687913c82a625a8e81e5580b68a907d9fef53a8f26260838e"
           }
         },
         "images": {
-          "qa/slides/slide04.jpg": "1380d7ba6d47e2300abe76a75886aab7a8591a6d03ff6993bfed8e28dfebff43"
+          "qa/slides/slide04.jpg": "8aa9a91d4e890362b7ffd03c5c8a7b5d7a9290e08a244aad52c332e512e094f6"
         }
       },
       "slides/slide05.html": {
@@ -74,12 +78,13 @@
             "language": "en"
           },
           "files": {
+            "assets/chart-specs.json": "f80d651dc0f4275724fe9b3ff74f0a10b97718f5152b6099313bb55e8df74715",
             "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
             "slides/slide05.html": "56360967b85545745d67dee3d68d9b52dac0b23a5efda3f95b42b25602efd50b"
           }
         },
         "images": {
-          "qa/slides/slide05.jpg": "bab7313c52f01fddd8f4ed5f3c1dd27b08d6efd64ab153425e6c313c59be617e"
+          "qa/slides/slide05.jpg": "31f1cf2cd661fd71035562f0a4277db2bef717c1a4dfbb8c58f5acbc833b091a"
         }
       },
       "slides/slide06.html": {
@@ -90,12 +95,13 @@
             "language": "en"
           },
           "files": {
+            "assets/chart-specs.json": "f80d651dc0f4275724fe9b3ff74f0a10b97718f5152b6099313bb55e8df74715",
             "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
             "slides/slide06.html": "6912e138f551dad240ab278a07020e62e0bcc714a108d2fda8e691d7c827073c"
           }
         },
         "images": {
-          "qa/slides/slide06.jpg": "5331a680e949a848d0e52dda00937ab209bb82e77d453868afcaf61a40d79d87"
+          "qa/slides/slide06.jpg": "50f36d288a747c8d62390f527ef360806c80a704e97d46cdb8126ddef94265e1"
         }
       },
       "slides/slide07.html": {
@@ -106,12 +112,13 @@
             "language": "en"
           },
           "files": {
+            "assets/chart-specs.json": "f80d651dc0f4275724fe9b3ff74f0a10b97718f5152b6099313bb55e8df74715",
             "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
-            "slides/slide07.html": "1d45b49a31ffa3d2191a53b617be07d298b3437a81bb62c4a09370f5ed263d5d"
+            "slides/slide07.html": "59949913a3a02724efc6fe83641c26ddd474c4775b7180c9422a3293d87ef7c1"
           }
         },
         "images": {
-          "qa/slides/slide07.jpg": "40a90f32e34c53ba63a90c4887597eb7f0d1e346e9e360553208be1d8ab6af73"
+          "qa/slides/slide07.jpg": "73f263f265b6b3ea08413b6723204e8cf86c62979c4a54b9260892fcd65d798c"
         }
       },
       "slides/slide08.html": {
@@ -122,12 +129,13 @@
             "language": "en"
           },
           "files": {
+            "assets/chart-specs.json": "f80d651dc0f4275724fe9b3ff74f0a10b97718f5152b6099313bb55e8df74715",
             "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
-            "slides/slide08.html": "b7164f7f74c2aea70f74883e69a187338dc7100f09c98f065f2afc3b9af97bf6"
+            "slides/slide08.html": "c33154cdaaa93730a84d415b318e318af0b0a74af53281cf9c2d9227a02a0f7a"
           }
         },
         "images": {
-          "qa/slides/slide08.jpg": "d4c0c43b29f5b59181fc06e19e33cb33993bc19e1c5f094a9dabeec5b64a605a"
+          "qa/slides/slide08.jpg": "a577b257aeb1112174f7d7f69d712037bfb186c029223bd9fb8ff791ee804514"
         }
       },
       "slides/slide09.html": {
@@ -138,12 +146,13 @@
             "language": "en"
           },
           "files": {
+            "assets/chart-specs.json": "f80d651dc0f4275724fe9b3ff74f0a10b97718f5152b6099313bb55e8df74715",
             "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
             "slides/slide09.html": "3418a1c83138283e15d9283abbb87d9402fa164d0aa638185a3207d18a86f3a0"
           }
         },
         "images": {
-          "qa/slides/slide09.jpg": "019cb811f3930b2afd559d9654c328733e48bb2b04a3f8076f9b8f78ec411990"
+          "qa/slides/slide09.jpg": "91a155a4509c8ff783f3625437facdfb0a22878b3b0e69ddfbb633ca65d5ef69"
         }
       },
       "slides/slide10.html": {
@@ -154,12 +163,13 @@
             "language": "en"
           },
           "files": {
+            "assets/chart-specs.json": "f80d651dc0f4275724fe9b3ff74f0a10b97718f5152b6099313bb55e8df74715",
             "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
             "slides/slide10.html": "1d0283ef19ad930994fa43eb65ed67867be73b6a5d50fdb0da708fad474683bf"
           }
         },
         "images": {
-          "qa/slides/slide10.jpg": "e89805223cf29e590959757d0cb7d235f10ea5c52fbd48e8db214b33cebf1eb7"
+          "qa/slides/slide10.jpg": "a59704c63f698fa1e566e1376a04b436b005513be61e5ca02f56740a1767718f"
         }
       },
       "slides/slide11.html": {
@@ -170,23 +180,39 @@
             "language": "en"
           },
           "files": {
+            "assets/chart-specs.json": "f80d651dc0f4275724fe9b3ff74f0a10b97718f5152b6099313bb55e8df74715",
             "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
             "slides/slide11.html": "00b89dd269356d71ede243b3cf2c0a558fc7450fa5d5e2a691d902cfb97bc8e4"
           }
         },
         "images": {
-          "qa/slides/slide11.jpg": "631f66db47da26865336d130fe14827f9731b984c6f564ec7f8b06ce828bd8f0"
+          "qa/slides/slide11.jpg": "d6a95a0280bc3e8bca51a27185af00642805fc8cede3bc16a4e161a32e6a9e48"
         }
       }
     },
     "deck": {
       "inputs": {
-        "artifact_sha256": "6eb49df63d48f3e2db7783e6404780eaf632733015ea03e5c5384f32c0d90fcb"
+        "artifact_sha256": "249e7cfb00897ab21b412da8889681ca64118fea146153f3b72c7c8f862abf25"
       },
       "images": {
-        "qa/deck/contact-01.jpg": "4d0632da6fba468f53686e82b9b3b9dcd69035a57750a58f510dc051654543c4",
-        "qa/deck/contact-02.jpg": "db95bc0b1aa729983e97d1282b9b9990388e1908c146db0b59ce1b47d9a86f38",
-        "qa/deck/contact-03.jpg": "47f3b7e3d86af148410624c9b3f1d6b84188ed9912766d3f8192692799a76f80"
+        "qa/deck/contact-01.jpg": "06e2556e5391ef26566cc959dcd7d2dc5fd1029392ed70e782739b5b16f038c8",
+        "qa/deck/contact-02.jpg": "5a141c6f6bacc3fb986e316528a5bebc5833572a82b048626c186a1224fa5f59",
+        "qa/deck/contact-03.jpg": "6c638d5bee2c8fd0ea539c1bf1d0a0557364f0ab34a6b7466ce50ebbcacee0e2"
+      },
+      "fonts": {
+        "ok": true,
+        "pptx_fonts": [
+          "Arial",
+          "Georgia"
+        ],
+        "pdf_fonts": [
+          "Arial-BoldMT",
+          "ArialMT",
+          "Georgia",
+          "HiraMaruPro-W4",
+          "SiemensSansPro-Bold"
+        ],
+        "missing": []
       }
     }
   },
@@ -194,7 +220,7 @@
     "slides": {
       "slides/slide01.html": {
         "verdict": "pass",
-        "summary": "Cover renders cleanly; question-led title, functional-unit block, native car specimen and screening-only stamp have no clipping or overlap; footer reads 01 / 11.",
+        "summary": "Cover renders cleanly; question-led title, functional-unit block and car specimen have no clipping or overlap; footer reads 01 / 11.",
         "issues": [],
         "ok": true,
         "review_mode": "host",
@@ -206,18 +232,19 @@
               "language": "en"
             },
             "files": {
+              "assets/chart-specs.json": "f80d651dc0f4275724fe9b3ff74f0a10b97718f5152b6099313bb55e8df74715",
               "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
               "slides/slide01.html": "0800165c8cde06d7a110a3785510201ed280c5bdbe9a8f5d1df0233146954734"
             }
           },
           "images": {
-            "qa/slides/slide01.jpg": "ef910ed64e7e0cb223cc55f20f0edc4b1100f3f3b25e2d1871e555fc5ba29989"
+            "qa/slides/slide01.jpg": "1c4114a2adda6dc3d2b3df863f5cfc2aadc5981fd4ef18c6b006e0838a9abf3b"
           }
         }
       },
       "slides/slide02.html": {
         "verdict": "pass",
-        "summary": "Headline 3.1753 kg CO2e and counting contract are legible; memo-line teal callout fits; footer reads 02 / 11.",
+        "summary": "Headline 3.1753 kg CO2e and counting contract are legible; memo-line callout fits; footer reads 02 / 11.",
         "issues": [],
         "ok": true,
         "review_mode": "host",
@@ -229,18 +256,19 @@
               "language": "en"
             },
             "files": {
+              "assets/chart-specs.json": "f80d651dc0f4275724fe9b3ff74f0a10b97718f5152b6099313bb55e8df74715",
               "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
               "slides/slide02.html": "b5bd21547b46c78d7041c1a2304b45d55db57214cc592ea090a7d61df6b47b43"
             }
           },
           "images": {
-            "qa/slides/slide02.jpg": "acc73a78aabb49eebc9b8fc3bec8a72273f07eb365db1b21280cf17ef15be897"
+            "qa/slides/slide02.jpg": "2396ad0cba0c305f20086defb9e4f80c0c1c9d70b9d5e00d26deb4644f6d5d57"
           }
         }
       },
       "slides/slide03.html": {
         "verdict": "pass",
-        "summary": "Process-order A-E accumulation bar and five stage cards align cleanly; D and E callouts fit; footer reads 03 / 11.",
+        "summary": "Native chart placeholder preview for the A-E cumulative build bar with color-swatch legend fits above the five stage cards; no clipping; footer reads 03 / 11.",
         "issues": [],
         "ok": true,
         "review_mode": "host",
@@ -252,18 +280,19 @@
               "language": "en"
             },
             "files": {
+              "assets/chart-specs.json": "f80d651dc0f4275724fe9b3ff74f0a10b97718f5152b6099313bb55e8df74715",
               "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
-              "slides/slide03.html": "47f5ad5e3a279c86b574d069d1c9235536f0131b408d5b505453fe892fc83dee"
+              "slides/slide03.html": "9c0e2ab1c443cce0d89c79a927746cb04000f1bad82a7beddd103b327e36f06d"
             }
           },
           "images": {
-            "qa/slides/slide03.jpg": "7625799045b3729fe5bf0225cd7fe4152417852a2622be48b42d91bdcc37834a"
+            "qa/slides/slide03.jpg": "a4ec762afe6dc470c2e64a9f3cb3763f4a65eee2049d4ee8621da49c8f117081"
           }
         }
       },
       "slides/slide04.html": {
         "verdict": "pass",
-        "summary": "Eight flow bars and concentration-of-impact card are readable with no clipping; footer reads 04 / 11.",
+        "summary": "Native chart placeholder preview for the eight largest flows plus remaining flows aligns with the concentration-of-impact card; no clipping; footer reads 04 / 11.",
         "issues": [],
         "ok": true,
         "review_mode": "host",
@@ -275,18 +304,19 @@
               "language": "en"
             },
             "files": {
+              "assets/chart-specs.json": "f80d651dc0f4275724fe9b3ff74f0a10b97718f5152b6099313bb55e8df74715",
               "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
-              "slides/slide04.html": "58e5dc4d0171a6d19c5e5b241b683e028cbdaa7d53d6640d37614eb261c7bbcf"
+              "slides/slide04.html": "dbf8529b47327cc687913c82a625a8e81e5580b68a907d9fef53a8f26260838e"
             }
           },
           "images": {
-            "qa/slides/slide04.jpg": "1380d7ba6d47e2300abe76a75886aab7a8591a6d03ff6993bfed8e28dfebff43"
+            "qa/slides/slide04.jpg": "8aa9a91d4e890362b7ffd03c5c8a7b5d7a9290e08a244aad52c332e512e094f6"
           }
         }
       },
       "slides/slide05.html": {
         "verdict": "pass",
-        "summary": "Native dashed boundary plate, five stage blocks, exclusions panel and memo M1 card sit cleanly; footer reads 05 / 11.",
+        "summary": "Dashed system-boundary plate, five stage blocks, exclusions panel and memo M1 card sit cleanly; footer reads 05 / 11.",
         "issues": [],
         "ok": true,
         "review_mode": "host",
@@ -298,18 +328,19 @@
               "language": "en"
             },
             "files": {
+              "assets/chart-specs.json": "f80d651dc0f4275724fe9b3ff74f0a10b97718f5152b6099313bb55e8df74715",
               "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
               "slides/slide05.html": "56360967b85545745d67dee3d68d9b52dac0b23a5efda3f95b42b25602efd50b"
             }
           },
           "images": {
-            "qa/slides/slide05.jpg": "bab7313c52f01fddd8f4ed5f3c1dd27b08d6efd64ab153425e6c313c59be617e"
+            "qa/slides/slide05.jpg": "31f1cf2cd661fd71035562f0a4277db2bef717c1a4dfbb8c58f5acbc833b091a"
           }
         }
       },
       "slides/slide06.html": {
         "verdict": "pass",
-        "summary": "Range bar, central marker and four driver cards with kg deltas are legible; footer reads 06 / 11.",
+        "summary": "Range bar, central marker and four driver cards are legible; footer reads 06 / 11.",
         "issues": [],
         "ok": true,
         "review_mode": "host",
@@ -321,18 +352,19 @@
               "language": "en"
             },
             "files": {
+              "assets/chart-specs.json": "f80d651dc0f4275724fe9b3ff74f0a10b97718f5152b6099313bb55e8df74715",
               "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
               "slides/slide06.html": "6912e138f551dad240ab278a07020e62e0bcc714a108d2fda8e691d7c827073c"
             }
           },
           "images": {
-            "qa/slides/slide06.jpg": "5331a680e949a848d0e52dda00937ab209bb82e77d453868afcaf61a40d79d87"
+            "qa/slides/slide06.jpg": "50f36d288a747c8d62390f527ef360806c80a704e97d46cdb8126ddef94265e1"
           }
         }
       },
       "slides/slide07.html": {
         "verdict": "pass",
-        "summary": "Scenario table, assumption note and comparison bars plus decision insight card render cleanly; footer reads 07 / 11.",
+        "summary": "Scenario table and native chart placeholder preview for the five scenario comparison bars render cleanly beside the decision insight card; footer reads 07 / 11.",
         "issues": [],
         "ok": true,
         "review_mode": "host",
@@ -344,18 +376,19 @@
               "language": "en"
             },
             "files": {
+              "assets/chart-specs.json": "f80d651dc0f4275724fe9b3ff74f0a10b97718f5152b6099313bb55e8df74715",
               "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
-              "slides/slide07.html": "1d45b49a31ffa3d2191a53b617be07d298b3437a81bb62c4a09370f5ed263d5d"
+              "slides/slide07.html": "59949913a3a02724efc6fe83641c26ddd474c4775b7180c9422a3293d87ef7c1"
             }
           },
           "images": {
-            "qa/slides/slide07.jpg": "40a90f32e34c53ba63a90c4887597eb7f0d1e346e9e360553208be1d8ab6af73"
+            "qa/slides/slide07.jpg": "73f263f265b6b3ea08413b6723204e8cf86c62979c4a54b9260892fcd65d798c"
           }
         }
       },
       "slides/slide08.html": {
         "verdict": "pass",
-        "summary": "Side-by-side 3.1753 vs 3.2805 comparison, -3.2% badge and interpretation band are legible; footer reads 08 / 11.",
+        "summary": "Side-by-side 3.1753 vs 3.2805 comparison, -3.2% badge and interpretation band are legible with no wrapping; footer reads 08 / 11.",
         "issues": [],
         "ok": true,
         "review_mode": "host",
@@ -367,12 +400,13 @@
               "language": "en"
             },
             "files": {
+              "assets/chart-specs.json": "f80d651dc0f4275724fe9b3ff74f0a10b97718f5152b6099313bb55e8df74715",
               "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
-              "slides/slide08.html": "b7164f7f74c2aea70f74883e69a187338dc7100f09c98f065f2afc3b9af97bf6"
+              "slides/slide08.html": "c33154cdaaa93730a84d415b318e318af0b0a74af53281cf9c2d9227a02a0f7a"
             }
           },
           "images": {
-            "qa/slides/slide08.jpg": "d4c0c43b29f5b59181fc06e19e33cb33993bc19e1c5f094a9dabeec5b64a605a"
+            "qa/slides/slide08.jpg": "a577b257aeb1112174f7d7f69d712037bfb186c029223bd9fb8ff791ee804514"
           }
         }
       },
@@ -390,12 +424,13 @@
               "language": "en"
             },
             "files": {
+              "assets/chart-specs.json": "f80d651dc0f4275724fe9b3ff74f0a10b97718f5152b6099313bb55e8df74715",
               "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
               "slides/slide09.html": "3418a1c83138283e15d9283abbb87d9402fa164d0aa638185a3207d18a86f3a0"
             }
           },
           "images": {
-            "qa/slides/slide09.jpg": "019cb811f3930b2afd559d9654c328733e48bb2b04a3f8076f9b8f78ec411990"
+            "qa/slides/slide09.jpg": "91a155a4509c8ff783f3625437facdfb0a22878b3b0e69ddfbb633ca65d5ef69"
           }
         }
       },
@@ -413,18 +448,19 @@
               "language": "en"
             },
             "files": {
+              "assets/chart-specs.json": "f80d651dc0f4275724fe9b3ff74f0a10b97718f5152b6099313bb55e8df74715",
               "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
               "slides/slide10.html": "1d0283ef19ad930994fa43eb65ed67867be73b6a5d50fdb0da708fad474683bf"
             }
           },
           "images": {
-            "qa/slides/slide10.jpg": "e89805223cf29e590959757d0cb7d235f10ea5c52fbd48e8db214b33cebf1eb7"
+            "qa/slides/slide10.jpg": "a59704c63f698fa1e566e1376a04b436b005513be61e5ca02f56740a1767718f"
           }
         }
       },
       "slides/slide11.html": {
         "verdict": "pass",
-        "summary": "Bibliography slide renders cleanly: six numbered references with exact locators and URLs; footer reads 11 / 11.",
+        "summary": "Bibliography slide renders cleanly with six numbered references and exact locators; footer reads 11 / 11.",
         "issues": [],
         "ok": true,
         "review_mode": "host",
@@ -436,30 +472,46 @@
               "language": "en"
             },
             "files": {
+              "assets/chart-specs.json": "f80d651dc0f4275724fe9b3ff74f0a10b97718f5152b6099313bb55e8df74715",
               "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
               "slides/slide11.html": "00b89dd269356d71ede243b3cf2c0a558fc7450fa5d5e2a691d902cfb97bc8e4"
             }
           },
           "images": {
-            "qa/slides/slide11.jpg": "631f66db47da26865336d130fe14827f9731b984c6f564ec7f8b06ce828bd8f0"
+            "qa/slides/slide11.jpg": "d6a95a0280bc3e8bca51a27185af00642805fc8cede3bc16a4e161a32e6a9e48"
           }
         }
       }
     },
     "deck": {
       "verdict": "pass",
-      "summary": "All contact sheets and full-size page 10 inspected after footer correction: every slide now reads NN / 11, exports match HTML renders, no clipping or overlap.",
+      "summary": "All three contact sheets and full-size chart pages (03, 04, 07) plus cross-check page 08 inspected: three native editable PowerPoint charts with exact data labels, Arial/Georgia font parity with PDF, no clipping, overlap or font substitution; footers read NN / 11.",
       "issues": [],
       "ok": true,
       "review_mode": "host",
       "render": {
         "inputs": {
-          "artifact_sha256": "6eb49df63d48f3e2db7783e6404780eaf632733015ea03e5c5384f32c0d90fcb"
+          "artifact_sha256": "249e7cfb00897ab21b412da8889681ca64118fea146153f3b72c7c8f862abf25"
         },
         "images": {
-          "qa/deck/contact-01.jpg": "4d0632da6fba468f53686e82b9b3b9dcd69035a57750a58f510dc051654543c4",
-          "qa/deck/contact-02.jpg": "db95bc0b1aa729983e97d1282b9b9990388e1908c146db0b59ce1b47d9a86f38",
-          "qa/deck/contact-03.jpg": "47f3b7e3d86af148410624c9b3f1d6b84188ed9912766d3f8192692799a76f80"
+          "qa/deck/contact-01.jpg": "06e2556e5391ef26566cc959dcd7d2dc5fd1029392ed70e782739b5b16f038c8",
+          "qa/deck/contact-02.jpg": "5a141c6f6bacc3fb986e316528a5bebc5833572a82b048626c186a1224fa5f59",
+          "qa/deck/contact-03.jpg": "6c638d5bee2c8fd0ea539c1bf1d0a0557364f0ab34a6b7466ce50ebbcacee0e2"
+        },
+        "fonts": {
+          "ok": true,
+          "pptx_fonts": [
+            "Arial",
+            "Georgia"
+          ],
+          "pdf_fonts": [
+            "Arial-BoldMT",
+            "ArialMT",
+            "Georgia",
+            "HiraMaruPro-W4",
+            "SiemensSansPro-Bold"
+          ],
+          "missing": []
         }
       }
     }
@@ -467,7 +519,7 @@
   "build": {
     "ok": true,
     "artifact": "answer.pptx",
-    "artifact_sha256": "6eb49df63d48f3e2db7783e6404780eaf632733015ea03e5c5384f32c0d90fcb",
+    "artifact_sha256": "249e7cfb00897ab21b412da8889681ca64118fea146153f3b72c7c8f862abf25",
     "inputs": {
       "task": {
         "slides": 11,
@@ -475,15 +527,16 @@
         "language": "en"
       },
       "files": {
+        "assets/chart-specs.json": "f80d651dc0f4275724fe9b3ff74f0a10b97718f5152b6099313bb55e8df74715",
         "assets/field-guide-v2.css": "326823eaf8ecf4e024e05fd9e4453d0c333985ab8496cb696a2cad2b17e56c6a",
         "slides/slide01.html": "0800165c8cde06d7a110a3785510201ed280c5bdbe9a8f5d1df0233146954734",
         "slides/slide02.html": "b5bd21547b46c78d7041c1a2304b45d55db57214cc592ea090a7d61df6b47b43",
-        "slides/slide03.html": "47f5ad5e3a279c86b574d069d1c9235536f0131b408d5b505453fe892fc83dee",
-        "slides/slide04.html": "58e5dc4d0171a6d19c5e5b241b683e028cbdaa7d53d6640d37614eb261c7bbcf",
+        "slides/slide03.html": "9c0e2ab1c443cce0d89c79a927746cb04000f1bad82a7beddd103b327e36f06d",
+        "slides/slide04.html": "dbf8529b47327cc687913c82a625a8e81e5580b68a907d9fef53a8f26260838e",
         "slides/slide05.html": "56360967b85545745d67dee3d68d9b52dac0b23a5efda3f95b42b25602efd50b",
         "slides/slide06.html": "6912e138f551dad240ab278a07020e62e0bcc714a108d2fda8e691d7c827073c",
-        "slides/slide07.html": "1d45b49a31ffa3d2191a53b617be07d298b3437a81bb62c4a09370f5ed263d5d",
-        "slides/slide08.html": "b7164f7f74c2aea70f74883e69a187338dc7100f09c98f065f2afc3b9af97bf6",
+        "slides/slide07.html": "59949913a3a02724efc6fe83641c26ddd474c4775b7180c9422a3293d87ef7c1",
+        "slides/slide08.html": "c33154cdaaa93730a84d415b318e318af0b0a74af53281cf9c2d9227a02a0f7a",
         "slides/slide09.html": "3418a1c83138283e15d9283abbb87d9402fa164d0aa638185a3207d18a86f3a0",
         "slides/slide10.html": "1d0283ef19ad930994fa43eb65ed67867be73b6a5d50fdb0da708fad474683bf",
         "slides/slide11.html": "00b89dd269356d71ede243b3cf2c0a558fc7450fa5d5e2a691d902cfb97bc8e4"
@@ -491,6 +544,27 @@
     },
     "slides": 11,
     "aspect_ratio": "16:9",
-    "quality_warnings": []
+    "quality_warnings": [],
+    "charts": [
+      {
+        "slide": 3,
+        "placeholder_id": "chart-stage-build",
+        "chart_type": "BAR_STACKED",
+        "mode": "native"
+      },
+      {
+        "slide": 4,
+        "placeholder_id": "chart-flow-hotspots",
+        "chart_type": "BAR_CLUSTERED",
+        "mode": "native"
+      },
+      {
+        "slide": 7,
+        "placeholder_id": "chart-scenarios",
+        "chart_type": "BAR_CLUSTERED",
+        "mode": "native"
+      }
+    ],
+    "chart_parts": 3
   }
 }

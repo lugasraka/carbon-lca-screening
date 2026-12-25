@@ -9,10 +9,26 @@
     "answer_exists": true,
     "pptx_structure": true,
     "build_current": true,
-    "deck_review_current": true
+    "deck_review_current": true,
+    "pdf_fonts_match": true
   },
   "artifact": "answer.pptx",
-  "artifact_sha256": "6eb49df63d48f3e2db7783e6404780eaf632733015ea03e5c5384f32c0d90fcb",
+  "artifact_sha256": "249e7cfb00897ab21b412da8889681ca64118fea146153f3b72c7c8f862abf25",
   "slides": 11,
-  "aspect_ratio": "16:9"
+  "aspect_ratio": "16:9",
+  "fonts": {
+    "ok": true,
+    "pptx_fonts": [
+      "Arial",
+      "Georgia"
+    ],
+    "pdf_fonts": [
+      "Arial-BoldMT",
+      "ArialMT",
+      "Georgia",
+      "HiraMaruPro-W4",
+      "SiemensSansPro-Bold"
+    ],
+    "missing": []
+  }
 }

@@ -1,0 +1,90 @@
+{
+  "charts": [
+    {
+      "slide": 3,
+      "placeholder_id": "chart-stage-build",
+      "chart_type": "BAR_STACKED",
+      "categories": ["Total"],
+      "series": [
+        {"name": "A 0.4204", "values": [0.4204]},
+        {"name": "B 2.2097", "values": [2.2097]},
+        {"name": "C 0.3410", "values": [0.3410]},
+        {"name": "D 0.0505", "values": [0.0505]},
+        {"name": "E 0.1537", "values": [0.1537]}
+      ],
+      "colors": ["#1B998B", "#E4572E", "#F2A33A", "#0B7FB0", "#0B1F3A"],
+      "show_values": false,
+      "category_axis_hidden": true,
+      "value_axis_hidden": true,
+      "axis_line": false,
+      "gridlines": false,
+      "bar_gap_width": 0,
+      "bar_overlap": 100,
+      "legend": true,
+      "legend_position": "b",
+      "legend_font_face": "Arial",
+      "legend_font_size": 10,
+      "font_face": "Arial",
+      "chart_fill": "FAF7F0",
+      "plot_fill": "FAF7F0"
+    },
+    {
+      "slide": 4,
+      "placeholder_id": "chart-flow-hotspots",
+      "chart_type": "BAR_CLUSTERED",
+      "categories": [
+        "Remaining 14 flows",
+        "Diesel, forestry + lumber",
+        "Lumber in finished car",
+        "Biomass burning, non-CO₂",
+        "Small-diameter wood",
+        "Steel bolts and nuts",
+        "Cardboard box",
+        "Electricity, toy manufacturing"
+      ],
+      "series": [{"name": "kg CO₂e per toy car", "values": [0.2109, 0.0690, 0.1042, 0.1093, 0.1603, 0.2427, 0.3119, 1.9670]}],
+      "colors": ["#8E9AA6", "#0B7FB0", "#1B998B", "#0B7FB0", "#1B998B", "#0B1F3A", "#F2A33A", "#E4572E"],
+      "show_values": true,
+      "value_format": "0.0000",
+      "data_label_position": "outEnd",
+      "data_label_font_size": 9.5,
+      "category_label_font_size": 9.5,
+      "font_face": "Arial",
+      "value_axis_max": 2.35,
+      "value_axis_hidden": true,
+      "category_axis_hidden": false,
+      "axis_line": false,
+      "gridlines": false,
+      "bar_gap_width": 35,
+      "chart_fill": "FAF7F0",
+      "plot_fill": "FAF7F0"
+    },
+    {
+      "slide": 7,
+      "placeholder_id": "chart-scenarios",
+      "chart_type": "BAR_CLUSTERED",
+      "categories": [
+        "Combined levers",
+        "Efficient electricity",
+        "Lightweight packaging",
+        "Baseline",
+        "Long transport"
+      ],
+      "series": [{"name": "kg CO₂e per toy car", "values": [1.8917, 2.0543, 3.0127, 3.1753, 4.2889]}],
+      "colors": ["#0B7FB0", "#1B998B", "#F2A33A", "#0B1F3A", "#E4572E"],
+      "show_values": true,
+      "value_format": "0.0000",
+      "data_label_position": "outEnd",
+      "data_label_font_size": 9,
+      "category_label_font_size": 9,
+      "font_face": "Arial",
+      "value_axis_max": 5.1,
+      "value_axis_hidden": true,
+      "axis_line": false,
+      "gridlines": false,
+      "bar_gap_width": 45,
+      "chart_fill": "FAF7F0",
+      "plot_fill": "FAF7F0"
+    }
+  ]
+}
