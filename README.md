@@ -104,15 +104,16 @@ Phase details, roles, and handoff contracts:
 
 The wooden toy car example totals 3.1753 kg CO2e per toy car across all five
 stages. Manufacturing electricity accounts for 61.9% of that. The run includes
-Markdown, Word and PDF documents, the Excel model, figures, and a presentation
-deck. Full run:
+Markdown, Word and PDF documents, the Excel model, figures, and two presentation
+decks: the original Modern Consulting deck and a fresh 11-slide Field Guide V2
+with a factor-provenance table and bibliography. Full run:
 [`examples/01-wooden-toy-car/run/`](examples/01-wooden-toy-car/run/).
 
 <table>
 <tr><td width="50%"><img src="docs/assets/showcase/report-pdf.jpg" alt="Report PDF page: Figure 1 system boundary diagram for stages A to D with caption"><br><sub>Report. <a href="examples/01-wooden-toy-car/run/exports/pdf/01_LCA_REPORT.pdf">PDF</a> · <a href="examples/01-wooden-toy-car/run/01_LCA_REPORT.md">Markdown</a></sub></td>
 <td width="50%"><img src="docs/assets/showcase/excel-summary.jpg" alt="Excel Summary sheet: total result 3.1753 kg CO2e per toy car with check rows reading zero"><br><sub>Excel model (live formulas, checks against the JSON read zero). <a href="examples/01-wooden-toy-car/run/model/wooden-toy-car_carbon_model.xlsx">Workbook</a></sub></td></tr>
-<tr><td width="50%"><img src="docs/assets/showcase/presentation-stats.jpg" alt="Presentation slide: 3.1753 kg CO2e per toy car, 61.9% manufacturing electricity, top three flows 79.4 percent"><br><sub>Presentation, headline numbers. <a href="examples/01-wooden-toy-car/run/presentation/wooden-toy-car.pptx">PPTX</a> · <a href="examples/01-wooden-toy-car/run/presentation/wooden-toy-car.pdf">PDF</a></sub></td>
-<td width="50%"><img src="docs/assets/showcase/presentation-table.jpg" alt="Presentation slide: native chart of top seven flows with cumulative share table, top three flows 79.4 percent"><br><sub>Presentation, hotspot Pareto chart (native PowerPoint chart and table).</sub></td></tr>
+<tr><td width="50%"><img src="docs/assets/showcase/presentation-v2-answer.jpg" alt="V2 Field Guide presentation slide: 3.1753 kg CO2e per toy car with the counting contract and biogenic CO2 memo line"><br><sub>Presentation V2 (Field Guide), headline answer. <a href="examples/01-wooden-toy-car/run/presentation_v2/wooden-toy-car-v2.pptx">PPTX</a> · <a href="examples/01-wooden-toy-car/run/presentation_v2/wooden-toy-car-v2.pdf">PDF</a></sub></td>
+<td width="50%"><img src="docs/assets/showcase/presentation-v2-factors.jpg" alt="V2 presentation slide: table of eight key emission factors with exact values, contributions and source locations, driving 99.0% of the total"><br><sub>Presentation V2, factor provenance (8 key factors = 99.0% of the total); the deck ends with a bibliography.</sub></td></tr>
 </table>
 
 ## Repository layout

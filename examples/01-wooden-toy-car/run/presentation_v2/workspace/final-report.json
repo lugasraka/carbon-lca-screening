@@ -12,7 +12,7 @@
     "deck_review_current": true
   },
   "artifact": "answer.pptx",
-  "artifact_sha256": "249f679fb6f9d4180fac5654d2fb17e41588e492d798d3acfd30fbd48d702260",
+  "artifact_sha256": "6eb49df63d48f3e2db7783e6404780eaf632733015ea03e5c5384f32c0d90fcb",
   "slides": 11,
   "aspect_ratio": "16:9"
 }
