@@ -1334,30 +1334,45 @@
         class InlineEditor {
             constructor() {
                 this.isActive = false;
-                this.key = 'wooden-toy-car-lca-edits-v1';
+                // v2: versioned snapshots without tooltip markup. The legacy v1 key
+                // could hold slide HTML from an older deck build lacking data-tip
+                // attributes, which silently disabled all hover tooltips.
+                this.key = 'wooden-toy-car-lca-edits-v2';
+                this.legacyKey = 'wooden-toy-car-lca-edits-v1';
                 this.editableSelector = '.slide h1, .slide h2, .slide p, .slide td, .slide th, .slide span';
                 this.toggle = document.getElementById('editToggle');
                 this.hotzone = document.getElementById('editHotzone');
                 this.hideTimeout = null;
+                try { localStorage.removeItem(this.legacyKey); } catch (err) { /* ignore */ }
                 this.restore();
                 this.bindUI();
             }
             restore() {
                 try {
-                    const saved = JSON.parse(localStorage.getItem(this.key) || '{}');
+                    const raw = localStorage.getItem(this.key);
+                    if (!raw) return;
+                    const saved = JSON.parse(raw);
+                    if (!saved || saved.v !== 2 || !saved.slides) return;
                     document.querySelectorAll('.slide').forEach((slide, i) => {
-                        const html = saved[String(i)];
-                        if (html) slide.innerHTML = html;
+                        const html = saved.slides[String(i)];
+                        if (typeof html === 'string' && html.length) slide.innerHTML = html;
                     });
                 } catch (err) { console.warn('Could not restore edits', err); }
             }
             save() {
-                const saved = {};
-                document.querySelectorAll('.slide').forEach((slide, i) => { saved[String(i)] = slide.innerHTML; });
-                try { localStorage.setItem(this.key, JSON.stringify(saved)); } catch (err) { console.warn('Could not save edits', err); }
+                const slides = {};
+                document.querySelectorAll('.slide').forEach((slide, i) => {
+                    // Store text markup only; tooltip boxes are rebuilt on load.
+                    const clone = slide.cloneNode(true);
+                    clone.querySelectorAll('.tip-box').forEach(n => n.remove());
+                    clone.querySelectorAll('[contenteditable]').forEach(n => n.removeAttribute('contenteditable'));
+                    slides[String(i)] = clone.innerHTML;
+                });
+                try { localStorage.setItem(this.key, JSON.stringify({ v: 2, slides })); } catch (err) { console.warn('Could not save edits', err); }
             }
             setEditable(on) {
                 document.querySelectorAll(this.editableSelector).forEach(el => {
+                    if (el.closest('.tip-box')) return;
                     if (on) el.setAttribute('contenteditable', 'true');
                     else el.removeAttribute('contenteditable');
                 });
@@ -1396,7 +1411,8 @@
                 this.toggle.addEventListener('mouseenter', () => clearTimeout(this.hideTimeout));
                 this.toggle.addEventListener('mouseleave', hide);
                 document.addEventListener('keydown', (e) => {
-                    if ((e.key === 'e' || e.key === 'E') && !e.target.getAttribute('contenteditable')) this.toggleEditMode();
+                    const editable = e.target && e.target.getAttribute && e.target.getAttribute('contenteditable');
+                    if ((e.key === 'e' || e.key === 'E') && !editable) this.toggleEditMode();
                     if ((e.metaKey || e.ctrlKey) && (e.key === 's' || e.key === 'S')) { e.preventDefault(); this.exportHTML(); }
                 });
                 document.addEventListener('input', () => { if (this.isActive) this.save(); });
@@ -1465,7 +1481,8 @@
                 ['mousemove', 'pointermove'].forEach(ev => document.addEventListener(ev, move));
                 document.documentElement.addEventListener('mouseleave', () => this.halo.classList.remove('on'));
                 document.addEventListener('keydown', (e) => {
-                    if ((e.key === 'c' || e.key === 'C') && !e.target.getAttribute('contenteditable')) {
+                    const editable = e.target && e.target.getAttribute && e.target.getAttribute('contenteditable');
+                    if ((e.key === 'c' || e.key === 'C') && !editable) {
                         this.enabled = !this.enabled;
                         if (!this.enabled) this.halo.classList.remove('on');
                     }
@@ -1473,9 +1490,9 @@
             }
         }
 
-        buildChartTooltips();
         new SlidePresentation();
-        new InlineEditor();
+        new InlineEditor(); // restores any v2 edits first
+        buildChartTooltips(); // then (re)build tooltip boxes for the live DOM
         new PresenterHalo();
     </script>
 </body>
